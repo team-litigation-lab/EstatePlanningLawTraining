@@ -1271,6 +1271,24 @@ function saveAnswer(id, j, v){
   const m = moduleById(id), c = document.querySelector(".qa-count");
   if(c && m) c.textContent = `${m.questions.filter((q, k) => (a[k] || "").trim()).length}/${m.questions.length} answered`;
   saveProgress();
+  autoGrade(id);
+}
+// 🏅 the answer grader runs by itself: a moment after the trainee stops typing, once every question has an answer, it
+// scores them and saves the grade (the Scorecard and Admin see it at once). The page isn't redrawn, so typing goes on.
+const autoGradeTimers = {};
+function autoGrade(id){
+  clearTimeout(autoGradeTimers[id]);
+  autoGradeTimers[id] = setTimeout(() => {
+    const m = moduleById(id), a = answersOf(id); if(!m || state.isAdmin) return;
+    if(m.questions.some((q, j) => !(a[j] || "").trim())) return;
+    const g = gradeOf(m, a);
+    state.progress.answerGrades = state.progress.answerGrades || {}; state.progress.answerGrades[id] = g;
+    saveProgress();
+    const el = document.querySelector(".qa-grade");
+    const line = `<b>🏅 ${g.score}/100</b> · ${g.covered} of ${g.total} key concepts covered · graded automatically ${esc(new Date(g.at).toLocaleTimeString())}`;
+    if(el) el.innerHTML = line;
+    else { const h = document.querySelector(".qa-head"); if(h) h.insertAdjacentHTML("afterend", `<div class="qa-grade">${line}</div>`); }
+  }, 1500);
 }
 // 🏅 the automated grader for the process questions: each question has key concepts (js/cs-course.js keys), each a group
 // of words of which any one counts. An answer's score is the share of its concepts it covers; the step's, their average.
@@ -1281,13 +1299,18 @@ function gradeAnswer(q, text){
 }
 function checkAnswers(id){
   const m = moduleById(id), a = answersOf(id); if(!m) return;
+  clearTimeout(autoGradeTimers[id]);
+  const g = gradeOf(m, a);
+  state.progress = state.progress || {}; state.progress.answerGrades = state.progress.answerGrades || {};
+  state.progress.answerGrades[id] = g;
+  saveProgress(); render(); toast(`Your answers: ${g.score}/100.`);
+}
+function gradeOf(m, a){
   const per = m.questions.map((q, j) => gradeAnswer(q, a[j]));
   const covered = per.reduce((s, x) => s + x.covered, 0), total = per.reduce((s, x) => s + x.total, 0);
   // a one-line answer can't carry the reasoning: under 25 words, the question earns at most half
   const score = Math.round(per.reduce((s, x) => s + (x.total ? x.covered / x.total : 0) * (x.words < 25 ? 0.5 : 1), 0) / per.length * 100);
-  state.progress = state.progress || {}; state.progress.answerGrades = state.progress.answerGrades || {};
-  state.progress.answerGrades[id] = { score, covered, total, at: new Date().toISOString(), per: per.map((x) => ({ c: x.covered, t: x.total, w: x.words })) };
-  saveProgress(); render(); toast(`Your answers: ${score}/100.`);
+  return { score, covered, total, at: new Date().toISOString(), auto: true, per: per.map((x) => ({ c: x.covered, t: x.total, w: x.words })) };
 }
 function qaFeedback(m, j){
   const g = ((state.progress || {}).answerGrades || {})[m.id]; if(!g || state.isAdmin) return "";

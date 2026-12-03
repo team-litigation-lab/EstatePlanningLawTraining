@@ -11,7 +11,12 @@
   .px-box:has(> .dk-desk){flex:1;min-height:0;}
   .dk-desk{flex:1;min-height:0;display:grid;grid-template-columns:minmax(360px, 44%) 1fr;gap:14px;}
   .dk-pane,.dk-work{min-height:0;}
-  .dk-work{overflow-y:auto;scrollbar-gutter:stable;padding-right:4px;}
+  .dk-work-body{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:2px;}
+  .dk-work-body > *{flex-shrink:0;}
+  /* the desk takes the whole stage: a compact header, no chip row */
+  .stage-module:has(.dk-desk) .stage-title{font-size:clamp(20px, 1.4vw + 6px, 28px) !important;margin-bottom:4px !important;}
+  .stage-module:has(.dk-desk) .stage-banner{display:none;}
+  .stage:has(.dk-desk){padding-top:12px !important;padding-bottom:12px !important;}
 }
 .dk-desk{color:var(--ink, #1E2340);}
 
@@ -23,7 +28,7 @@
 .dk-tab.on{background:#FBF9F6;color:#1E2340;}
 .dk-tab:focus-visible{outline:3px solid var(--dk-gold, #E0A43A);outline-offset:-3px;}
 .dk-doc{flex:1;min-height:0;overflow-y:auto;padding:12px 16px 16px;font-size:clamp(14.5px, .3vw + 11px, 16.5px);font-weight:600;line-height:1.5;color:#1E2340;}
-.dk-doc h4{margin:0 0 8px;font-size:clamp(16.5px, .4vw + 12px, 19px);font-weight:900;color:#1E2340;}
+.dk-doc h4{margin:0 0 8px;font-family:var(--font-ui, Inter, sans-serif);font-size:clamp(16.5px, .4vw + 12px, 19px);font-weight:900;color:#1E2340;}
 .dk-doc h5{margin:12px 0 4px;font-size:15px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;color:#7A4A1D;}
 .dk-doc p{margin:0 0 8px;}
 .dk-when{font-family:var(--dk-mono, 'IBM Plex Mono', monospace);font-weight:700;color:#7A4A1D;}
@@ -67,3 +72,20 @@
   .dk-doc{max-height:46vh;}
 }
 @media (prefers-reduced-motion: reduce){ .dk-tab{transition:none;} }
+
+/* after an answer, only the option chosen and the right one stay, so the feedback and Next fit beside the desk */
+.dk-step .px-opts:has(.px-opt:disabled) .px-opt:not(.ok):not(.bad){display:none;}
+.dk-step .px-opt{padding:8px 12px;min-height:40px;}
+.dk-step .px-fb{margin-top:6px;}
+.dk-step .px-next{margin-top:6px;}
+.dk-work-head{display:flex;flex-direction:column;gap:4px;}
+/* a short laptop screen (720-800px tall): the same desk, set a little tighter so a long question and its four options fit */
+@media (min-width: 900px) and (max-height: 820px){
+  .dk-step{padding:10px 14px;}
+  .dk-step .px-q{font-size:17px !important;line-height:1.35;margin-bottom:6px;}
+  .dk-step .px-opt{font-size:15px !important;padding:6px 11px;min-height:36px;line-height:1.3;}
+  .dk-step .px-opts{gap:5px;}
+  .dk-msg-b{font-size:15.5px !important;padding:8px 12px;}
+  .dk-msg-h{padding:6px 12px;}
+  .dk-act b{font-size:17px;}
+}

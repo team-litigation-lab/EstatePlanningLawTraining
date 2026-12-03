@@ -23,6 +23,12 @@ for f in sorted((root / "content").glob("day*.json"), key=lambda p: int(p.stem[3
     lab, kc, tk = d.get("practiceLab"), d.get("knowledgeCheck", []), d.get("takeaways", [])
     if len(kc) != 20: errors.append(f"day{n}: knowledgeCheck has {len(kc)} questions, expected 20")
     if len(tk) != 2: errors.append(f"day{n}: takeaways has {len(tk)} prompts, expected 2")
+    for t in tk:   # the Written Response's answer grader: key concepts, each a group of words of which any one counts
+        k = t.get("keys")
+        if not k or len(k) < 3 or any(not g or not all(isinstance(w, str) and w for w in g) for g in k):
+            errors.append(f"day{n}: takeaway {t['prompt'][:50]!r} needs keys: at least 3 groups of words for the answer grader")
+        elif any(not any(w.lower() in " " + t["modelAnswer"].lower() + " " for w in g) for g in k):
+            errors.append(f"day{n}: the model answer to {t['prompt'][:50]!r} misses a key concept; the grader would mark it down")
     if not lab or len(lab.get("activities", [])) != 5: errors.append(f"day{n}: practiceLab needs 5 activities")
     cf = (lab or {}).get("caseFile", {})
     for k in ("client", "matter", "summary", "people", "assets", "keyDates"):

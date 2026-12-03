@@ -86,6 +86,17 @@ function practiceRow(d, m, prog){
   if(!r || !isNum(r.best)) return { name: m.title, sub: "Practice · not run yet", score: null,
     why: ["Not run yet, so it isn't in the day's score."], great: [], wrong: [], better: [`Open ${m.title} in Day ${d.day}'s steps and play it through (${PASS} passes).`] };
   const runs = r.runs || 1, b = r.best;
+  // the Practice Lab desk's automated grader: each activity's score and the tasks that lost points, on the best run
+  if(Array.isArray(r.bestParts) && r.bestParts.length){
+    const parts = r.bestParts, missed = Array.isArray(r.bestMissed) ? r.bestMissed : [];
+    return { name: m.title, sub: `Practice Lab desk · automated grader · best of ${plural(runs, "run")}`, score: b,
+      why: [`The desk's automated grader: every task scored as it was answered, ${b} of 100 on the best run${runs > 1 && isNum(r.last) ? ` (last run ${r.last})` : ""}.`,
+        `By activity: ${parts.map((x) => `${x.label} ${x.score}`).join(" · ")}.`, passLine(b)],
+      great: parts.filter((x) => x.score >= 100).map((x) => `${x.label}: every task right.`),
+      wrong: missed.map((x) => `Activity ${x.a}, task ${x.t}: ${x.q}${x.q.length >= 140 ? "…" : ""} (${x.got}/${x.of}).`),
+      better: parts.filter((x) => x.score < PASS).map((x) => `${x.label} (${x.score}): re-read its exhibits and the client file, then run the lab again.`)
+        .concat(b < 100 && !parts.some((x) => x.score < PASS) ? ["Run the lab again and read each task's feedback before moving on."] : []) };
+  }
   return { name: m.title, sub: `Practice · best of ${plural(runs, "run")}`, score: b,
     why: [runs > 1 ? `Best of ${plural(runs, "run")}${isNum(r.last) ? ` (last run ${r.last})` : ""}: a lower run never lowers it.` : "1 run so far.",
       "Points earned out of the points there are, out of 100.", passLine(b)],

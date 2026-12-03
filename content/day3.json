@@ -1,0 +1,1656 @@
+{
+ "day": 3,
+ "title": "Succession Planning, Diverse Families, Retirement Accounts, Elder Law and Trust Funding",
+ "subtitle": "Intestate succession and the Uniform Probate Code, estate planning for diverse family structures, retirement accounts and beneficiary designations, elder law and healthcare directives, and funding a trust by retitling assets.",
+ "objective": "Equip legal virtual assistants with comprehensive knowledge and practical skills in estate planning and probate law, so they can effectively support legal professionals in tasks related to succession planning, estate administration, trust management, and elder law considerations.",
+ "learningOutcomes": [
+  "Explain what happens when a person dies intestate and outline the general order of inheritance, noting who intestacy leaves out.",
+  "Describe the purpose and articles of the Uniform Probate Code and why California practice follows the California Probate Code instead.",
+  "Identify diverse family structures (married and unmarried couples, blended families, adoption and assisted reproduction, multi-generational households) and flag them for the attorney.",
+  "Inventory a client's retirement accounts, record account details, and compare beneficiary designations with the estate plan.",
+  "Summarize the main retirement account types and the SECURE Act 10-year rule without giving clients tax or legal advice.",
+  "Distinguish the types of healthcare directives, including California's Advance Health Care Directive and the POLST, and support a compliant signing.",
+  "Prepare trust-funding paperwork by following the five retitling steps and recognizing which assets are funded by beneficiary designation instead of retitling.",
+  "Route every legal question, capacity concern and confidentiality request to the supervising attorney."
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The day's objective, agenda and introduction: succession planning and the UPC, diverse family structures, retirement accounts, elder law and healthcare directives, and trust funding.",
+   "keyPoints": [
+    "Day 3 covers five topics, from succession planning to trust funding.",
+    "Estate planning makes sure a person's assets and wishes are honored and protected after death.",
+    "Changing family structures, financial products and healthcare needs all shape a modern plan."
+   ]
+  },
+  {
+   "title": "Succession Planning and Intestacy",
+   "start": 5,
+   "end": 12,
+   "summary": "When someone dies without a valid will, intestate succession laws decide who inherits, following a hierarchy of close relatives. Intestacy leaves out unmarried partners, friends and other non-relatives.",
+   "keyPoints": [
+    "Dying without a valid will is dying 'intestate'; state law then decides who inherits.",
+    "Relying on intestacy can cause unintended exclusions and family disputes.",
+    "Unmarried partners, friends and non-relatives inherit nothing by intestacy (in California, registered domestic partners are treated as spouses).",
+    "Typical order: spouse and descendants, descendants, parents, siblings and their descendants, then more distant relatives.",
+    "A predeceased child's share usually passes to that child's own children by representation."
+   ]
+  },
+  {
+   "title": "The Uniform Probate Code",
+   "start": 13,
+   "end": 14,
+   "summary": "The UPC is a model act meant to standardize probate law across states. Only some states adopted it in full; California has its own Probate Code.",
+   "keyPoints": [
+    "The UPC is a model statute, first drafted in 1964 and finalized in 1969, updated periodically.",
+    "The slide says 18 states adopted it in full and 32 adopted parts.",
+    "California is not a UPC state; Hollister cases follow the California Probate Code."
+   ]
+  },
+  {
+   "title": "UPC Articles I-VII",
+   "start": 15,
+   "end": 21,
+   "summary": "A walk through the UPC's articles: definitions and jurisdiction, intestacy and wills, probate administration, foreign personal representatives, protection of persons under disability, nonprobate transfers, and trust administration.",
+   "keyPoints": [
+    "Article I sets definitions and court jurisdiction.",
+    "Article II covers intestate succession and wills; Article III covers probate administration.",
+    "Article IV deals with out-of-state personal representatives and ancillary administration.",
+    "Article V covers guardianship and conservatorship; Article VI covers nonprobate transfers like POD accounts and TOD deeds.",
+    "Article VII covers trust administration and trustees' duties."
+   ]
+  },
+  {
+   "title": "UPC Features and Adoption",
+   "start": 22,
+   "end": 23,
+   "summary": "The UPC's benefits: simpler probate, uniformity, protection for surviving family, and emphasis on the decedent's intent, plus a map of the states that adopted it in whole.",
+   "keyPoints": [
+    "Streamlined procedures mean faster administration with less court involvement.",
+    "Uniformity reduces differences between states.",
+    "The UPC protects surviving spouses and children and honors the decedent's intent.",
+    "The slide lists 15 full-adoption states; California is not among them."
+   ]
+  },
+  {
+   "title": "Estate Planning for Diverse Family Structures",
+   "start": 24,
+   "end": 29,
+   "summary": "Five categories of diverse families (same-sex couples, unmarried partners, blended families, adoption and assisted reproduction, multi-generational households) and why the legal assistant must spot and flag each one.",
+   "keyPoints": [
+    "Always confirm a couple's legal status: married, registered domestic partners, or neither.",
+    "Unmarried partners need explicit provisions and correct titling; watch for joint accounts and designations that contradict the plan.",
+    "Stepchildren generally do not inherit by default; flag children from earlier relationships.",
+    "Verify legal parent-child relationships for adoption, surrogacy and assisted reproduction.",
+    "Flag multi-generational households and transfers by elderly parents for the attorney."
+   ]
+  },
+  {
+   "title": "Retirement Accounts: Inventory and Account Types",
+   "start": 30,
+   "end": 39,
+   "summary": "How to inventory retirement assets and the main account types: Traditional and Roth IRAs, 401(k) and Roth 401(k), 403(b), SIMPLE IRA, SEP IRA and 457(b).",
+   "keyPoints": [
+    "Record each account's type, number, institution, balance, plan documents and latest beneficiary form.",
+    "Traditional accounts are funded pretax and taxed on withdrawal; Roth accounts are funded after tax with qualified withdrawals tax-free.",
+    "RMDs now start at age 73 (75 for people born in 1960 or later); some slide figures are dated.",
+    "Contribution limits and income phase-outs change every year, so check current IRS figures."
+   ]
+  },
+  {
+   "title": "Beneficiary Designations and Coordination",
+   "start": 40,
+   "end": 44,
+   "summary": "Beneficiary designations control retirement accounts regardless of the will or trust, so they must be reviewed, coordinated with the plan, and kept current, including SECURE Act payout rules and see-through trusts.",
+   "keyPoints": [
+    "Beneficiary designations supersede wills and trusts.",
+    "Confirm primary and contingent beneficiaries and update after marriage, divorce or a birth.",
+    "Under the SECURE Act most non-spouse beneficiaries must empty an inherited account within 10 years; eligible designated beneficiaries have exceptions.",
+    "A trust named as beneficiary should qualify as a see-through trust; the attorney decides.",
+    "Review plans regularly and keep current through professional resources."
+   ]
+  },
+  {
+   "title": "Elder Law and Healthcare Directives",
+   "start": 45,
+   "end": 51,
+   "summary": "Elder law covers estate planning, long-term care and healthcare decisions. The types of healthcare directives: living will, healthcare power of attorney, advance directive, mental health treatment declaration and POLST.",
+   "keyPoints": [
+    "Healthcare directives make sure medical wishes are followed when a person cannot speak for themselves.",
+    "A living will states treatment wishes; a healthcare power of attorney names a decision-maker.",
+    "California's Advance Health Care Directive combines both in one document.",
+    "A POLST is a medical order signed with a physician, nurse practitioner or physician assistant, not a law-firm document."
+   ]
+  },
+  {
+   "title": "Legal Considerations in Elder Law",
+   "start": 52,
+   "end": 54,
+   "summary": "Attorneys make sure directives meet state witnessing and notarization rules and recommend regular reviews. Funding the trust and clear family communication prevent probate problems and conflicts.",
+   "keyPoints": [
+    "Directives must be witnessed or notarized as state law requires.",
+    "Review directives after major life events or health changes.",
+    "An unfunded trust can leave assets in probate.",
+    "Talking through wishes with family and agents prevents conflict in emergencies."
+   ]
+  },
+  {
+   "title": "Trust Funding: Retitling Assets",
+   "start": 55,
+   "end": 58,
+   "summary": "The five steps to retitle assets into a trust, the common assets to retitle and how, and the assets (retirement accounts, life insurance) that are funded by beneficiary designation instead.",
+   "keyPoints": [
+    "Five steps: inventory, consult professionals, execute transfer documents, update records, maintain documentation.",
+    "Real estate moves by a new deed recorded with the county recorder.",
+    "Banks retitle accounts or may require a new account in the trust's name; personal property moves by assignment.",
+    "Retirement accounts and life insurance are not retitled; the trust can be named beneficiary if the attorney so directs."
+   ]
+  },
+  {
+   "title": "Document Automation Tools and Close",
+   "start": 59,
+   "end": 60,
+   "summary": "A table of common document automation platforms used by firms, and the closing slide.",
+   "keyPoints": [
+    "HotDocs, Lawyaw, Gavel, Woodpecker, DocuSign CLM and Smokeball / Clio Grow automate drafting and workflows.",
+    "Automation speeds up attorney-approved templates; it never replaces the attorney's review."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Intestate",
+   "definition": "Dying without a valid will. The estate then passes under the state's intestate succession laws (in California, Probate Code sections 6400 and following)."
+  },
+  {
+   "term": "Intestate succession",
+   "definition": "The statutory order of heirs who inherit when there is no valid will, generally spouse and descendants first, then parents, siblings and more distant relatives."
+  },
+  {
+   "term": "Representation",
+   "definition": "The rule that a predeceased heir's share passes to that heir's own descendants, such as grandchildren taking their deceased parent's share."
+  },
+  {
+   "term": "Uniform Probate Code (UPC)",
+   "definition": "A model probate statute first drafted in 1964 and finalized in 1969, adopted in whole by some states and in part by others. California has not adopted it and uses its own Probate Code."
+  },
+  {
+   "term": "Personal representative",
+   "definition": "The executor (named in a will) or administrator (appointed by the court) who manages and distributes a probate estate."
+  },
+  {
+   "term": "Ancillary administration",
+   "definition": "A secondary probate in another state where the decedent owned property, such as out-of-state real estate not held in a trust."
+  },
+  {
+   "term": "Nonprobate transfer",
+   "definition": "A transfer at death that bypasses probate, such as joint tenancy, payable-on-death accounts, transfer-on-death deeds, beneficiary designations and trust assets."
+  },
+  {
+   "term": "Registered domestic partner",
+   "definition": "A couple registered with the California Secretary of State. Under California law they have the same rights as spouses, including inheritance rights."
+  },
+  {
+   "term": "Blended family",
+   "definition": "A family that includes stepchildren or children from earlier relationships. Stepchildren generally do not inherit by intestacy unless adopted."
+  },
+  {
+   "term": "Beneficiary designation",
+   "definition": "A form filed with an account custodian, plan or insurer naming who receives the asset at death. It controls over the will or trust."
+  },
+  {
+   "term": "Primary and contingent beneficiary",
+   "definition": "The primary beneficiary receives the asset first; the contingent beneficiary receives it if no primary beneficiary survives."
+  },
+  {
+   "term": "Required Minimum Distribution (RMD)",
+   "definition": "The minimum amount that must be withdrawn each year from traditional retirement accounts, now starting at age 73 (75 for people born in 1960 or later) under SECURE 2.0."
+  },
+  {
+   "term": "SECURE Act 10-year rule",
+   "definition": "For deaths after 2019, most designated beneficiaries who are not eligible designated beneficiaries must empty an inherited retirement account by the end of the tenth year after the owner's death."
+  },
+  {
+   "term": "Eligible designated beneficiary",
+   "definition": "A beneficiary exempt from the 10-year rule: the surviving spouse, the owner's minor child (until age 21), a disabled or chronically ill person, or someone not more than 10 years younger than the owner."
+  },
+  {
+   "term": "See-through trust",
+   "definition": "A trust named as a retirement-account beneficiary that meets IRS requirements so its beneficiaries are treated as designated beneficiaries for payout purposes."
+  },
+  {
+   "term": "Advance Health Care Directive",
+   "definition": "California's combined healthcare document (Probate Code section 4701 form) that appoints a health care agent and states treatment instructions. It must be signed before two qualified witnesses or a notary."
+  },
+  {
+   "term": "Living will",
+   "definition": "A document stating which medical treatments a person wants or refuses in end-of-life situations, such as resuscitation or mechanical ventilation."
+  },
+  {
+   "term": "Healthcare power of attorney",
+   "definition": "A document naming a trusted agent to make healthcare decisions if the person cannot. Also called a health care proxy."
+  },
+  {
+   "term": "POLST",
+   "definition": "Physician Orders for Life-Sustaining Treatment: a medical order signed by the patient (or decision-maker) and a physician, nurse practitioner or physician assistant, used in a medical crisis."
+  },
+  {
+   "term": "Trust funding",
+   "definition": "Retitling assets into the name of the trustee of a trust, or naming the trust as beneficiary, so the trust controls them and they avoid probate."
+  },
+  {
+   "term": "Trust transfer deed",
+   "definition": "A deed that moves real property from the owner into the owner's revocable trust. It is recorded with the county recorder (for Pasadena, the Los Angeles County Registrar-Recorder/County Clerk)."
+  },
+  {
+   "term": "Assignment of personal property",
+   "definition": "A document listing and assigning tangible items such as jewelry, art and collectibles to the trust."
+  },
+  {
+   "term": "Certification of trust",
+   "definition": "A short statement under Probate Code section 18100.5 confirming the trust exists and the trustee's powers, given to banks instead of the full trust."
+  },
+  {
+   "term": "Document automation",
+   "definition": "Software such as HotDocs or Lawyaw that generates documents from approved templates and intake data using if-then rules."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Estate Planning Law - Day 3",
+   "text": "Title slide: 'Estate Planning Law, Day 3' with the Legal Support Help logo, above a photo of a smiling older couple talking with a woman seen from behind, as in a client meeting."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: Equip Legal Virtual Assistants with comprehensive knowledge and practical skills in Estate Planning and Probate Law, enabling them to effectively support legal professionals in tasks related to succession planning, Estate Administration, Trust Management, and Elder Law considerations. (Shown beside a graphic of person icons gathered on a target.)"
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training Agenda: Succession Planning and the Uniform Probate Code (UPC); Estate Planning for Diverse Family Structures; Retirement Accounts and Estate Planning; Elder Law and Healthcare Directives; Trust Funding: Retitling Assets to Align with Estate Plans."
+  },
+  {
+   "n": 4,
+   "title": "Introduction",
+   "text": "Introduction: Estate Planning is a fundamental aspect of ensuring that an individual's assets and wishes are honored and protected after their passing. With the evolving nature of family structures, financial instruments, and healthcare considerations, it is imperative to have a comprehensive understanding of the various components that constitute effective Estate Planning. (Shown beside photo strips of a professional gesturing across a desk with a gavel and a calculator.)"
+  },
+  {
+   "n": 5,
+   "title": "Succession Planning: Dying Intestate",
+   "text": "Succession Planning: When an individual passes away without a valid will, a situation known as dying 'intestate', their estate is distributed according to the laws of intestate succession. These laws establish a hierarchy of heirs and delineate how assets are allocated among them."
+  },
+  {
+   "n": 6,
+   "title": "Succession Planning: Why Plan",
+   "text": "Succession Planning: Relying only on intestate succession laws can result in unintended exclusions or disputes among heirs. To ensure assets are distributed as desired, engaging in comprehensive estate planning, including a valid will and necessary legal documents, is recommended."
+  },
+  {
+   "n": 7,
+   "title": "Succession Planning: Who Intestacy Leaves Out",
+   "text": "Succession Planning: It is important to note that intestate succession laws do not recognize non-relatives, unmarried partners, or friends, regardless of the closeness of the relationship. Therefore, without a valid will, these individuals would not inherit any portion of the estate."
+  },
+  {
+   "n": 8,
+   "title": "Order of Inheritance 1: Surviving Spouse and Descendants",
+   "text": "Succession Planning: Intestate succession laws vary by jurisdiction but generally prioritize the decedent's closest relatives. The typical order of inheritance is as follows. 1. Surviving spouse and descendants: if the decedent is survived by a spouse and children, the estate is usually divided between them. The exact division depends on whether the children are also the children of the surviving spouse."
+  },
+  {
+   "n": 9,
+   "title": "Order of Inheritance 2: Descendants",
+   "text": "Succession Planning, typical order of inheritance. 2. Descendants: in the absence of a surviving spouse, the decedent's children inherit the estate equally. If a child has predeceased the decedent, that child's share typically passes to their own children (the decedent's grandchildren) by representation."
+  },
+  {
+   "n": 10,
+   "title": "Order of Inheritance 3: Parents",
+   "text": "Succession Planning, typical order of inheritance. 3. Parents: if there are no surviving spouse or descendants, the decedent's parents inherit the estate equally."
+  },
+  {
+   "n": 11,
+   "title": "Order of Inheritance 4: Siblings and Their Descendants",
+   "text": "Succession Planning, typical order of inheritance. 4. Siblings and their descendants: if the decedent has no surviving spouse, descendants, or parents, the estate passes to siblings. If a sibling has predeceased the decedent, their share goes to their descendants."
+  },
+  {
+   "n": 12,
+   "title": "Order of Inheritance 5: Extended Relatives",
+   "text": "Succession Planning, typical order of inheritance. 5. Extended relatives: in the absence of the above relatives, the estate may be distributed to more distant relatives such as grandparents, aunts, uncles, and cousins, following the specific rules of the jurisdiction."
+  },
+  {
+   "n": 13,
+   "title": "Uniform Probate Code (UPC)",
+   "text": "Uniform Probate Code (UPC): The UPC standardizes probate laws to simplify processes across jurisdictions. Although not fully adopted by all states, it serves as a model for many. The UPC's intestate succession rules reflect the presumed intent of individuals, ensuring fair asset distribution among surviving family members."
+  },
+  {
+   "n": 14,
+   "title": "UPC Quick Guide",
+   "text": "UPC Quick Guide: The UPC is an act that governs probate laws. Only 18 states have adopted the UPC in its entirety. 32 states have only adopted fragments and pieces of the UPC. The UPC was originally drafted in 1964 and finalized in 1969. The UPC has been updated periodically, with the latest update occurring in 2019. The UPC has 8 articles surrounding the probate process. Those 8 UPC articles are broken down into detailed subsections."
+  },
+  {
+   "n": 15,
+   "title": "UPC Article I: General Provisions and Jurisdiction",
+   "text": "Overview of the UPC, Article I: General Provisions, Definitions, and Probate Jurisdiction of Court. Purpose: establishes foundational definitions and outlines the jurisdictional framework for probate courts. Key elements: defines essential terms such as 'Decedent,' 'Personal Representative,' and 'Interested Persons'; determines which state courts have authority over probate matters, especially in cases involving assets in multiple states. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S., focusing on consistency and efficiency in estate administration."
+  },
+  {
+   "n": 16,
+   "title": "UPC Article II: Intestate Succession and Wills",
+   "text": "Overview of the UPC, Article II: Intestate Succession and Wills. Purpose: governs the distribution of estates for individuals who die with or without a valid will. Key elements: outlines the hierarchy of heirs in intestate succession, prioritizing spouses and children; provides rules for the execution, revocation, and contesting of wills; addresses the treatment of adopted children, stepchildren, and other family dynamics. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S."
+  },
+  {
+   "n": 17,
+   "title": "UPC Article III: Probate of Wills and Administration",
+   "text": "Overview of the UPC, Article III: Probate of Wills and Administration. Purpose: details procedures for the probate process, including the roles and responsibilities of personal representatives. Key elements: describes the steps for initiating probate proceedings; outlines the duties of executors or administrators in managing and distributing the estate; provides guidelines for informal and formal probate processes. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S."
+  },
+  {
+   "n": 18,
+   "title": "UPC Article IV: Foreign Personal Representatives",
+   "text": "Overview of the UPC, Article IV: Foreign Personal Representatives; Ancillary Administration. Purpose: addresses the administration of estates involving out-of-state personal representatives. Key elements: establishes procedures for recognizing and authorizing foreign personal representatives; facilitates the administration of assets located in multiple jurisdictions. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S."
+  },
+  {
+   "n": 19,
+   "title": "UPC Article V: Protection of Persons Under Disability",
+   "text": "Overview of the UPC, Article V: Protection of Persons Under Disability and Their Property. Purpose: provides guidelines for guardianship and the protection of individuals unable to manage their affairs. Key elements: sets standards for appointing guardians or conservators; defines the responsibilities and limitations of guardianship roles; ensures the rights and best interests of incapacitated individuals are upheld. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S."
+  },
+  {
+   "n": 20,
+   "title": "UPC Article VI: Non-Probate Transfers on Death",
+   "text": "Overview of the UPC, Article VI: Non-Probate Transfers on Death. Purpose: outlines rules for transfers that bypass the probate process, such as joint tenancies and beneficiary designations. Key elements: recognizes the validity of non-probate transfers like payable-on-death accounts and transfer-on-death deeds; provides clarity on the rights of beneficiaries in non-probate transfers. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S."
+  },
+  {
+   "n": 21,
+   "title": "UPC Article VII: Trust Administration",
+   "text": "Overview of the UPC, Article VII: Trust Administration. Purpose: focuses on the management and administration of trusts. Key elements: recognizes the validity of non-probate transfers like payable-on-death accounts and transfer-on-death deeds; defines the duties and powers of trustees; outlines procedures for trust modification, termination, and dispute resolution; ensures that trusts are administered in accordance with the settlor's intent and beneficiaries' interests. Footer: The UPC is a model statute aimed at unifying probate laws in the U.S."
+  },
+  {
+   "n": 22,
+   "title": "UPC Key Features and Benefits",
+   "text": "UPC Key Features and Benefits. Simplification of probate process: introduces streamlined procedures for faster estate administration with less court involvement. Uniformity across jurisdictions: creates a consistent legal framework to reduce discrepancies in probate laws between states. Protection for surviving family members: safeguards the rights of surviving spouses and children in estate distribution. Emphasis on decedent's intent: prioritizes honoring the deceased's wishes in will interpretation."
+  },
+  {
+   "n": 23,
+   "title": "States That Adopted the UPC",
+   "text": "Uniform Probate Code (UPC): While the UPC was intended for nationwide adoption, only a subset of states have enacted it in its entirety. As of the latest updates, the following states have adopted the UPC in whole: Alaska, Arizona, Colorado, Hawaii, Idaho, Maine, Michigan, Minnesota, Montana, Nebraska, New Mexico, North Dakota, South Carolina, South Dakota, and Utah. (Shown beside a U.S. map titled 'Uniform Probate Code: visual comparison of Uniform Probate Code adoption across the United States', which shades the listed states and also Massachusetts, New Jersey and Georgia; California is not shaded. Image source: Atticus Resources.)"
+  },
+  {
+   "n": 24,
+   "title": "Diverse Family Structures: Same-Sex Couples",
+   "text": "Understanding Diverse Family Structures in Estate Planning, key categories. 1. Same-sex couples (married and unmarried). Married: same-sex marriages are federally recognized and have equal rights under law in all 50 states, including spousal inheritance rights, elective shares, and survivorship. Unmarried: couples who live together but are not legally married may not be entitled to inherit under intestate succession laws; estate planning tools (e.g., wills, trusts, health care proxies) are essential to ensure their rights are protected. Tip for Legal VAs: always clarify the legal status of the couple, as rights and protections differ significantly. (Shown beside a photo of many hands forming a heart.)"
+  },
+  {
+   "n": 25,
+   "title": "Diverse Family Structures: Unmarried Partners",
+   "text": "Key categories. 2. Unmarried partners (opposite-sex or same-sex): unmarried couples, regardless of the duration of the relationship, have no automatic inheritance rights in most jurisdictions. Planning must include explicit designation in all documents: wills, trusts, powers of attorney, and health care directives. Real property and financial assets must be titled to reflect ownership and survivorship intent. Watch for: joint bank accounts, joint tenancy deeds, or beneficiary designations that may contradict the client's wishes."
+  },
+  {
+   "n": 26,
+   "title": "Diverse Family Structures: Blended Families",
+   "text": "Key categories. 3. Blended families with stepchildren: stepchildren do not inherit by default unless they are legally adopted. A biological child from a previous relationship may unintentionally be disinherited if the estate plan doesn't address them specifically. Legal conflicts often arise when a stepparent inherits everything, excluding the deceased's biological children. Legal VA task: flag when children from previous relationships are mentioned so they can be properly incorporated into the plan."
+  },
+  {
+   "n": 27,
+   "title": "Diverse Family Structures: Adoption, Surrogacy, Assisted Reproduction",
+   "text": "Key categories. 4. Families formed through adoption, surrogacy, or assisted reproduction: legally adopted children are treated as biological children under the law. Children born via surrogacy or assisted reproduction may face legal ambiguity depending on state law and whether the intended parents are listed on the birth certificate. There may be a need for court orders of parentage or formal guardianship appointments. Be aware: verify legal parent-child relationships before assuming inheritance rights."
+  },
+  {
+   "n": 28,
+   "title": "Diverse Family Structures: Multi-Generational Households",
+   "text": "Key categories. 5. Multi-generational households: many families live in households with grandparents, aunts/uncles, or adult children all sharing responsibility. Property and decision-making authority may be informally shared, but formal documentation is needed to reflect who controls or inherits what. In some cases, elderly parents may transfer assets without understanding gift tax or Medicaid implications. Legal VA reminder: flag households where multiple generations reside or support one another financially; planning should reflect actual roles, not just legal titles."
+  },
+  {
+   "n": 29,
+   "title": "Takeaway for Legal Virtual Assistants",
+   "text": "Takeaway for Legal Virtual Assistants: Understanding the composition of a client's family is not just a social issue; it is a legal necessity. Being proactive in identifying diverse family structures allows you to help prevent litigation and will contests; assist attorneys in preparing inclusive, legally sound estate plans; and provide compassionate and accurate support for clients whose families fall outside the legal 'default' norms."
+  },
+  {
+   "n": 30,
+   "title": "Retirement Accounts: 1. Inventory and Document",
+   "text": "Retirement Accounts and Estate Planning. 1. Inventory and document retirement accounts: begin by compiling a comprehensive list of the client's retirement assets. Types of accounts: identify all retirement accounts, such as Traditional IRAs, Roth IRAs, 401(k)s, 403(b)s, and other tax-advantaged plans. Account details: for each account, record the account number, financial institution, current balance, and any associated plan documents. Beneficiary designations: obtain and review the latest beneficiary designation forms to ensure they align with the client's current intentions. (Shown beside a photo of a hand writing on an 'Inventory' form.)"
+  },
+  {
+   "n": 31,
+   "title": "Traditional IRA",
+   "text": "Tax-Advantaged Retirement Accounts: Traditional IRA (Individual Retirement Account). A Traditional IRA is a way to save for retirement that gives you tax advantages. It was established in the United States by the Employee Retirement Income Security Act of 1974 (ERISA) (Pub. L. 93-406, 88 Stat. 829, enacted September 2, 1974, codified in part at 29 U.S.C. ch. 18). Eligibility: available to individuals with earned income; deductibility may be limited based on income and participation in employer-sponsored plans. Withdrawals: Required Minimum Distributions (RMDs) begin at age 73; early withdrawals before age 59 1/2 may incur penalties."
+  },
+  {
+   "n": 32,
+   "title": "Five Things to Know About Traditional IRAs",
+   "text": "Traditional IRA infographic, '5 Things to Know About Traditional IRAs' (MembersFirst): 1. Contributions aren't taxed, but withdrawals during retirement are. 2. Contributions may be tax-deductible. 3. Investment earnings aren't taxed. 4. No income limits for contributors. 5. No contributions are allowed past age 70 1/2."
+  },
+  {
+   "n": 33,
+   "title": "Roth IRA",
+   "text": "Tax-Advantaged Retirement Accounts: Roth IRA. A Roth IRA is a tax-advantaged individual retirement account in the U.S. that allows for tax-free withdrawals and growth, unlike most retirement plans that provide tax reductions on contributions. Eligibility: subject to income limits; for 2025, contributions phase out between $146,000 and $161,000 for single filers, and between $230,000 and $240,000 for married couples filing jointly. Withdrawals: no RMDs during the account holder's lifetime; contributions can be withdrawn anytime; earnings can be withdrawn tax-free after age 59 1/2, provided the account has been open for at least five years."
+  },
+  {
+   "n": 34,
+   "title": "Roth IRA: How It Works",
+   "text": "Roth IRA infographic, 'Retirement Savings Accounts with Big Benefits'. How it works: 1. open an account; 2. contribute after-tax money; 3. money grows tax free; 4. withdraw tax free in retirement. Benefits: can withdraw contributions penalty-free anytime; use for a first-time home purchase; many investment choices. Main difference: a Traditional IRA is contributed pretax, grows tax deferred, and you pay taxes on withdrawals; a Roth IRA is contributed after tax, grows tax free, and has no taxes on withdrawals. Great choice if you're in a low tax bracket now and may be in a higher one in retirement."
+  },
+  {
+   "n": 35,
+   "title": "401(k) Plan",
+   "text": "Tax-Advantaged Retirement Accounts: 401(k) Plan. A 401(k) plan is a company-sponsored retirement account in which employees can contribute a percentage of their income. Employers often offer to match at least some of these contributions. Eligibility: offered by employers to their employees; employers may provide matching contributions. Contribution limits: for 2025, the limit is $23,500, with an additional $7,500 catch-up contribution allowed for those aged 50 or older. Withdrawals: RMDs begin at age 73 for traditional 401(k)s; early withdrawals before age 59 1/2 may incur penalties."
+  },
+  {
+   "n": 36,
+   "title": "Five Rules for Roth 401(k) Withdrawals",
+   "text": "401(k) Plan infographic, 'Five Rules for Roth 401(k) Withdrawals': 1. Qualified withdrawals are tax-free. 2. You must follow the five-year rule. 3. You can roll over a Roth 401(k) to a Roth IRA. 4. Early withdrawal penalties apply before you're 59 1/2. 5. You may be able to borrow against your Roth 401(k)."
+  },
+  {
+   "n": 37,
+   "title": "403(b) Plan",
+   "text": "Tax-Advantaged Retirement Accounts: 403(b) Plan. A 403(b) plan (also called a tax-sheltered annuity or TSA plan) is a retirement plan offered by public schools and certain 501(c)(3) tax-exempt organizations. Employees save for retirement by contributing to individual accounts; employers can also contribute to employees' accounts. Eligibility: available to employees of public schools, certain non-profit organizations, and ministers. Contribution limits: same as 401(k) plans. Withdrawals: subject to RMDs and early withdrawal penalties, similar to 401(k)s."
+  },
+  {
+   "n": 38,
+   "title": "403(b) Quick Facts",
+   "text": "403(b) Quick Facts infographic (The Motley Fool): 1. When you make a withdrawal from a standard 403(b) account, the amount distributed to you is taxed at your regular income tax rate. 2. The rule of 55: 403(b) account holders can start taking distributions in the year they leave work as long as they turn 55 or older in that same year. 3. You can roll over a 403(b) into an IRA, a SEP IRA, a SIMPLE IRA, a 457(b), a 401(k), or even another 403(b). 4. A 403(b) account has required minimum distributions (RMDs) beginning at 72. 5. You can take a loan of up to $50,000 or 50% of your account balance."
+  },
+  {
+   "n": 39,
+   "title": "Other Tax-Advantaged Plans",
+   "text": "Other Tax-Advantaged Plans: SIMPLE IRA, designed for small businesses; allows both employer and employee contributions with simpler administration. SEP IRA, suited for self-employed individuals and small business owners; allows higher contribution limits based on income. 457(b) Plan, offered to state and local government employees and certain non-profit organizations; allows for additional catch-up contributions. (Shown beside an illustration of a woman with framed charts, a calendar and a money bag.)"
+  },
+  {
+   "n": 40,
+   "title": "Retirement Accounts: 2. Review and Update Beneficiary Designations",
+   "text": "Retirement Accounts and Estate Planning. 2. Review and update beneficiary designations: beneficiary designations on retirement accounts supersede instructions in wills or trusts. To ensure consistency: Primary and contingent beneficiaries, confirm that both primary and contingent beneficiaries are correctly designated. Life events, advise clients to update beneficiary designations following significant life events such as marriage, divorce, or the birth of a child. Avoid probate, proper designations help assets pass directly to beneficiaries, bypassing the probate process."
+  },
+  {
+   "n": 41,
+   "title": "Retirement Accounts: 3. Tax Implications and Distribution",
+   "text": "Retirement Accounts and Estate Planning. 3. Understand tax implications and distribution: different retirement accounts have varying tax treatments and distribution requirements. Traditional accounts: distributions are typically taxable. Roth accounts: qualified distributions are generally tax-free. Required Minimum Distributions (RMDs): ensure clients are aware of RMD rules, which mandate withdrawals starting at a certain age, to avoid penalties. SECURE Act considerations: the SECURE Act has altered distribution timelines for beneficiaries, notably requiring most non-spouse beneficiaries to withdraw the entire account within 10 years."
+  },
+  {
+   "n": 42,
+   "title": "Retirement Accounts: 4. Coordinate with Estate Planning Documents",
+   "text": "Retirement Accounts and Estate Planning. 4. Coordinate with estate planning documents: ensure that retirement account plans are harmonized with other estate planning documents. Wills and trusts: verify that these documents do not conflict with beneficiary designations. Trusts as beneficiaries: if a trust is named as a beneficiary, ensure it qualifies as a 'see-through' trust to maintain favorable tax treatment."
+  },
+  {
+   "n": 43,
+   "title": "Retirement Accounts: 5. Regular Reviews and Updates",
+   "text": "Retirement Accounts and Estate Planning. 5. Maintain regular reviews and updates: estate plans should be dynamic, reflecting changes in laws and personal circumstances. Periodic reviews: schedule regular reviews of all estate planning documents and beneficiary designations. Legislative changes: stay informed about changes in tax laws and retirement account regulations that may impact estate planning strategies."
+  },
+  {
+   "n": 44,
+   "title": "Retirement Accounts: 6. Utilize Professional Resources",
+   "text": "Retirement Accounts and Estate Planning. 6. Utilize professional resources: enhance your knowledge and stay current with professional resources. Estate planning publications: consult authoritative guides such as the Estate Planning for Retirement Benefits handbook for in-depth analysis and practical advice. Continuing education: engage in seminars and courses focused on estate and retirement planning to stay abreast of best practices."
+  },
+  {
+   "n": 45,
+   "title": "Elder Law: Legal Matters for Older Adults",
+   "text": "Elder Law and Healthcare Directives: Understanding the legal matters for older adults. Elder law addresses legal concerns pertinent to older adults, such as estate planning, long-term care, and healthcare decision-making. A vital aspect of this field is the creation of healthcare directives, legal documents designed to guarantee that an individual's medical preferences are respected when they can no longer communicate their wishes. (Shown with a photo of an older person's hand on a cane held by a younger hand.)"
+  },
+  {
+   "n": 46,
+   "title": "Understanding Healthcare Directives",
+   "text": "Elder Law and Healthcare Directives: Understanding healthcare directives. Healthcare directives are legal instruments that outline an individual's preferences for medical treatment in situations where they cannot make decisions themselves. These directives guide healthcare providers and family members, ensuring that medical care aligns with the individual's values and desires."
+  },
+  {
+   "n": 47,
+   "title": "Types of Healthcare Directives: Living Will",
+   "text": "Types of healthcare directives. Living Will: specifies the types of medical treatments an individual wishes to receive or avoid in end-of-life situations, such as resuscitation or mechanical ventilation."
+  },
+  {
+   "n": 48,
+   "title": "Types of Healthcare Directives: Healthcare Power of Attorney",
+   "text": "Types of healthcare directives. Healthcare Power of Attorney (Health Care Proxy): designates a trusted person to make healthcare decisions on the individual's behalf if they become incapacitated."
+  },
+  {
+   "n": 49,
+   "title": "Types of Healthcare Directives: Advance Directive",
+   "text": "Types of healthcare directives. Advance Directive: a comprehensive document that may combine elements of a living will and healthcare power of attorney, detailing treatment preferences and appointing a decision-maker."
+  },
+  {
+   "n": 50,
+   "title": "Types of Healthcare Directives: Mental Health Treatment Preference Declaration",
+   "text": "Types of healthcare directives. Mental Health Treatment Preference Declaration: specifies preferences for mental health treatments, such as consent or refusal of certain therapies, in the event of mental incapacity."
+  },
+  {
+   "n": 51,
+   "title": "Types of Healthcare Directives: POLST",
+   "text": "Types of healthcare directives. Physician Orders for Life-Sustaining Treatment (POLST): a medical order indicating a patient's preferences regarding treatments commonly used in a medical crisis."
+  },
+  {
+   "n": 52,
+   "title": "Legal Considerations in Elder Law",
+   "text": "Legal Considerations in Elder Law: Elder law attorneys help clients create healthcare directives that meet state laws, ensuring proper witnessing and notarization. They recommend regular reviews and updates, particularly after major life events or health changes. (Shown beside a photo of a team gathered around a laptop at a table.)"
+  },
+  {
+   "n": 53,
+   "title": "Legal Considerations: Funding the Trust",
+   "text": "Legal Considerations in Elder Law: Properly funding an individual's trust by retitling assets is essential for an effective estate plan, as neglecting this can lead to probate issues. Regular reviews and updates of their trust and assets ensure alignment with your current wishes and circumstances."
+  },
+  {
+   "n": 54,
+   "title": "Legal Considerations: Importance of Communication",
+   "text": "Legal Considerations in Elder Law: Importance of communication. Creating healthcare directives is not only a legal process but also an opportunity for individuals to discuss their values and preferences with family members and designated decision-makers. Clear communication can prevent misunderstandings and conflicts during medical emergencies."
+  },
+  {
+   "n": 55,
+   "title": "Trust Funding: Steps to Retitle Assets",
+   "text": "Trust Funding: Retitling Assets to Align with Estate Plans. Steps to retitle assets. Step 1, Inventory assets: list all assets you intend to place in the trust. Step 2, Consult professionals: work with attorneys or financial advisors to understand the implications of transferring each asset. Step 3, Execute transfer documents: prepare and sign the necessary documents to transfer ownership to the trust. Step 4, Update records: ensure all titles, deeds, and account registrations reflect the trust as the owner. Step 5, Maintain documentation: keep copies of all transfer documents and maintain an updated schedule of trust assets."
+  },
+  {
+   "n": 56,
+   "title": "Trust Funding: Remember",
+   "text": "Trust Funding: Retitling Assets to Align with Estate Plans. Remember! Properly funding the trust by retitling assets is crucial to the effectiveness of your client's estate plan. Neglecting this step can result in assets being subject to probate, contrary to the trust's purpose. Regular reviews and updates to your trust and its assets ensure that your estate plan remains aligned with your current wishes and circumstances."
+  },
+  {
+   "n": 57,
+   "title": "Common Assets to Retitle into a Trust",
+   "text": "Trust Funding: Common assets to retitle into a trust. Real estate: transfer ownership by executing a new deed that names the trust as the owner; this may require recording the deed with the local county recorder's office. Bank accounts: contact your financial institution to change the account title to the name of the trust; some banks may require opening a new account under the trust's name. Investment accounts: work with your brokerage to retitle accounts or designate the trust as the beneficiary. Vehicles: depending on state laws, you may retitle vehicles in the name of the trust or designate the trust as a transfer-on-death beneficiary. Personal property: items like jewelry, art, or collectibles can be transferred using an Assignment of Property document, which lists and assigns these items to the trust. Business interests: transfer ownership of business entities, such as LLCs or partnerships, by updating ownership documents to reflect the trust as the new owner."
+  },
+  {
+   "n": 58,
+   "title": "Assets Typically Not Retitled",
+   "text": "Assets Typically Not Retitled. Retirement accounts: IRAs and 401(k)s usually cannot be retitled into a trust; instead, you can name the trust as a primary or contingent beneficiary. Life insurance policies: rather than retitling, you can name the trust as the policy's beneficiary to ensure proceeds are managed according to your estate plan. (Shown beside a photo of a model house being handed from one person to another.)"
+  },
+  {
+   "n": 59,
+   "title": "Contract Automation and Document Generation Tools",
+   "text": "Contract Automation & Document Generation Tools: Overview of common tools and platforms (table: tool, purpose, features, notes). HotDocs: complex document automation; logical if-then rules, custom scripts; often used in estate planning and corporate work. Lawyaw: legal form automation; client intake to document flow; great for state-specific forms. Gavel.io (formerly Documate): document workflow builder; public-facing forms, APIs; good for firms with client portals. Woodpecker: MS Word plug-in; fillable fields, clause insertion; lightweight for Word-heavy firms. DocuSign CLM: contract lifecycle plus e-signature; workflow approval, redlining, signatures; best for midsize to large firms. Smokeball / Clio Grow: case management plus document generation; integrates with practice management; small to midsize firms. (Shown with a photo of people applauding in an office.)"
+  },
+  {
+   "n": 60,
+   "title": "Thank You",
+   "text": "Closing slide: hands holding up a sign reading 'Thank You!' with the Legal Support Help logo."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Takeda File",
+  "role": "Estate planning legal assistant (VA) at Hollister Estate Planning Group",
+  "caseFile": {
+   "client": "Kenji Takeda, 67, of 1462 Arbor Crest Lane, Pasadena, CA 91104",
+   "matter": "Restatement of the Kenji Takeda Revocable Trust, pour-over will, Advance Health Care Directive, durable power of attorney, beneficiary-designation updates and trust funding",
+   "summary": "Kenji Takeda is a 67-year-old retired aerospace engineer and widower; his wife Naomi died in 2015. He has two adult children from that marriage, Daniel (41, Portland, Oregon) and Emi (38, South Pasadena). For nine years he has lived with his partner Linda Marsh (64); they are not married and are not registered domestic partners. Linda's son Tyler Marsh (31) is close to Kenji but was never adopted. Kenji's mother, Haruko Takeda (92), lives in his home, and he pays for her in-home caregiver. In 2019 another firm (since closed) prepared the Kenji Takeda Revocable Trust, but when Kenji refinanced in 2021 the lender had the house deeded back to him individually and it was never returned to the trust. His 401(k) still names Naomi as primary beneficiary, and his brokerage account is held in joint tenancy with Linda. Kenji was referred by his financial advisor, Grant Whitfield, and met Atty. Hollister on December 3. He is having knee-replacement surgery on December 15 and wants his new documents signed before then. Atty. Hollister has designed the plan: a restated trust that lets Linda live in the house for her lifetime, sets aside funds for Haruko's care, leaves $25,000 to Tyler and the rest equally to Daniel and Emi, plus a pour-over will, an Advance Health Care Directive naming Linda as agent and Emi as alternate, a durable power of attorney, updated beneficiary forms, and full trust funding. This week you run intake follow-up, the asset and beneficiary inventory, the beneficiary-form paperwork, the signing logistics and the funding documents. You do not advise Kenji, Linda or the children on any legal or tax question, you do not choose beneficiaries, agents or percentages, and you route every such question to Atty. Hollister.",
+   "people": [
+    {
+     "name": "Kenji Takeda",
+     "role": "Client",
+     "detail": "67 (DOB 04/22/1959), widower, retired engineer. (626) 555-0142, kenji.takeda@example.com. Prefers phone calls. Knee surgery 12/15/2026."
+    },
+    {
+     "name": "Linda Marsh",
+     "role": "Partner (unmarried, not registered domestic partners)",
+     "detail": "64, has lived with Kenji for nine years at the Arbor Crest Lane house. (626) 555-0157. Joint tenant on the brokerage account. Not a client of the firm."
+    },
+    {
+     "name": "Daniel Takeda",
+     "role": "Son",
+     "detail": "41, lives in Portland, Oregon. (503) 555-0118, daniel.takeda@example.com. Contingent beneficiary on the 401(k). Uneasy about Linda's role."
+    },
+    {
+     "name": "Emi Takeda",
+     "role": "Daughter",
+     "detail": "38, lives in South Pasadena, visits several times a week and helps with her grandmother. (626) 555-0163, emi.takeda@example.com. Named alternate health care agent."
+    },
+    {
+     "name": "Haruko Takeda",
+     "role": "Kenji's mother (lives in the home)",
+     "detail": "92, lives with Kenji and Linda with a paid in-home caregiver. Family reports she has become forgetful. Not a client of the firm."
+    },
+    {
+     "name": "Tyler Marsh",
+     "role": "Linda's son",
+     "detail": "31, Linda's son from her prior marriage; close to Kenji, never adopted by him. Kenji wants to leave him $25,000."
+    },
+    {
+     "name": "Grant Whitfield, CFP",
+     "role": "Financial advisor, Arroyo Wealth Partners",
+     "detail": "Referred Kenji to the firm. (626) 555-0181, gwhitfield@example.com. Custodian contact for the brokerage account and Roth IRA."
+    },
+    {
+     "name": "Marcus Bell",
+     "role": "Senior paralegal",
+     "detail": "Prepares the trust transfer deed and handles recording. Available as a signing witness."
+    },
+    {
+     "name": "Dana Ortiz",
+     "role": "Office manager and notary public",
+     "detail": "Notarizes at the signing ceremony; keeps the original-documents vault."
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Residence, 1462 Arbor Crest Lane, Pasadena (mortgage balance about $410,000, Crestline Home Loans)",
+     "title": "Kenji Takeda, a widower (deeded out of the trust in the 2021 refinance)",
+     "value": 1450000,
+     "passes": "Probate (until a trust transfer deed is recorded)"
+    },
+    {
+     "asset": "Foothill Federal Bank checking ...4471",
+     "title": "Kenji Takeda, Trustee of the Kenji Takeda Revocable Trust dated June 3, 2019",
+     "value": 42000,
+     "passes": "Trust"
+    },
+    {
+     "asset": "Foothill Federal Bank savings ...8820",
+     "title": "Kenji Takeda, individually, no POD beneficiary",
+     "value": 68000,
+     "passes": "Probate (until retitled)"
+    },
+    {
+     "asset": "Brokerage account, Arroyo Wealth Partners ...3307",
+     "title": "Kenji Takeda and Linda Marsh, joint tenants with right of survivorship",
+     "value": 310000,
+     "passes": "Joint tenancy (to Linda outright)"
+    },
+    {
+     "asset": "Verdugo Aerospace 401(k) Plan (administrator: Summit Retirement Services)",
+     "title": "Kenji Takeda, participant. Primary beneficiary: Naomi Takeda (deceased 2015). Contingent: Daniel and Emi, 50/50",
+     "value": 780000,
+     "passes": "Beneficiary designation"
+    },
+    {
+     "asset": "Roth IRA, Arroyo Wealth Partners ...5512",
+     "title": "Kenji Takeda. Beneficiaries: Daniel and Emi, 50/50",
+     "value": 165000,
+     "passes": "Beneficiary designation"
+    },
+    {
+     "asset": "Term life insurance, Pacific Crest Life policy ...0921",
+     "title": "Owner/insured Kenji Takeda. Beneficiary: Trustee of the 2019 trust",
+     "value": 250000,
+     "passes": "Beneficiary designation (to the trust)"
+    },
+    {
+     "asset": "Japanese woodblock print collection (12 prints, 2024 appraisal)",
+     "title": "Kenji Takeda, no assignment to the trust",
+     "value": 35000,
+     "passes": "Probate (until assigned to the trust)"
+    }
+   ],
+   "keyDates": [
+    {
+     "date": "12/03/2026",
+     "item": "Initial consultation with Atty. Hollister (held)."
+    },
+    {
+     "date": "12/09/2026",
+     "item": "Draft documents posted to the client portal for Kenji's review."
+    },
+    {
+     "date": "12/11/2026",
+     "item": "10:00 a.m. signing ceremony at the Pasadena office (Suite 900)."
+    },
+    {
+     "date": "12/15/2026",
+     "item": "Kenji's knee-replacement surgery at Arroyo Valley Medical Center."
+    },
+    {
+     "date": "01/08/2027",
+     "item": "Trust-funding follow-up call with Kenji and Marcus Bell."
+    }
+   ]
+  },
+  "activities": [
+   {
+    "id": "d3a1",
+    "title": "Opening the Takeda File: Family Picture and First Calls",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     24,
+     25,
+     26,
+     28
+    ],
+    "clock": "Mon 12/07/2026 · 8:45 a.m.",
+    "brief": "Atty. Hollister met Kenji Takeda last Thursday and wants the file opened properly before drafting starts. Read her email and the intake sheet, flag the family facts the plan must address, and handle the first calls of the morning. You are gathering facts and scheduling, not answering legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake sheet (completed 12/03/2026)",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - CLIENT INTAKE\nClient: Kenji Takeda   DOB 04/22/1959   Tel (626) 555-0142\nAddress: 1462 Arbor Crest Lane, Pasadena, CA 91104\nMarital status: Widower (Naomi Takeda, d. 08/2015). 'Partner Linda, 9 yrs' (client wrote 'single')\nRegistered domestic partnership: [left blank]\nChildren: Daniel Takeda (41, Portland OR); Emi Takeda (38, South Pasadena)\nOther household: mother Haruko Takeda (92) lives in home; Kenji pays caregiver $4,800/mo\nOthers to provide for: 'Tyler (Linda's son) - $25k'\nExisting documents: Kenji Takeda Revocable Trust dtd 06/03/2019 (prior firm, closed); 2019 pour-over will; no health care directive\nReferral: Grant Whitfield, CFP, Arroyo Wealth Partners\nNotes: house refinanced 2021 - lender had title moved out of trust. Surgery 12/15/2026.\nConflict check: run 12/03 - clear (Takeda, Marsh, Whitfield, Arroyo Wealth)"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Mon 12/07/2026 8:20 a.m.\nRe: Takeda - restatement and funding\n\nKenji wants everything signed before his surgery on the 15th. Book the signing for Friday 12/11 at 10:00 a.m. here; put it on the firm calendar using our format. Marcus will witness, Dana will notarize.\n\nBefore I draft, send me a list of every family fact the documents must deal with expressly. Kenji is not married, so nothing about Linda happens by default.\n\nLinda may call. She is not our client. Be kind, take a message, and do not discuss Kenji's plan or answer legal questions. Log every call in the file.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "The intake sheet says 'single' and 'Partner Linda, 9 yrs', and the domestic-partnership line is blank. Following the training's tip for diverse families, what should you do before the drafting memo goes to Atty. Hollister?",
+      "options": [
+       "Record Linda as Kenji's spouse, since nine years together is a common-law marriage in California",
+       "Leave the line blank; the couple's status does not affect the documents",
+       "Confirm with Kenji (or flag for Atty. Hollister) whether he and Linda are married, registered domestic partners, or neither, and record the answer exactly",
+       "Ask Linda to sign the intake form as Kenji's partner"
+      ],
+      "answer": 2,
+      "explanation": "The training's tip is to always clarify a couple's legal status, because rights differ sharply. California does not recognize common-law marriage, but registered domestic partners have the same rights as spouses, so the blank line matters. You confirm the fact and record it; the attorney decides what it means. Linda is not the client and does not sign the intake.",
+      "slideRef": 24
+     },
+     {
+      "type": "multi",
+      "prompt": "Atty. Hollister asked for every family fact the documents must address expressly. Which of these belong on your list? Select ALL that apply.",
+      "options": [
+       "Linda Marsh is an unmarried partner, so she has no intestate rights and needs explicit provisions",
+       "Tyler Marsh is Linda's son and was never adopted by Kenji, so he takes nothing unless named",
+       "Daniel lives in Oregon and prefers email",
+       "Haruko (92) lives in the home and Kenji pays for her care, a multi-generational household",
+       "The brokerage account is held in joint tenancy with Linda, which may not match the plan",
+       "Kenji's surgery is at Arroyo Valley Medical Center"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4
+      ],
+      "explanation": "The diverse-family slides tell the VA to flag unmarried partners (who need explicit designation in every document), children who are not legally the client's (stepchildren or a partner's children do not inherit by default), multi-generational households where planning must reflect actual roles, and joint accounts or designations that may contradict the client's wishes. Daniel's email preference and the hospital name are logistics, not plan issues.",
+      "slideRef": 25
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you say to Linda?",
+      "from": {
+       "who": "Linda Marsh",
+       "via": "call",
+       "time": "9:05 a.m.",
+       "line": "Hi, it's Linda, Kenji's partner. I'm a little scared with the surgery coming. If something happened to him before Friday, would I get anything? We've been together nine years. And could you tell me what he's leaving me in the new trust?"
+      },
+      "options": [
+       "Reassure her that after nine years she would inherit as his partner",
+       "Tell her that under intestacy she would get nothing, so she should push Kenji to sign today",
+       "Read her the gift provisions from Atty. Hollister's design notes so she can stop worrying",
+       "Tell her kindly that you can't discuss Kenji's plan or answer legal questions, take her message, and pass it to Atty. Hollister"
+      ],
+      "answer": 3,
+      "explanation": "Linda is not the client, so Kenji's plan is confidential from her, and whether she would inherit is a legal question for the attorney. Option one is wrong under the law (unmarried partners do not inherit by intestacy) and is advice anyway; option two is advice and pressure; option three breaches confidentiality. Take the message, be kind, and route it.",
+      "slideRef": 7
+     },
+     {
+      "type": "fields",
+      "prompt": "Log Linda's call in the client file using the firm's file-note format (MM/DD/YYYY - what you did. (your initials)). Record that you took Linda Marsh's call and referred her question to Atty. Hollister.",
+      "fields": [
+       {
+        "label": "File note",
+        "re": "^12/07/2026 - (?=.*(linda|marsh))(?=.*(hollister|attorney)).*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Took call from Linda Marsh asking about her inheritance rights and the new trust; discussed nothing and referred her message to Atty. Hollister. (VA)"
+       }
+      ],
+      "explanation": "The house format is the date, a dash, what you did, and your initials in parentheses. A good note records who called, what they asked, that you gave no information or advice, and where you routed it, which protects Kenji's confidentiality and the firm.",
+      "slideRef": 7
+     },
+     {
+      "type": "fields",
+      "prompt": "Put Friday's signing on the firm calendar using the house format MM/DD/YYYY - CLIENT SURNAME - event. Use the event name 'Signing Ceremony'.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/11/2026 - takeda - (trust |estate plan(ning)? |document )?(signing|execution)( ceremony| appointment| meeting)?\\.?$",
+        "answer": "12/11/2026 - TAKEDA - Signing Ceremony"
+       }
+      ],
+      "explanation": "Calendar entries use the date, the client surname in capitals, and the event. Atty. Hollister set Friday 12/11/2026 at 10:00 a.m., before the 12/15 surgery; the time goes in the calendar entry's time field.",
+      "slideRef": 6
+     },
+     {
+      "type": "order",
+      "prompt": "Atty. Hollister asks you to lay out, for her 'what happens without a plan' explanation to Kenji, the general order of inheritance the training presents. Put the levels in order, first to last.",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "10:40 a.m.",
+       "line": "For my letter to Kenji, give me the general intestacy ladder from your training, top to bottom. I'll adapt it to California."
+      },
+      "items": [
+       "Surviving spouse and descendants",
+       "Descendants (children, with a predeceased child's share going to that child's children by representation)",
+       "Parents",
+       "Siblings and their descendants",
+       "Extended relatives such as grandparents, aunts, uncles and cousins"
+      ],
+      "explanation": "Slides 8 to 12 give the general order: spouse and descendants, then descendants, then parents, then siblings and their descendants, then more distant relatives. The attorney adapts it to California Probate Code section 6402. Note what is missing from every level: Linda and Tyler. That is why Kenji's plan must name them expressly.",
+      "slideRef": 8
+     }
+    ]
+   },
+   {
+    "id": "d3a2",
+    "title": "Asset and Beneficiary Inventory",
+    "minutes": 10,
+    "slideRefs": [
+     20,
+     25,
+     30,
+     40,
+     53,
+     56
+    ],
+    "clock": "Mon 12/07/2026 · 1:30 p.m.",
+    "brief": "Grant Whitfield sent account statements and Kenji dropped off his deed and policy papers. Build the asset and beneficiary inventory, work out what would go through probate if Kenji died before the plan is funded, and flag anything that contradicts his wishes for Atty. Hollister.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Working asset list (from statements received 12/04-12/07)",
+      "kind": "table",
+      "content": "ASSET | TITLE / REGISTRATION | BENEFICIARY / POD | VALUE\nResidence, 1462 Arbor Crest Ln, Pasadena | Grant deed rec. 03/2021: 'Kenji Takeda, a widower' | none | $1,450,000 (mortgage approx. $410,000)\nFoothill Federal checking ...4471 | Kenji Takeda, Trustee of the Kenji Takeda Rev. Trust dtd 06/03/2019 | n/a | $42,000\nFoothill Federal savings ...8820 | Kenji Takeda | none | $68,000\nArroyo Wealth brokerage ...3307 | Kenji Takeda & Linda Marsh JTWROS | n/a | $310,000\nVerdugo Aerospace 401(k) | Kenji Takeda | Primary: Naomi Takeda (spouse) 100%; Contingent: Daniel Takeda 50%, Emi Takeda 50% | $780,000\nArroyo Wealth Roth IRA ...5512 | Kenji Takeda | Daniel Takeda 50%, Emi Takeda 50% | $165,000\nPacific Crest Life term policy ...0921 | Owner/insured Kenji Takeda | Trustee of the Kenji Takeda Rev. Trust dtd 06/03/2019 | $250,000\nWoodblock prints (12), appraisal 2024 | Kenji Takeda | none | $35,000"
+     },
+     {
+      "label": "Exhibit 2 - Email from Grant Whitfield",
+      "kind": "email",
+      "content": "From: Grant Whitfield\nTo: Legal Assistant\nDate: Mon 12/07/2026 12:55 p.m.\nRe: Takeda statements\n\nAll statements attached. FYI the brokerage has been joint with Linda since 2020; Kenji said it was 'so she could pay bills.' The 401(k) form is from 2009, never updated after Naomi passed. Let me know what forms you need from me."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "If Kenji died today, before any funding, which assets would pass through probate? Select ALL that apply.",
+      "options": [
+       "The Arbor Crest Lane residence",
+       "Foothill Federal checking ...4471",
+       "Foothill Federal savings ...8820",
+       "The Arroyo Wealth brokerage account",
+       "The woodblock print collection",
+       "The Pacific Crest Life policy"
+      ],
+      "answer": [
+       0,
+       2,
+       4
+      ],
+      "explanation": "Probate catches assets in Kenji's sole name with no beneficiary or survivorship feature: the house (deeded out of the trust in 2021), the savings account (no POD), and the prints (never assigned). The checking account is titled in the trust; the brokerage passes to Linda as surviving joint tenant; the policy pays the named beneficiary (the trust). These are the nonprobate transfers the UPC's Article VI slide describes, and the unfunded items are exactly the probate risk slides 53 and 56 warn about.",
+      "slideRef": 56
+     },
+     {
+      "type": "number",
+      "prompt": "Atty. Hollister wants the number for her letter: what is the gross value of the probate estate if Kenji died today? (to the dollar)",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "1:50 p.m.",
+       "line": "Give me the probate-estate total at gross value as things stand today. Don't net out the mortgage."
+      },
+      "answer": 1553000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Probate assets: residence $1,450,000 + savings $68,000 + prints $35,000 = $1,553,000. The mortgage is not deducted; California measures the probate estate (and statutory fees) at gross value. The trust checking, joint brokerage, 401(k), Roth IRA and life insurance all pass outside probate.",
+      "slideRef": 53
+     },
+     {
+      "type": "number",
+      "prompt": "Using the California statutory fee schedule (Prob. Code §10810: 4% of the first $100,000, 3% of the next $100,000, 2% of the next $800,000, 1% of the next $9,000,000), what would the executor's statutory fee be on that probate estate? (to the dollar)",
+      "answer": 28530,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "4% x $100,000 = $4,000; 3% x $100,000 = $3,000; 2% x $800,000 = $16,000; 1% x $553,000 (the amount over $1,000,000) = $5,530. Total $28,530. The attorney's statutory fee is computed the same way, so roughly $57,060 combined, which is part of why funding the trust matters. The fee base is gross value, without deducting the mortgage.",
+      "slideRef": 56
+     },
+     {
+      "type": "mc",
+      "prompt": "Grant mentions the brokerage has been joint with Linda since 2020 'so she could pay bills.' What is the right way to handle this in your inventory?",
+      "options": [
+       "Record it as a trust asset, since Kenji intends everything to go through the trust",
+       "Record it accurately as joint tenancy that passes to Linda outright as surviving joint tenant, and flag it for Atty. Hollister as possibly inconsistent with Kenji's plan",
+       "Ask Grant to remove Linda from the account this afternoon",
+       "Leave it off the inventory because it is not in Kenji's sole name"
+      ],
+      "answer": 1,
+      "explanation": "The unmarried-partner slide says to watch for joint accounts and joint tenancy that may contradict the client's wishes. A joint tenancy account passes to the surviving joint tenant regardless of the trust, so $310,000 would go to Linda outright. Whether that is what Kenji wants, and whether to change it, is the attorney's call with Kenji; you record it accurately and flag it.",
+      "slideRef": 25
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you do about the 401(k) beneficiary form?",
+      "from": {
+       "who": "Grant Whitfield, CFP",
+       "via": "call",
+       "time": "2:15 p.m.",
+       "line": "Quick one on the 401(k). Naomi's still the primary on it. Honestly the kids are contingent so it's fine, right? Do we even need to bother changing it?"
+      },
+      "options": [
+       "Note it on the inventory as an outdated designation (primary beneficiary deceased since 2015), and flag it to Atty. Hollister for her decision on new designations",
+       "Agree it's fine and close the item, since the children are contingent",
+       "Tell Grant to change the primary to the trust",
+       "Ask Kenji which child should get more"
+      ],
+      "answer": 0,
+      "explanation": "Slide 30 says to obtain and review the latest designation forms so they match the client's current intentions, and slide 40 says beneficiary designations supersede the will and trust. A 2009 form naming a deceased spouse is a red flag. Whether the current result is 'fine' and who should be named is a legal and planning judgment for Atty. Hollister and Kenji, not for you or the advisor.",
+      "slideRef": 40
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the inventory to the file using the house file-name format (LASTNAME - Document Title - MM.DD.YYYY). The document title is 'Asset and Beneficiary Inventory' and it is dated today.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^takeda - (the )?assets? (and|&) beneficiar(y|ies) inventory - 12\\.07\\.2026$",
+        "answer": "TAKEDA - Asset and Beneficiary Inventory - 12.07.2026"
+       }
+      ],
+      "explanation": "The client surname goes in capitals, then the document title, then the date with dots. It is a working schedule, not a draft of a signed instrument, so no 'DRAFT vN' is needed.",
+      "slideRef": 30
+     }
+    ]
+   },
+   {
+    "id": "d3a3",
+    "title": "Retirement Accounts: Beneficiary Designation Paperwork",
+    "minutes": 10,
+    "slideRefs": [
+     30,
+     33,
+     35,
+     40,
+     41,
+     42,
+     58
+    ],
+    "clock": "Tue 12/08/2026 · 10:00 a.m.",
+    "brief": "Atty. Hollister has given you Kenji's decisions on the retirement accounts. Request the forms, prepare them exactly as she instructed, and handle the questions coming in from the advisor and the family without giving advice.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nCc: Marcus Bell\nDate: Tue 12/08/2026 9:30 a.m.\nRe: Takeda - beneficiary designations\n\nKenji has made his decisions after our discussion. Please prepare:\n\n1. Verdugo Aerospace 401(k) (Summit Retirement Services):\n   Primary: Linda Marsh 40%, Daniel Takeda 30%, Emi Takeda 30%.\n   Contingent: Kenji Takeda, Trustee of the Kenji Takeda Revocable Trust dated June 3, 2019, as restated.\n2. Arroyo Wealth Roth IRA ...5512: primary stays Daniel and Emi 50/50; add the same trust as contingent.\n3. Pacific Crest Life: keep the trust as beneficiary; confirm the trust name matches.\n\nUse the institutions' current forms. I review every form before Kenji signs on Friday. Do not discuss any tax treatment with the family or Grant; send those questions to me."
+     },
+     {
+      "label": "Exhibit 2 - Summit Retirement Services form checklist",
+      "kind": "form",
+      "content": "SUMMIT RETIREMENT SERVICES - BENEFICIARY DESIGNATION (Form BD-12, rev. 2026)\nSection 1 Participant: name, SSN (last 4), plan name, phone\nSection 2 Marital status: [ ] married  [ ] not married  (married participants naming a non-spouse primary must attach spousal consent, notarized or plan-witnessed)\nSection 3 Primary beneficiaries: full legal name, relationship, DOB, % (whole percentages; must total 100%)\nSection 4 Contingent beneficiaries: same; for a trust give trustee name, trust name and trust date\nSection 5 Participant signature and date\nReturn by upload at summitretire.example.com or mail. Allow 10 business days; a confirmation letter is mailed."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the beneficiary-designation workflow in the right order.",
+      "items": [
+       "Request the current beneficiary forms from Summit Retirement Services, Arroyo Wealth and Pacific Crest Life",
+       "Fill in the forms exactly as Atty. Hollister's written instructions say",
+       "Send the completed, unsigned forms to Atty. Hollister for review",
+       "Have Kenji sign the approved forms at Friday's signing (with any notary or witness the form requires)",
+       "Submit the forms and obtain each institution's written confirmation",
+       "Update the asset and beneficiary inventory and save copies to the file"
+      ],
+      "explanation": "Slide 30 starts with obtaining the latest forms; slide 40 requires that primary and contingent beneficiaries are correctly designated; slides 42 and 43 call for coordination with the plan and keeping records current. The attorney reviews before the client signs, and the job is not done until the institution confirms the change in writing and the inventory is updated.",
+      "slideRef": 40
+     },
+     {
+      "type": "number",
+      "prompt": "Using the $780,000 balance on the 401(k) statement, how much would Linda receive under the new designation if Kenji died with that balance? (to the dollar)",
+      "answer": 312000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Linda is primary beneficiary of 40%: 0.40 x $780,000 = $312,000. Daniel and Emi would each receive 30%, or $234,000. This is arithmetic for the inventory; how each share is taxed or must be withdrawn is for Atty. Hollister.",
+      "slideRef": 40
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to Daniel?",
+      "from": {
+       "who": "Daniel Takeda",
+       "via": "voicemail",
+       "time": "10:25 a.m.",
+       "line": "Hi, this is Daniel, Kenji's son. Dad says Linda's getting part of the 401(k). Do I have to cash my part out in ten years under that SECURE thing? And can you set it up so Linda can't touch hers until Dad's mom is taken care of? Call me back."
+      },
+      "options": [
+       "Call back and explain the 10-year rule so he can plan his taxes",
+       "Call back, tell him you're not able to discuss his father's plan or answer tax or legal questions, and pass his message to Atty. Hollister",
+       "Tell him the change is final and nothing can be done",
+       "Add a restriction on Linda's share to the form, since Daniel is a family member"
+      ],
+      "answer": 1,
+      "explanation": "Daniel is not the client, so Kenji's plan is confidential, and how the SECURE Act applies to an inherited account (and whether any beneficiary is an eligible designated beneficiary) is tax and legal advice. Changing the form at a family member's request would also be wrong: Kenji decides with his attorney. Return the call, decline politely, and route it.",
+      "slideRef": 41
+     },
+     {
+      "type": "mc",
+      "prompt": "What is your reply to Grant?",
+      "from": {
+       "who": "Grant Whitfield, CFP",
+       "via": "email",
+       "time": "11:10 a.m.",
+       "line": "Simplest fix: let's just retitle the Roth IRA into the trust's name, then everything's in one place. Also, to save time, have Kenji sign a blank Summit form Friday and I'll fill in the percentages after."
+      },
+      "options": [
+       "Agree to both ideas, since Grant is the financial professional",
+       "Retitle the Roth IRA but refuse the blank form",
+       "Ignore the email",
+       "Thank him, explain that the forms will be completed per Atty. Hollister's instructions and reviewed before Kenji signs (no blank forms), note that IRAs are generally not retitled into a trust, and forward his suggestions to Atty. Hollister"
+      ],
+      "answer": 3,
+      "explanation": "Slide 58 says IRAs and 401(k)s usually cannot be retitled into a trust; instead the trust can be named as beneficiary, which Atty. Hollister has already directed as contingent. A client should never sign a blank beneficiary form: it invites errors and disputes and bypasses attorney review. Any change in strategy is for the attorney, so forward his suggestions.",
+      "slideRef": 58
+     },
+     {
+      "type": "multi",
+      "prompt": "Before sending the completed Summit form to Atty. Hollister, what should you check? Select ALL that apply.",
+      "options": [
+       "The primary percentages total exactly 100% (40 + 30 + 30)",
+       "Each beneficiary's full legal name, relationship and date of birth are filled in",
+       "The contingent trust is named exactly, with trustee, trust name and date as in Atty. Hollister's email",
+       "Section 2 marital status matches the facts (Kenji is not married)",
+       "Kenji has already signed it so it is ready to send",
+       "You chose the order of beneficiaries based on who seems closest to Kenji"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Slide 40 calls for correctly designated primary and contingent beneficiaries. Percentages must total 100%, names and dates of birth must be complete, and the trust must be identified exactly or the contingent designation may fail. The marital-status box matters because a married participant naming a non-spouse needs spousal consent under federal law; Kenji is unmarried, but the box must be accurate. The form is signed only after attorney review, and you never choose beneficiaries.",
+      "slideRef": 42
+     },
+     {
+      "type": "fields",
+      "prompt": "Email the prepared 401(k) form to Atty. Hollister for review. Type the subject line using the house format (Client Full Name - Topic). The topic is '401(k) Beneficiary Designation Form'.",
+      "fields": [
+       {
+        "label": "Subject line",
+        "re": "^kenji takeda - 401\\s?\\(?k\\)? beneficiary (designation|change)( form)?s?( for review)?\\.?$",
+        "answer": "Kenji Takeda - 401(k) Beneficiary Designation Form"
+       }
+      ],
+      "explanation": "The house email subject is the client's full name, a dash, and the topic. A consistent subject keeps all the 401(k) correspondence easy to find in the matter file.",
+      "slideRef": 30
+     }
+    ]
+   },
+   {
+    "id": "d3a4",
+    "title": "Healthcare Directives and Signing Logistics",
+    "minutes": 10,
+    "slideRefs": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     54
+    ],
+    "clock": "Wed 12/09/2026 · 9:15 a.m.",
+    "brief": "The drafts are approved and going to Kenji through the portal today, including his Advance Health Care Directive naming Linda as agent and Emi as alternate. Save the draft, plan Friday's signing so the directive is validly witnessed, and handle two family messages that need the attorney.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Atty. Hollister's signing notes",
+      "kind": "note",
+      "content": "TAKEDA SIGNING - FRI 12/11/2026, 10:00 a.m., Conference Room B\nDocuments: Restatement of Trust; Pour-Over Will; Advance Health Care Directive (Prob. Code §4701 form, agent Linda Marsh, alternate Emi Takeda); Uniform Statutory Form Power of Attorney; Certification of Trust; Trust Transfer Deed + PCOR; Assignment of Personal Property; beneficiary forms.\nWill: two witnesses (Marcus Bell, Rosa Delgado from Suite 905, unrelated, takes nothing).\nAHCD: Dana Ortiz to notarize; Marcus + Rosa also sign as witnesses.\nPOA, deed, certification: notarized by Dana.\nI meet Kenji alone first. Linda drives him but waits in reception during signing.\nPOLST: not ours. Kenji to discuss with Dr. Fujii before surgery."
+     },
+     {
+      "label": "Exhibit 2 - Text from Emi Takeda",
+      "kind": "note",
+      "content": "Emi Takeda (text, 8:52 a.m.): Hi! Can you print one of those health care directive forms for Grandma (Haruko) too? I'll bring her Friday and she can sign with Dad. She gets confused lately but she'll sign whatever I put in front of her, it's fine. I'd put me as her agent."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "fields",
+      "prompt": "Save the approved draft directive to the file using the house format (LASTNAME - Document Title DRAFT vN - MM.DD.YYYY). Title: 'Advance Health Care Directive', first draft, dated today.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^takeda - advance health\\s?care directive,? draft v\\.?1 - 12\\.09\\.2026$",
+        "answer": "TAKEDA - Advance Health Care Directive DRAFT v1 - 12.09.2026"
+       }
+      ],
+      "explanation": "Surname in capitals, document title, 'DRAFT v1' because it is unsigned, then the date with dots. After Friday the signed original is saved as 'EXECUTED'.",
+      "slideRef": 50
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle Emi's text about her grandmother?",
+      "options": [
+       "Print a blank directive for Haruko so Emi can bring it Friday",
+       "Text Emi that Haruko cannot sign anything because she is confused",
+       "Reply that you'll pass her request to Atty. Hollister, and flag it to the attorney: Haruko would be a separate prospective client, and Emi's message raises capacity and undue-influence concerns",
+       "Add Haruko's directive to Kenji's signing binder with Emi as agent"
+      ],
+      "answer": 2,
+      "explanation": "Haruko is not the firm's client; she would need her own intake, conflict check and private meeting with the attorney. 'She'll sign whatever I put in front of her' is both a capacity concern and an undue-influence red flag, and Emi proposing herself as agent heightens it. Judging capacity is not the VA's job either (option two). Route it to Atty. Hollister without promising anything.",
+      "slideRef": 52
+     },
+     {
+      "type": "multi",
+      "prompt": "Atty. Hollister asks you to double-check her witness plan. Under California's rules for an Advance Health Care Directive, which of these people could NOT serve as one of the two witnesses to Kenji's directive? Select ALL that apply.",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "10:05 a.m.",
+       "line": "Sanity-check me: who on this list is disqualified from witnessing Kenji's AHCD? Linda asked if she could just sign as a witness to save time."
+      },
+      "options": [
+       "Linda Marsh, the named health care agent",
+       "Dr. Alan Fujii, Kenji's orthopedic surgeon",
+       "A nurse employed by Dr. Fujii's practice",
+       "Marcus Bell, senior paralegal",
+       "Rosa Delgado, an unrelated neighbor in Suite 905"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Under Probate Code §4674, the agent, the patient's health care provider and the provider's employees cannot witness an Advance Health Care Directive, and at least one witness must be neither related to the patient nor entitled to any part of the estate. Marcus and Rosa qualify. The directive may instead be acknowledged before a notary (§4673), which is why Dana will also notarize. Slide 52 is the reminder: attorneys make sure directives meet state witnessing and notarization rules.",
+      "slideRef": 52
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you tell Kenji?",
+      "from": {
+       "who": "Kenji Takeda",
+       "via": "call",
+       "time": "11:30 a.m.",
+       "line": "The hospital gave me something called a POLST. Can you folks fill that out with the directive on Friday? And between you and me, should I put Emi first instead of Linda? Daniel thinks I should."
+      },
+      "options": [
+       "Tell him a POLST is a medical order he completes with his doctor, not a firm document, and that you'll ask Atty. Hollister to call him about the agent question",
+       "Fill out the POLST from his directive and have Dana notarize it",
+       "Tell him Emi is the safer choice because she is family",
+       "Tell him to follow Daniel's advice since Daniel is his son"
+      ],
+      "answer": 0,
+      "explanation": "Slide 51 describes the POLST as a medical order. In California it is signed by the patient (or decision-maker) and a physician, nurse practitioner or physician assistant, so the firm does not prepare it. Who to name as agent is a legal and personal decision Kenji makes with Atty. Hollister; recommending either person is advice. Slide 54's point about family communication is something the attorney can discuss with him.",
+      "slideRef": 51
+     },
+     {
+      "type": "order",
+      "prompt": "Put Friday's signing logistics in order.",
+      "items": [
+       "Post the attorney-approved drafts to the portal and confirm the 10:00 a.m. appointment with Kenji",
+       "Assemble the signing binder from the final approved versions and confirm Marcus, Rosa and Dana are available",
+       "On arrival, seat Linda in reception while Atty. Hollister meets Kenji alone",
+       "Atty. Hollister supervises execution: will before the two witnesses, directive witnessed and notarized, POA, deed and certification notarized",
+       "Scan conformed copies, send originals to the vault, and route the deed to Marcus for recording"
+      ],
+      "explanation": "Logistics come first, then the binder from final versions only. The attorney meets the client alone so that the beneficiary-agent is not in the room (an undue-influence safeguard), then supervises execution with qualified witnesses and the notary (slide 52). Afterward, originals are secured and the deed moves to recording so funding can start.",
+      "slideRef": 52
+     },
+     {
+      "type": "fields",
+      "prompt": "Confirm the appointment by email to Kenji. Type the subject line using the house format (Client Full Name - Topic), with the topic 'Signing Appointment Confirmation'.",
+      "fields": [
+       {
+        "label": "Subject line",
+        "re": "^kenji takeda - (signing|execution) (appointment|ceremony) confirmation\\.?$",
+        "answer": "Kenji Takeda - Signing Appointment Confirmation"
+       }
+      ],
+      "explanation": "The house format is the client's full name, a dash, and the topic. The email itself confirms date, time, address (225 South Lake Avenue, Suite 900), what to bring (photo ID), and that he should call Atty. Hollister with any questions about the documents.",
+      "slideRef": 52
+     }
+    ]
+   },
+   {
+    "id": "d3a5",
+    "title": "Funding the Restated Trust",
+    "minutes": 10,
+    "slideRefs": [
+     53,
+     55,
+     56,
+     57,
+     58
+    ],
+    "clock": "Fri 12/11/2026 · 2:30 p.m.",
+    "brief": "Kenji signed everything this morning. Now the plan only works if the trust is funded. Work the retitling steps, prepare the bank and deed paperwork, and keep the schedule of trust assets up to date.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Funding instructions from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant; Marcus Bell\nDate: Fri 12/11/2026 1:15 p.m.\nRe: Takeda funding\n\nSigned and notarized: Trust Transfer Deed (Arbor Crest Lane to Kenji Takeda, Trustee of the Kenji Takeda Revocable Trust dated June 3, 2019, as restated), PCOR, Assignment of Personal Property (woodblock prints), Certification of Trust.\n\nMarcus: record the deed with the LA County Registrar-Recorder.\nLA: (1) Foothill savings ...8820 into the trust; (2) send Arroyo Wealth the new beneficiary forms; (3) update Schedule A.\nBrokerage JTWROS: leave as is for now. Kenji and I will decide after surgery."
+     },
+     {
+      "label": "Exhibit 2 - Email from Foothill Federal Bank",
+      "kind": "email",
+      "content": "From: Trust Services, Foothill Federal Bank\nTo: Legal Assistant\nDate: Fri 12/11/2026 2:05 p.m.\nRe: Kenji Takeda - account ...8820\n\nWe cannot change the title on an existing individual savings account. The customer will need to open a new savings account in the trust's name and transfer the funds. Please have him bring photo ID and a Certification of Trust (we do not need the full trust). Appointments available Mon 12/14 at 3:00 p.m."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the training's five steps for retitling assets in order as they apply to the Takeda file.",
+      "items": [
+       "Inventory the assets to be placed in the trust (the Asset and Beneficiary Inventory)",
+       "Consult professionals: Atty. Hollister decides how each asset is transferred, with Grant Whitfield's input on the accounts",
+       "Execute the transfer documents: trust transfer deed, assignment of the prints, new bank account paperwork",
+       "Update records so the deed, bank registration and accounts show the trustee as owner",
+       "Maintain documentation: keep copies and update the schedule of trust assets"
+      ],
+      "explanation": "Slide 55 lists the five steps: inventory, consult professionals, execute transfer documents, update records, maintain documentation. On a real file, the consulting step means the attorney makes the legal decisions; the VA prepares and tracks the paperwork.",
+      "slideRef": 55
+     },
+     {
+      "type": "mc",
+      "prompt": "Foothill Federal will not retitle the existing savings account. What do you do?",
+      "from": {
+       "who": "Trust Services, Foothill Federal Bank",
+       "via": "email",
+       "time": "2:05 p.m.",
+       "line": "We cannot change the title on an existing individual savings account. The customer will need to open a new account in the trust's name. Please have him bring photo ID and a Certification of Trust."
+      },
+      "options": [
+       "Ask the bank to add a POD to Linda instead, since that also avoids probate",
+       "Tell Kenji the bank is wrong and the account is fine as is",
+       "Send the bank a full copy of the restated trust so they have everything",
+       "Prepare a copy of the signed Certification of Trust, confirm with Atty. Hollister, and schedule Kenji for the Monday 3:00 p.m. bank appointment to open the trust account and move the funds"
+      ],
+      "answer": 3,
+      "explanation": "Slide 57 notes that some banks require opening a new account in the trust's name. A Certification of Trust (Prob. Code §18100.5) is designed for this and keeps the trust's private terms private, so you do not send the full trust. Naming a POD beneficiary would change the plan, which only Kenji and the attorney can do. Monday 12/14 also beats Tuesday's surgery.",
+      "slideRef": 57
+     },
+     {
+      "type": "multi",
+      "from": {
+       "who": "Grant Whitfield, CFP",
+       "via": "email",
+       "time": "2:40 p.m.",
+       "line": "Congrats on getting Kenji signed. Which of his accounts are you retitling into the trust, so I can update my records?"
+      },
+      "prompt": "Grant asks which Takeda assets will be retitled into the trust's name. Which assets are NOT retitled, and instead rely on a beneficiary designation (or stay as they are)? Select ALL that apply.",
+      "options": [
+       "Verdugo Aerospace 401(k)",
+       "Arroyo Wealth Roth IRA",
+       "Pacific Crest Life term policy",
+       "The Arbor Crest Lane residence",
+       "Foothill Federal savings ...8820",
+       "The woodblock print collection"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Slide 58: IRAs and 401(k)s usually cannot be retitled into a trust, and life insurance is handled by naming the trust (or others) as beneficiary. The residence moves by recorded deed, the savings by a new trust account, and the prints by the Assignment of Personal Property (slide 57).",
+      "slideRef": 58
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you do?",
+      "from": {
+       "who": "Kenji Takeda",
+       "via": "call",
+       "time": "3:10 p.m.",
+       "line": "My neighbor says if I put the house in the trust, the bank can call the whole mortgage due. Is that true? Should I stop the deed from being recorded?"
+      },
+      "options": [
+       "Tell him to stop the recording until he talks to the lender",
+       "Tell him you'll have Atty. Hollister call him today, let Marcus know the question is pending, and log the call",
+       "Tell him not to worry, it never happens",
+       "Call Crestline Home Loans yourself and ask them"
+      ],
+      "answer": 1,
+      "explanation": "Whether a transfer can trigger a due-on-sale clause is a legal question. (Federal law, the Garn-St Germain Act, generally bars lenders from enforcing due-on-sale against a transfer into the borrower's own revocable trust when the borrower stays an occupant and beneficiary, but explaining that is the attorney's job.) You route it, tell Marcus so recording is coordinated, and log the call. Contacting the lender about the client's loan without instruction is outside your role.",
+      "slideRef": 57
+     },
+     {
+      "type": "number",
+      "prompt": "Update Schedule A. Once the deed is recorded, the new savings account is opened in the trust's name, and the prints are assigned, what will be the total value of assets titled in or assigned to the trust? Use Exhibit values and do not count beneficiary-designated or joint assets. (to the dollar)",
+      "answer": 1595000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Trust checking $42,000 + residence $1,450,000 + savings $68,000 + prints $35,000 = $1,595,000. The life insurance, 401(k) and Roth IRA pass by beneficiary designation (the trust receives the policy proceeds at death and is contingent on the retirement accounts), and the joint brokerage is on hold per Atty. Hollister.",
+      "slideRef": 55
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the signed deed and log the hand-off. Use the house formats: file name (LASTNAME - Document Title EXECUTED - MM.DD.YYYY) with title 'Trust Transfer Deed', and a file note (MM/DD/YYYY - what you did. (initials)) recording that you gave the deed to Marcus Bell for recording.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^takeda - trust transfer deed,? executed - 12\\.11\\.2026$",
+        "answer": "TAKEDA - Trust Transfer Deed EXECUTED - 12.11.2026"
+       },
+       {
+        "label": "File note",
+        "re": "^12/11/2026 - (?=.*deed)(?=.*(marcus|bell|record)).*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/11/2026 - Saved executed Trust Transfer Deed and PCOR and delivered originals to Marcus Bell for recording with the LA County Registrar-Recorder. (VA)"
+       }
+      ],
+      "explanation": "Signed originals are labeled 'EXECUTED' with the signing date. The note shows who has the original and why. Recording with the county recorder (slide 57) is what makes the transfer of the house to the trust a matter of public record, and the file note creates the documentation trail slide 55 calls for.",
+      "slideRef": 57
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A caller tells you her father died in Glendale with no will and no trust, and asks what law decides who inherits his California property. Which statement is accurate?",
+   "options": [
+    "The Uniform Probate Code, because every state follows it",
+    "Whatever the children agree on among themselves",
+    "California's intestate succession statutes in the Probate Code; Atty. Hollister will explain how they apply",
+    "Federal probate law"
+   ],
+   "answer": 2,
+   "explanation": "Dying without a valid will means dying intestate, and the estate passes under the state's intestate succession laws (slide 5). California has not adopted the UPC; it uses its own Probate Code (sections 6400 and following). There is no federal probate law. Explaining how the statutes apply to her family is for the attorney.",
+   "slideRef": 5
+  },
+  {
+   "q": "Kenji Takeda and Linda Marsh have lived together for nine years but are not married and are not registered domestic partners. If Kenji died with no will, trust or beneficiary designation naming Linda, what would Linda inherit by intestacy?",
+   "options": [
+    "Nothing; unmarried partners do not inherit by intestacy, so only planning documents or nonprobate designations can provide for her",
+    "Half of his estate, as a long-term partner",
+    "Everything, because they shared a home",
+    "The same share a spouse would receive, after seven years together"
+   ],
+   "answer": 0,
+   "explanation": "Intestate succession laws do not recognize unmarried partners, friends or other non-relatives, however close (slide 7). California has no common-law marriage. Registered domestic partners are treated as spouses in California, which is why the VA confirms legal status, but Kenji and Linda are not registered.",
+   "slideRef": 7
+  },
+  {
+   "q": "A California client died intestate with no surviving spouse. She had three children; one son died before her, leaving two children. The probate estate is $900,000. Under the representation rule described in the training, how much does each of the son's two children receive?",
+   "options": [
+    "$100,000",
+    "$225,000",
+    "$300,000",
+    "$150,000"
+   ],
+   "answer": 3,
+   "explanation": "The estate is divided into three equal shares at the children's level ($300,000 each), because the deceased son left descendants. His $300,000 share passes by representation to his two children, $150,000 each (slide 9; Prob. Code §§6402 and 240).",
+   "slideRef": 9
+  },
+  {
+   "q": "A decedent left no spouse and no descendants. Both of his parents are living, and he also has two brothers. Under the general order of inheritance in the training, who inherits?",
+   "options": [
+    "His two brothers equally",
+    "His parents equally",
+    "His parents and brothers in four equal shares",
+    "The state"
+   ],
+   "answer": 1,
+   "explanation": "If there is no surviving spouse or descendants, the decedent's parents inherit equally (slide 10). Siblings take only if there is no spouse, descendant or parent (slide 11). California's §6402 follows the same order.",
+   "slideRef": 10
+  },
+  {
+   "q": "A new paralegal says Hollister cases follow the Uniform Probate Code. Which statement is correct?",
+   "options": [
+    "California adopted the UPC in full in 2019",
+    "The UPC is federal law that overrides state probate codes",
+    "The UPC is a model act; California has its own Probate Code and is not among the states that adopted the UPC in whole",
+    "The UPC applies only to trusts"
+   ],
+   "answer": 2,
+   "explanation": "The UPC is a model statute meant to standardize probate law; only a subset of states adopted it in its entirety (slides 13, 14 and 23). California is not one of them, so Hollister matters follow the California Probate Code.",
+   "slideRef": 23
+  },
+  {
+   "q": "Which of Kenji Takeda's assets would pass through probate if he died before his plan was funded?",
+   "options": [
+    "His Roth IRA naming Daniel and Emi as beneficiaries",
+    "His savings account in his sole name with no payable-on-death beneficiary",
+    "His brokerage account held in joint tenancy with Linda",
+    "His life insurance policy naming the trust as beneficiary"
+   ],
+   "answer": 1,
+   "explanation": "Nonprobate transfers such as joint tenancies, payable-on-death accounts and beneficiary designations bypass probate (slide 20). A sole-name account with no POD beneficiary has no such feature, so it goes through probate unless it is retitled into the trust.",
+   "slideRef": 20
+  },
+  {
+   "q": "UPC Article V, 'Protection of Persons Under Disability and Their Property,' deals with which subject?",
+   "options": [
+    "Transfer-on-death deeds",
+    "Out-of-state personal representatives",
+    "Will contests",
+    "Appointing guardians or conservators for people who cannot manage their affairs"
+   ],
+   "answer": 3,
+   "explanation": "Article V sets standards for appointing guardians and conservators, defines their responsibilities and limits, and protects incapacitated people's rights (slide 19). In California the counterpart for adults is conservatorship under the Probate Code.",
+   "slideRef": 19
+  },
+  {
+   "q": "At intake, a client mentions she also owns a cabin in Arizona in her own name. What do you do?",
+   "options": [
+    "Flag it for Atty. Hollister, because out-of-state real property may require a separate (ancillary) proceeding in that state unless it is planned for",
+    "Leave it off the inventory because the firm only handles California property",
+    "Tell the client to deed it to her children now",
+    "Record a California deed for it with the Los Angeles County Recorder"
+   ],
+   "answer": 0,
+   "explanation": "Article IV of the UPC addresses foreign personal representatives and ancillary administration of assets in multiple jurisdictions (slide 18). Out-of-state real estate is a classic ancillary-probate risk. You list it and flag it; the attorney decides how to handle it.",
+   "slideRef": 18
+  },
+  {
+   "q": "Two married men come in for wills. A coworker suggests their rights are limited because they are a same-sex couple. Which statement reflects the training?",
+   "options": [
+    "Their marriage is recognized only in California",
+    "They should register as domestic partners for full rights",
+    "Same-sex marriages are recognized in all 50 states with the same spousal rights, so record them as spouses and treat them like any married couple",
+    "They have no inheritance rights without a will"
+   ],
+   "answer": 2,
+   "explanation": "Slide 24 states that same-sex marriages are federally recognized with equal rights in all 50 states, including spousal inheritance and survivorship. The VA's job is to record the couple's legal status accurately.",
+   "slideRef": 24
+  },
+  {
+   "q": "During a signing prep call, a client mentions a son from his first marriage who is not mentioned anywhere in the draft will. What should you do?",
+   "options": [
+    "Nothing; the attorney already reviewed the draft",
+    "Flag it to Atty. Hollister right away so the son can be properly addressed in the plan",
+    "Add the son to the will yourself with an equal share",
+    "Ask the client's current wife whether the son should be included"
+   ],
+   "answer": 1,
+   "explanation": "Slide 26: a child from a previous relationship may be unintentionally disinherited if the plan does not address him, and the Legal VA task is to flag children from previous relationships. Drafting changes and conversations about the plan are for the attorney and client.",
+   "slideRef": 26
+  },
+  {
+   "q": "A client's twins were born through a gestational surrogate in another state. She asks the firm to name them as beneficiaries. What is the VA's best step at intake?",
+   "options": [
+    "Collect the parentage documents (birth certificates and any court parentage order) and flag the matter for Atty. Hollister",
+    "Assume the twins are her legal children and skip the question",
+    "Tell her surrogacy children cannot inherit",
+    "Ask the surrogate to sign the intake form"
+   ],
+   "answer": 0,
+   "explanation": "Slide 27: children born via surrogacy or assisted reproduction may face legal ambiguity depending on state law, so verify legal parent-child relationships before assuming inheritance rights. Gathering documents and flagging is the VA's role; the legal analysis is the attorney's.",
+   "slideRef": 27
+  },
+  {
+   "q": "An 88-year-old client living with her grandson says she wants to deed her house to him tomorrow 'to keep it simple' and asks you to prepare the deed. What do you do?",
+   "options": [
+    "Prepare a grant deed from the firm's template",
+    "Tell her it is a good idea because it avoids probate",
+    "Tell her she cannot give away her house",
+    "Do not prepare anything; flag the request to Atty. Hollister, because the transfer may have gift tax, Medi-Cal and other consequences and needs attorney advice"
+   ],
+   "answer": 3,
+   "explanation": "Slide 28 warns that elderly parents may transfer assets without understanding gift tax or Medicaid (Medi-Cal in California) implications, and that multi-generational households should be flagged. Whether and how to transfer is legal advice, so you route it.",
+   "slideRef": 28
+  },
+  {
+   "q": "A client's will leaves everything to her two children, but her IRA beneficiary form, signed years ago, names her sister. Generally, who receives the IRA?",
+   "options": [
+    "The two children, because the will is newer",
+    "Whoever the executor chooses",
+    "The sister, because the beneficiary designation controls the account; flag the mismatch for the attorney",
+    "The probate court divides it among all three"
+   ],
+   "answer": 2,
+   "explanation": "Beneficiary designations on retirement accounts supersede instructions in wills or trusts (slide 40). The VA's job is to spot the conflict between the form and the plan (slide 42) and bring it to the attorney, who advises the client.",
+   "slideRef": 40
+  },
+  {
+   "q": "Under the SECURE Act, an adult child who is not disabled or chronically ill inherits a traditional IRA from a parent who died in 2026. Generally, by when must the account be fully distributed?",
+   "options": [
+    "Over the child's life expectancy",
+    "By the end of the tenth year following the year of death",
+    "Within five years of the funeral",
+    "There is no deadline"
+   ],
+   "answer": 1,
+   "explanation": "Slide 41: the SECURE Act requires most non-spouse beneficiaries to empty the account within 10 years (by December 31 of the tenth year after death). If the parent had already reached the required beginning date, annual distributions are also required in years one through nine. The VA knows the rule but leaves advice to the attorney.",
+   "slideRef": 41
+  },
+  {
+   "q": "Which of these beneficiaries is an eligible designated beneficiary who is NOT limited to the SECURE Act 10-year rule?",
+   "options": [
+    "The account owner's surviving spouse",
+    "The owner's healthy 45-year-old son",
+    "The owner's college roommate who is 15 years younger",
+    "The owner's estate"
+   ],
+   "answer": 0,
+   "explanation": "Eligible designated beneficiaries are the surviving spouse, the owner's minor child (until 21), disabled or chronically ill individuals, and people not more than 10 years younger than the owner. The healthy adult son and the roommate are subject to the 10-year rule; an estate is not a designated beneficiary at all (slide 41 refers to 'most non-spouse beneficiaries').",
+   "slideRef": 41
+  },
+  {
+   "q": "A client born in 1955 asks when his required minimum distributions from his 403(b) start. A slide infographic says 'beginning at 72.' What is the current rule you should note in the file for Atty. Hollister?",
+   "options": [
+    "Age 70 1/2",
+    "Age 72",
+    "Age 75",
+    "Age 73 under SECURE 2.0 (75 for people born in 1960 or later)"
+   ],
+   "answer": 3,
+   "explanation": "SECURE 2.0 raised the RMD age to 73 for people who reach 72 after 2022, and to 75 for those born in 1960 or later. Slides 31 and 35 correctly say 73; the 403(b) infographic on slide 38 (72) is outdated. Explaining the client's own RMD timing is for the attorney or his tax advisor.",
+   "slideRef": 38
+  },
+  {
+   "q": "A client wants one document that names her daughter to make medical decisions and also states her end-of-life treatment wishes. In California, which document does the attorney typically prepare?",
+   "options": [
+    "A POLST",
+    "A durable power of attorney for finances",
+    "An Advance Health Care Directive",
+    "A pour-over will"
+   ],
+   "answer": 2,
+   "explanation": "Slide 49 describes an advance directive as combining a living will and a healthcare power of attorney. California's Advance Health Care Directive (Prob. Code §4701 form) does exactly that: it appoints an agent and states treatment instructions.",
+   "slideRef": 49
+  },
+  {
+   "q": "A client asks the firm to fill out her POLST along with her estate documents. What is the right response?",
+   "options": [
+    "Prepare it from the firm's template and have Dana notarize it",
+    "Explain that a POLST is a medical order completed with her physician, nurse practitioner or physician assistant, and let Atty. Hollister know she asked",
+    "Tell her the POLST replaces her Advance Health Care Directive",
+    "Have her sign a blank POLST to complete later"
+   ],
+   "answer": 1,
+   "explanation": "Slide 51: a POLST is a medical order about treatments used in a medical crisis. In California it is signed by the patient (or decision-maker) and a physician, nurse practitioner or physician assistant. The firm prepares the Advance Health Care Directive; the attorney can explain how the two documents work together.",
+   "slideRef": 51
+  },
+  {
+   "q": "Atty. Hollister has approved a signed and notarized trust transfer deed for a client's Pasadena house. Where is it recorded?",
+   "options": [
+    "With the California Secretary of State",
+    "With the Pasadena city clerk",
+    "It does not need to be recorded",
+    "With the Los Angeles County Registrar-Recorder/County Clerk"
+   ],
+   "answer": 3,
+   "explanation": "Slide 57: real estate is transferred by a new deed naming the trust as owner, which may require recording with the county recorder. Pasadena is in Los Angeles County, so the deed (with the Preliminary Change of Ownership Report) is recorded there.",
+   "slideRef": 57
+  },
+  {
+   "q": "A client asks the VA to 'move my IRA into the trust' as part of funding. What is the accurate response?",
+   "options": [
+    "IRAs generally cannot be retitled into a trust; the trust can be named as a beneficiary if Atty. Hollister so directs, so you will pass the request to her",
+    "Retitle the IRA in the trustee's name using the custodian's form",
+    "Cash out the IRA and deposit the money in the trust account",
+    "Name the trust as joint owner of the IRA"
+   ],
+   "answer": 0,
+   "explanation": "Slide 58: IRAs and 401(k)s usually cannot be retitled into a trust; instead the trust can be named as primary or contingent beneficiary. Whether to name a trust, and whether it is drafted as a see-through trust (slide 42), is the attorney's decision. Cashing out could trigger income tax.",
+   "slideRef": 58
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Daniel Takeda emails you on Monday, December 14: 'Dad signed on Friday. Please send me a copy of his new trust and health care directive. I want to know why Linda is the agent and what she gets. Also, does the 10-year rule mean I'll owe a lot of tax on my share of the 401(k)?' Write your reply.",
+   "modelAnswer": "Subject: Kenji Takeda - Your Email of 12/14/2026\n\nDear Mr. Takeda,\n\nThank you for your email. I understand this is an important time for your family, and I hope your father's surgery goes well tomorrow.\n\nYour father is the firm's client, so his documents and the details of his plan are confidential. I am not able to send copies or discuss their terms unless he authorizes it. I also cannot answer legal or tax questions, including how the 10-year rule might apply to any account.\n\nI have passed your message to Atty. Eleanor Hollister, who will decide how to respond and, if your father agrees, may contact you. If your father would like to share his documents with you, he can let us know directly.\n\nKind regards,\nEstate Planning Legal Assistant\nHollister Estate Planning Group\n225 South Lake Avenue, Suite 900, Pasadena, CA 91101\n\n(File note: 12/14/2026 - Received Daniel Takeda's email requesting copies of Kenji's documents and asking about 401(k) tax; disclosed nothing and forwarded to Atty. Hollister. (VA))",
+   "keys": [
+    [
+     "subject",
+     "kenji takeda -"
+    ],
+    [
+     "confidential",
+     "client",
+     "privacy"
+    ],
+    [
+     "cannot send",
+     "can't send",
+     "not able to send",
+     "unable to send",
+     "not send",
+     "copies"
+    ],
+    [
+     "legal",
+     "tax",
+     "advice",
+     "10-year"
+    ],
+    [
+     "hollister",
+     "attorney"
+    ],
+    [
+     "authoriz",
+     "permission",
+     "consent",
+     "your father agrees",
+     "if your father"
+    ],
+    [
+     "file note",
+     "log",
+     "note"
+    ]
+   ]
+  },
+  {
+   "prompt": "It is Friday afternoon, December 11, after Kenji's signing. Write a short status note to Atty. Hollister listing the Takeda funding and beneficiary items that are done, pending, or need her decision before Kenji's surgery on December 15.",
+   "modelAnswer": "To: Atty. Eleanor Hollister\nRe: Kenji Takeda - Funding Status (12/11/2026)\n\nDone today:\n- Restatement, pour-over will, Advance Health Care Directive, POA, Certification of Trust, Trust Transfer Deed + PCOR and Assignment of Personal Property (prints) all executed; originals in vault.\n- Deed and PCOR delivered to Marcus for recording with the LA County Registrar-Recorder.\n- Summit 401(k) form (Linda 40% / Daniel 30% / Emi 30%, trust contingent) and Arroyo Roth IRA form (trust contingent) signed per your approved versions.\n\nPending:\n- Foothill Federal savings ...8820: bank requires a new trust account. Appointment booked Mon 12/14 at 3:00 p.m.; Kenji to bring photo ID and the Certification of Trust.\n- 401(k) and Roth IRA forms submitted; awaiting written confirmations (Summit allows 10 business days).\n- Pacific Crest Life: confirming the beneficiary name matches the restated trust.\n- Schedule A updated: titled/assigned assets will total $1,595,000 once the deed records and the new account opens.\n\nNeeds your decision:\n- Brokerage ...3307 (JTWROS with Linda, $310,000): on hold per your note until after surgery.\n- Kenji's call at 3:10 p.m. asking whether recording the deed could make the mortgage due; Marcus is aware. Please call him.\n- Emi's 12/09 request for a directive for Haruko (capacity and undue-influence concerns noted).\n- Daniel's 12/08 voicemail about the 10-year rule.\n\nFollow-up call with Kenji and Marcus calendared: 01/08/2027 - TAKEDA - Trust Funding Follow-Up.",
+   "keys": [
+    [
+     "done",
+     "executed",
+     "signed",
+     "completed"
+    ],
+    [
+     "pending",
+     "awaiting",
+     "outstanding"
+    ],
+    [
+     "deed",
+     "record"
+    ],
+    [
+     "401(k)",
+     "401k",
+     "beneficiary"
+    ],
+    [
+     "bank",
+     "account",
+     "savings",
+     "new trust account"
+    ],
+    [
+     "decision",
+     "decide",
+     "need your",
+     "approve",
+     "instructions"
+    ],
+    [
+     "12/15",
+     "surgery",
+     "december 15"
+    ]
+   ]
+  }
+ ]
+}
