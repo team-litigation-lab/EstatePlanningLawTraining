@@ -1,0 +1,588 @@
+{
+ "title": "Estate Planning Law Training · Day 4",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   6,
+   "Structure of a Will"
+  ],
+  [
+   7,
+   11,
+   "Wills vs. Trusts and the Pour-Over Will"
+  ],
+  [
+   12,
+   17,
+   "Trust Process Flow"
+  ],
+  [
+   18,
+   21,
+   "Key Provisions in a Revocable Living Trust"
+  ],
+  [
+   22,
+   26,
+   "Witnessing, Notarizing and Drafting Best Practices"
+  ],
+  [
+   27,
+   32,
+   "Execution Requirements for Wills and Trusts by State"
+  ],
+  [
+   33,
+   43,
+   "Guardianship Basics"
+  ],
+  [
+   44,
+   50,
+   "Guardians of the Person"
+  ],
+  [
+   51,
+   59,
+   "Guardians of the Property"
+  ],
+  [
+   60,
+   68,
+   "Emergency, Adult and Minors' Property Guardianships"
+  ],
+  [
+   69,
+   81,
+   "Guardian Advocates, Screening and Reporting"
+  ],
+  [
+   82,
+   89,
+   "Witnessing and Notarization of Wills and Trusts"
+  ],
+  [
+   90,
+   101,
+   "How to Draft: Legal VA"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "ep-day4",
+   "n": 1
+  },
+  {
+   "src": "ep-day4",
+   "n": 2
+  },
+  {
+   "src": "ep-day4",
+   "n": 3
+  },
+  {
+   "src": "ep-day4",
+   "n": 4
+  },
+  {
+   "src": "ep-day4",
+   "n": 5
+  },
+  {
+   "src": "ep-day4",
+   "n": 6
+  },
+  {
+   "src": "ep-day4",
+   "n": 7
+  },
+  {
+   "src": "ep-day4",
+   "n": 8
+  },
+  {
+   "src": "ep-day4",
+   "n": 9
+  },
+  {
+   "src": "ep-day4",
+   "n": 10
+  },
+  {
+   "src": "ep-day4",
+   "n": 11
+  },
+  {
+   "src": "ep-day4",
+   "n": 12
+  },
+  {
+   "src": "ep-day4",
+   "n": 13
+  },
+  {
+   "src": "ep-day4",
+   "n": 14
+  },
+  {
+   "src": "ep-day4",
+   "n": 15
+  },
+  {
+   "src": "ep-day4",
+   "n": 16
+  },
+  {
+   "src": "ep-day4",
+   "n": 17
+  },
+  {
+   "src": "ep-day4",
+   "n": 18
+  },
+  {
+   "src": "ep-day4",
+   "n": 19
+  },
+  {
+   "src": "ep-day4",
+   "n": 20
+  },
+  {
+   "src": "ep-day4",
+   "n": 21
+  },
+  {
+   "src": "ep-day4",
+   "n": 22
+  },
+  {
+   "src": "ep-day4",
+   "n": 23
+  },
+  {
+   "src": "ep-day4",
+   "n": 24
+  },
+  {
+   "src": "ep-day4",
+   "n": 25
+  },
+  {
+   "src": "ep-day4",
+   "n": 26
+  },
+  {
+   "src": "ep-day4",
+   "n": 27
+  },
+  {
+   "src": "ep-day4",
+   "n": 28
+  },
+  {
+   "src": "ep-day4",
+   "n": 29
+  },
+  {
+   "src": "ep-day4",
+   "n": 30
+  },
+  {
+   "src": "ep-day4",
+   "n": 31
+  },
+  {
+   "src": "ep-day4",
+   "n": 32
+  },
+  {
+   "src": "ep-day4",
+   "n": 33
+  },
+  {
+   "src": "ep-day4",
+   "n": 34
+  },
+  {
+   "src": "ep-day4",
+   "n": 35
+  },
+  {
+   "src": "ep-day4",
+   "n": 36
+  },
+  {
+   "src": "ep-day4",
+   "n": 37
+  },
+  {
+   "src": "ep-day4",
+   "n": 38
+  },
+  {
+   "src": "ep-day4",
+   "n": 39
+  },
+  {
+   "src": "ep-day4",
+   "n": 40
+  },
+  {
+   "src": "ep-day4",
+   "n": 41
+  },
+  {
+   "src": "ep-day4",
+   "n": 42
+  },
+  {
+   "src": "ep-day4",
+   "n": 43
+  },
+  {
+   "src": "ep-day4",
+   "n": 44
+  },
+  {
+   "src": "ep-day4",
+   "n": 45
+  },
+  {
+   "src": "ep-day4",
+   "n": 46
+  },
+  {
+   "src": "ep-day4",
+   "n": 47
+  },
+  {
+   "src": "ep-day4",
+   "n": 48
+  },
+  {
+   "src": "ep-day4",
+   "n": 49
+  },
+  {
+   "src": "ep-day4",
+   "n": 50
+  },
+  {
+   "src": "ep-day4",
+   "n": 51
+  },
+  {
+   "src": "ep-day4",
+   "n": 52
+  },
+  {
+   "src": "ep-day4",
+   "n": 53
+  },
+  {
+   "src": "ep-day4",
+   "n": 54
+  },
+  {
+   "src": "ep-day4",
+   "n": 55
+  },
+  {
+   "src": "ep-day4",
+   "n": 56
+  },
+  {
+   "src": "ep-day4",
+   "n": 57
+  },
+  {
+   "src": "ep-day4",
+   "n": 58
+  },
+  {
+   "src": "ep-day4",
+   "n": 59
+  },
+  {
+   "src": "ep-day4",
+   "n": 60
+  },
+  {
+   "src": "ep-day4",
+   "n": 61
+  },
+  {
+   "src": "ep-day4",
+   "n": 62
+  },
+  {
+   "src": "ep-day4",
+   "n": 63
+  },
+  {
+   "src": "ep-day4",
+   "n": 64
+  },
+  {
+   "src": "ep-day4",
+   "n": 65
+  },
+  {
+   "src": "ep-day4",
+   "n": 66
+  },
+  {
+   "src": "ep-day4",
+   "n": 67
+  },
+  {
+   "src": "ep-day4",
+   "n": 68
+  },
+  {
+   "src": "ep-day4",
+   "n": 69
+  },
+  {
+   "src": "ep-day4",
+   "n": 70
+  },
+  {
+   "src": "ep-day4",
+   "n": 71
+  },
+  {
+   "src": "ep-day4",
+   "n": 72
+  },
+  {
+   "src": "ep-day4",
+   "n": 73
+  },
+  {
+   "src": "ep-day4",
+   "n": 74
+  },
+  {
+   "src": "ep-day4",
+   "n": 75
+  },
+  {
+   "src": "ep-day4",
+   "n": 76
+  },
+  {
+   "src": "ep-day4",
+   "n": 77
+  },
+  {
+   "src": "ep-day4",
+   "n": 78
+  },
+  {
+   "src": "ep-day4",
+   "n": 79
+  },
+  {
+   "src": "ep-day4",
+   "n": 80
+  },
+  {
+   "src": "ep-day4",
+   "n": 81
+  },
+  {
+   "src": "ep-day4",
+   "n": 82
+  },
+  {
+   "src": "ep-day4",
+   "n": 83
+  },
+  {
+   "src": "ep-day4",
+   "n": 84
+  },
+  {
+   "src": "ep-day4",
+   "n": 85
+  },
+  {
+   "src": "ep-day4",
+   "n": 86
+  },
+  {
+   "src": "ep-day4",
+   "n": 87
+  },
+  {
+   "src": "ep-day4",
+   "n": 88
+  },
+  {
+   "src": "ep-day4",
+   "n": 89
+  },
+  {
+   "src": "ep-day4",
+   "n": 90
+  },
+  {
+   "src": "ep-day4",
+   "n": 91
+  },
+  {
+   "src": "ep-day4",
+   "n": 92
+  },
+  {
+   "src": "ep-day4",
+   "n": 93
+  },
+  {
+   "src": "ep-day4",
+   "n": 94
+  },
+  {
+   "src": "ep-day4",
+   "n": 95
+  },
+  {
+   "src": "ep-day4",
+   "n": 96
+  },
+  {
+   "src": "ep-day4",
+   "n": 97
+  },
+  {
+   "src": "ep-day4",
+   "n": 98
+  },
+  {
+   "src": "ep-day4",
+   "n": 99
+  },
+  {
+   "src": "ep-day4",
+   "n": 100
+  },
+  {
+   "src": "ep-day4",
+   "n": 101
+  }
+ ],
+ "titles": [
+  "Estate Planning Day 4",
+  "Objectives",
+  "Training Agenda",
+  "Structure of a Will: Legal Basis",
+  "Structure of a Will: Core Components of a Valid Will",
+  "Structure of a Will: Key People in a Will",
+  "Wills vs Trusts",
+  "Wills vs Trusts: Pour-Over Will",
+  "Pour-Over Will: How It Works",
+  "Pour-Over Will: Benefits",
+  "Pour-Over Will: Important Considerations",
+  "Trusts Process Flow: Drafting Stage",
+  "Trusts Process Flow: Execution Stage",
+  "Trusts Process Flow: Funding the Trust",
+  "Trusts Process Flow: During the Trustor's Lifetime",
+  "Trusts Process Flow: Upon Incapacity",
+  "Trusts Process Flow: Upon Death",
+  "Key Provisions in a Revocable Living Trust: Legal Foundation",
+  "Key Provisions in a Revocable Living Trust: Essential Provisions",
+  "Key Provisions in a Revocable Living Trust: Execution Requirements (State-Specific Overview)",
+  "Key Provisions in a Revocable Living Trust: Trusts",
+  "Witnessing and Notarizing: Legal Rules and Best Practices (Witnessing)",
+  "Witnessing and Notarizing: Legal Rules and Best Practices (Notarization)",
+  "Witnessing and Notarizing: Legal Rules and Best Practices (Remote Notarization)",
+  "How-To: Document Drafting for Legal Assistants",
+  "Common Mistakes to Avoid",
+  "Execution Requirements for Wills and Trusts (By State)",
+  "Execution Requirements: Notes for Legal Assistants",
+  "Execution Requirements: Notes on Trusts",
+  "Execution Requirements: State Examples for Trusts",
+  "Execution Requirements: Special Considerations",
+  "Will and Trust Execution Requirements by State (Map)",
+  "Guardianship: Understanding the Role of a Guardian in Probate Proceedings",
+  "Guardianship: Core Responsibilities",
+  "Guardianship: The Legal Assistant's Role",
+  "Guardianship: Understanding Guardianship in the United States",
+  "Guardianship: A Court-Created Relationship",
+  "Guardianship: Court Jurisdiction",
+  "Guardianship: Types of Guardianship",
+  "Guardianship: Important Distinction",
+  "Guardianship: Multiple Guardians",
+  "Guardianship: Before Letters Issue",
+  "Guardianship: Fiduciary Duty",
+  "Guardianship: Guardians of the Person, Duties and Legal Authority",
+  "Guardians of the Person: Core Responsibilities",
+  "Guardians of the Person: Legal Authority",
+  "Guardians of the Person: Limits Set by the Court Order",
+  "Guardians of the Person: Professional and Ethical Standards",
+  "Guardians of the Person: Relocation and Notification",
+  "Guardians of the Person: Court Reporting Obligations",
+  "Guardians of the Property: Responsibilities, Legal Authority, and Best Practices",
+  "Guardians of the Property: Core Duties",
+  "Guardians of the Property: Financial Management",
+  "Guardians of the Property: Managing and Investing Assets",
+  "Guardians of the Property: Titling and Segregation",
+  "Guardians of the Property: Restrictions on Property Transfers",
+  "Guardians of the Property: Approved Sales and Tax Filings",
+  "Guardians of the Property: Court Reporting Requirements",
+  "Guardians of the Property: Relocation and Contact Updates",
+  "Emergency Temporary Guardianships: Urgent Court Action",
+  "Emergency Temporary Guardianships: Purpose and Scope",
+  "Emergency Temporary Guardianships: Duration",
+  "Emergency Temporary Guardianships: Legal Assistant's Role",
+  "Emergency Temporary Guardianships: Summary",
+  "Guardianship of Incapacitated Adults",
+  "Guardianship of Incapacitated Adults: Key Points",
+  "Guardianship of the Property of Minors",
+  "Guardianship of the Property of Minors: Key Points",
+  "Guardian Advocates: Alternative to Full Guardianship",
+  "Guardian Advocates: Key Features",
+  "Guardian Advocates: Eligibility",
+  "Guardian Advocates: Responsibilities",
+  "Guardian Screening and Qualifications: Background Checks",
+  "Guardian Education Requirements",
+  "Reporting Requirements: Initial and Annual Plans (Guardians of the Person)",
+  "Reporting Requirements: Inventories and Annual Accountings",
+  "Reporting Requirements: Inventories, Accountings and Final Reports",
+  "Tax and Legal Filings",
+  "Tax and Legal Filings: Guardian Fees",
+  "Guardian Investigations",
+  "Guardian Investigations: Taxes, Fees and Compensation",
+  "Wills: Witnessing and Notarization",
+  "Wills: Notarization and Holographic Wills",
+  "Wills: Electronic Wills",
+  "Trusts: Witnessing and Notarization",
+  "Trusts: Why Notarize the Settlor's Signature",
+  "Trusts: Notarization as Best Practice",
+  "Trusts: Additional Formalities",
+  "Trusts: Summary on Witnessing and Notarization",
+  "How to Draft: Legal VA Dos and Don'ts",
+  "How to Draft: General Drafting Step by Step (1-3)",
+  "How to Draft: General Drafting Step by Step (4-6)",
+  "How to Draft: General Drafting Step by Step (7-9)",
+  "How to Draft: Last Will and Testament (Multi-State Notes), Template Structure",
+  "How to Draft: Last Will and Testament (Multi-State Notes), Sample",
+  "How to Draft: Revocable Living Trust, Template Structure",
+  "How to Draft: Durable Power of Attorney, Template Structure",
+  "How to Draft: Advance Health Care Directive / Living Will, Template Structure",
+  "How to Draft: Certification of Trust",
+  "How to Draft: Review and Finalization",
+  "Thank You"
+ ],
+ "handouts": {
+  "ep-day4": "/handouts/ep-day4.pdf"
+ },
+ "updates": {}
+}

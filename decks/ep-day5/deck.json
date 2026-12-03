@@ -1,0 +1,573 @@
+{
+ "title": "Estate Planning Law Training · Day 5",
+ "sections": [
+  [
+   1,
+   5,
+   "Overview"
+  ],
+  [
+   6,
+   8,
+   "The Estate Planning Practice Area"
+  ],
+  [
+   9,
+   20,
+   "Planning for Different Family Circumstances"
+  ],
+  [
+   21,
+   24,
+   "Intake Introduction and Guided Interviews"
+  ],
+  [
+   25,
+   35,
+   "Intake for a New Matter Workflow"
+  ],
+  [
+   36,
+   42,
+   "Core Information Categories in Intake"
+  ],
+  [
+   43,
+   46,
+   "Client Types, Task Tracking, Files and Follow-Up"
+  ],
+  [
+   47,
+   50,
+   "Confidentiality and Conflict Checks"
+  ],
+  [
+   51,
+   57,
+   "Building the Lead and Matter in Clio Grow"
+  ],
+  [
+   58,
+   62,
+   "Matter Conversion: Client Retains the Firm"
+  ],
+  [
+   63,
+   70,
+   "Types of Calls and SOPs"
+  ],
+  [
+   71,
+   78,
+   "The Client Care Coordinator Role"
+  ],
+  [
+   79,
+   88,
+   "Calendar Management"
+  ],
+  [
+   89,
+   98,
+   "Rescheduling and Cancelling Appointments"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "ep-day5",
+   "n": 1
+  },
+  {
+   "src": "ep-day5",
+   "n": 2
+  },
+  {
+   "src": "ep-day5",
+   "n": 3
+  },
+  {
+   "src": "ep-day5",
+   "n": 4
+  },
+  {
+   "src": "ep-day5",
+   "n": 5
+  },
+  {
+   "src": "ep-day5",
+   "n": 6
+  },
+  {
+   "src": "ep-day5",
+   "n": 7
+  },
+  {
+   "src": "ep-day5",
+   "n": 8
+  },
+  {
+   "src": "ep-day5",
+   "n": 9
+  },
+  {
+   "src": "ep-day5",
+   "n": 10
+  },
+  {
+   "src": "ep-day5",
+   "n": 11
+  },
+  {
+   "src": "ep-day5",
+   "n": 12
+  },
+  {
+   "src": "ep-day5",
+   "n": 13
+  },
+  {
+   "src": "ep-day5",
+   "n": 14
+  },
+  {
+   "src": "ep-day5",
+   "n": 15
+  },
+  {
+   "src": "ep-day5",
+   "n": 16
+  },
+  {
+   "src": "ep-day5",
+   "n": 17
+  },
+  {
+   "src": "ep-day5",
+   "n": 18
+  },
+  {
+   "src": "ep-day5",
+   "n": 19
+  },
+  {
+   "src": "ep-day5",
+   "n": 20
+  },
+  {
+   "src": "ep-day5",
+   "n": 21
+  },
+  {
+   "src": "ep-day5",
+   "n": 22
+  },
+  {
+   "src": "ep-day5",
+   "n": 23
+  },
+  {
+   "src": "ep-day5",
+   "n": 24
+  },
+  {
+   "src": "ep-day5",
+   "n": 25
+  },
+  {
+   "src": "ep-day5",
+   "n": 26
+  },
+  {
+   "src": "ep-day5",
+   "n": 27
+  },
+  {
+   "src": "ep-day5",
+   "n": 28
+  },
+  {
+   "src": "ep-day5",
+   "n": 29
+  },
+  {
+   "src": "ep-day5",
+   "n": 30
+  },
+  {
+   "src": "ep-day5",
+   "n": 31
+  },
+  {
+   "src": "ep-day5",
+   "n": 32
+  },
+  {
+   "src": "ep-day5",
+   "n": 33
+  },
+  {
+   "src": "ep-day5",
+   "n": 34
+  },
+  {
+   "src": "ep-day5",
+   "n": 35
+  },
+  {
+   "src": "ep-day5",
+   "n": 36
+  },
+  {
+   "src": "ep-day5",
+   "n": 37
+  },
+  {
+   "src": "ep-day5",
+   "n": 38
+  },
+  {
+   "src": "ep-day5",
+   "n": 39
+  },
+  {
+   "src": "ep-day5",
+   "n": 40
+  },
+  {
+   "src": "ep-day5",
+   "n": 41
+  },
+  {
+   "src": "ep-day5",
+   "n": 42
+  },
+  {
+   "src": "ep-day5",
+   "n": 43
+  },
+  {
+   "src": "ep-day5",
+   "n": 44
+  },
+  {
+   "src": "ep-day5",
+   "n": 45
+  },
+  {
+   "src": "ep-day5",
+   "n": 46
+  },
+  {
+   "src": "ep-day5",
+   "n": 47
+  },
+  {
+   "src": "ep-day5",
+   "n": 48
+  },
+  {
+   "src": "ep-day5",
+   "n": 49
+  },
+  {
+   "src": "ep-day5",
+   "n": 50
+  },
+  {
+   "src": "ep-day5",
+   "n": 51
+  },
+  {
+   "src": "ep-day5",
+   "n": 52
+  },
+  {
+   "src": "ep-day5",
+   "n": 53
+  },
+  {
+   "src": "ep-day5",
+   "n": 54
+  },
+  {
+   "src": "ep-day5",
+   "n": 55
+  },
+  {
+   "src": "ep-day5",
+   "n": 56
+  },
+  {
+   "src": "ep-day5",
+   "n": 57
+  },
+  {
+   "src": "ep-day5",
+   "n": 58
+  },
+  {
+   "src": "ep-day5",
+   "n": 59
+  },
+  {
+   "src": "ep-day5",
+   "n": 60
+  },
+  {
+   "src": "ep-day5",
+   "n": 61
+  },
+  {
+   "src": "ep-day5",
+   "n": 62
+  },
+  {
+   "src": "ep-day5",
+   "n": 63
+  },
+  {
+   "src": "ep-day5",
+   "n": 64
+  },
+  {
+   "src": "ep-day5",
+   "n": 65
+  },
+  {
+   "src": "ep-day5",
+   "n": 66
+  },
+  {
+   "src": "ep-day5",
+   "n": 67
+  },
+  {
+   "src": "ep-day5",
+   "n": 68
+  },
+  {
+   "src": "ep-day5",
+   "n": 69
+  },
+  {
+   "src": "ep-day5",
+   "n": 70
+  },
+  {
+   "src": "ep-day5",
+   "n": 71
+  },
+  {
+   "src": "ep-day5",
+   "n": 72
+  },
+  {
+   "src": "ep-day5",
+   "n": 73
+  },
+  {
+   "src": "ep-day5",
+   "n": 74
+  },
+  {
+   "src": "ep-day5",
+   "n": 75
+  },
+  {
+   "src": "ep-day5",
+   "n": 76
+  },
+  {
+   "src": "ep-day5",
+   "n": 77
+  },
+  {
+   "src": "ep-day5",
+   "n": 78
+  },
+  {
+   "src": "ep-day5",
+   "n": 79
+  },
+  {
+   "src": "ep-day5",
+   "n": 80
+  },
+  {
+   "src": "ep-day5",
+   "n": 81
+  },
+  {
+   "src": "ep-day5",
+   "n": 82
+  },
+  {
+   "src": "ep-day5",
+   "n": 83
+  },
+  {
+   "src": "ep-day5",
+   "n": 84
+  },
+  {
+   "src": "ep-day5",
+   "n": 85
+  },
+  {
+   "src": "ep-day5",
+   "n": 86
+  },
+  {
+   "src": "ep-day5",
+   "n": 87
+  },
+  {
+   "src": "ep-day5",
+   "n": 88
+  },
+  {
+   "src": "ep-day5",
+   "n": 89
+  },
+  {
+   "src": "ep-day5",
+   "n": 90
+  },
+  {
+   "src": "ep-day5",
+   "n": 91
+  },
+  {
+   "src": "ep-day5",
+   "n": 92
+  },
+  {
+   "src": "ep-day5",
+   "n": 93
+  },
+  {
+   "src": "ep-day5",
+   "n": 94
+  },
+  {
+   "src": "ep-day5",
+   "n": 95
+  },
+  {
+   "src": "ep-day5",
+   "n": 96
+  },
+  {
+   "src": "ep-day5",
+   "n": 97
+  },
+  {
+   "src": "ep-day5",
+   "n": 98
+  }
+ ],
+ "titles": [
+  "Estate Planning - Day 5",
+  "Objective",
+  "Training Agenda",
+  "Introduction",
+  "Introduction",
+  "Practice Area: Estate Planning",
+  "Practice Area: Estate Planning",
+  "Practice Area: Estate Planning",
+  "Families with Children",
+  "Families with Special Needs",
+  "Families with Special Needs",
+  "Types of Special Needs Trusts",
+  "Families with Special Needs",
+  "Blended Families",
+  "Blended Families",
+  "Blended Families",
+  "Blended Families",
+  "Blended Families",
+  "Blended Families",
+  "Single People, Unmarried Families & LGBTQ",
+  "Intake - Introduction",
+  "Intake - Key Responsibilities",
+  "Intake - Sample Intake Form",
+  "Conduct Intake Interviews Using a Guided Form",
+  "Intake for a New Matter - Procedure",
+  "Workflow: Inbound/Outbound Call",
+  "Workflow: Create Matter",
+  "Workflow: Schedule Appointment",
+  "Workflow: Collect Payment",
+  "Workflow: Confirm Appointment",
+  "Intake for a New Matter - Hired Procedure",
+  "Workflow: Update Matter Status",
+  "Workflow: Hired Matter",
+  "Workflow: Invoice",
+  "Workflow: Schedule Meeting and Confirm Appointment",
+  "Core Information Categories in Estate Planning Intake",
+  "Core Category 1: Family",
+  "Core Category 2: Property (Assets)",
+  "Core Category 3: Debt and Liabilities",
+  "Core Category 4: Beneficiaries",
+  "Assistant Tip: Flag Issues for the Attorney",
+  "Assistant Tip: Keep Intake Simple",
+  "Identify Common Client Types and Goals",
+  "Task and Deadline Tracking",
+  "File Organization",
+  "Client Follow-Up",
+  "Handle Confidential Information",
+  "Conflict Check",
+  "Conflict Check: Estate Planning and Prenuptial Agreements",
+  "Conflict Check: Estate Litigation, Guardianship and Probate",
+  "Sample of a Website Inquiry",
+  "Creating a New Contact via Clio Grow",
+  "Sample of a Website Inquiry (for Intake)",
+  "Creating a New Matter via Clio Grow",
+  "Creating a New Matter via Clio Grow",
+  "Creating a New Matter via Clio Grow",
+  "Creating a New Matter via Clio Grow",
+  "Matter Conversion - Practice Area",
+  "Matter Conversion - Billing Method",
+  "Matter Conversion - Location",
+  "Matter Conversion - Responsible Attorney",
+  "Matter Conversion - Matter with Additional Name",
+  "Calls: Scheduling, Rescheduling, Cancellation",
+  "Calls: Rescheduling via Calendly",
+  "Calls: Ballpark Inquiry / Quote",
+  "Calls: Transfer of Calls",
+  "Calls: Case Follow-Up",
+  "Calls: Message Receiver / Coordinator",
+  "Calls: Dropping or Picking Up Documents",
+  "Calls: Document Drop-Off Calendar Example",
+  "Client Care Coordinator: Introduction",
+  "Client Care Coordinator: Client Intake & Scheduling",
+  "Client Care Coordinator: Client Intake & Scheduling (cont.)",
+  "Client Care Coordinator: Customer Service Skills",
+  "Client Care Coordinator: Organizational Skills and Adaptability",
+  "Client Care Coordinator: Communication Skills and Confidentiality",
+  "Client Care Coordinator: Language and Math Skills",
+  "Client Care Coordinator: General Duties",
+  "Calendar Management: Setting Up Appointments",
+  "Calendar Management: Types of Appointments",
+  "Calendar Management: Types of Calendars and Key Details",
+  "Calendar Management: Sample Calendars (Calendly Event)",
+  "Calendar Management: Sample Calendars (Calendly List)",
+  "Calendar Management: Clio Calendar Day View",
+  "Calendar Management: Clio Calendar Weekly View",
+  "Calendaring Steps: Calendly",
+  "Calendaring Steps: Calendly Visual Illustration",
+  "Calendaring Steps: Clio Manage",
+  "Calendaring Steps: Rescheduling via Calendly",
+  "Calendaring Steps: Rescheduling via Calendly (Screenshot)",
+  "Calendaring Steps: Rescheduling via Manage",
+  "Calendaring Steps: Rescheduling via Manage (Screenshot)",
+  "Calendaring Steps: Editing the Event (Screenshot)",
+  "Calendaring Steps: Schedule Cancellation via Calendly",
+  "Calendaring Steps: Cancellation via Calendly (Screenshot)",
+  "Calendaring Steps: Moving to Cancelled Events (Screenshot)",
+  "Calendaring Steps: Schedule Cancellation via Manage",
+  "Thank You"
+ ],
+ "handouts": {
+  "ep-day5": "/handouts/ep-day5.pdf"
+ },
+ "updates": {}
+}

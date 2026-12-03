@@ -39,4 +39,5 @@ jobs:
           for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
           node .github/scripts/smoke.cjs http://localhost:8787/
           node .github/scripts/fit.cjs http://localhost:8787/
+          node .github/scripts/desk.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/

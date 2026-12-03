@@ -1,0 +1,1906 @@
+{
+ "day": 2,
+ "title": "Probate, Intestacy, Wills, Trusts and Incapacity Documents",
+ "subtitle": "Probate vs. non-probate assets, intestate succession, wills vs. trusts, powers of attorney and advance directives, the basic estate planning documents, and how legal assistants prepare, review and organize them.",
+ "objective": "To understand and explain essential estate planning concepts and to support attorneys effectively in the preparation, review and organization of core documents, including wills, trusts, powers of attorney and advance health care directives.",
+ "learningOutcomes": [
+  "Distinguish probate assets from non-probate assets and explain how each type passes at death.",
+  "Describe the steps of the probate process and the legal assistant's role at each step.",
+  "Explain intestacy, the general order of intestate heirs, and how California's rules differ from the simplified examples.",
+  "Build a family tree and asset list that support the attorney's heirship and probate estate work.",
+  "Compare wills and revocable living trusts, including funding, privacy, incapacity and guardianship.",
+  "Identify the types of powers of attorney and advance directives and California's execution requirements for them.",
+  "Prepare and review estate planning drafts from attorney-approved templates, flagging errors before attorney review.",
+  "Organize, name and protect client files under the firm's house rules and route every legal question to the attorney."
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "Day 2 builds the core vocabulary of estate administration and estate planning documents. The objective is to understand and explain essential estate planning concepts and to support attorneys in preparing, reviewing and organizing wills, trusts, powers of attorney and advance health care directives.",
+   "keyPoints": [
+    "The agenda runs from probate vs. non-probate assets and intestacy to wills vs. trusts, POAs and advance directives, and the basic estate planning documents.",
+    "The day closes with how-to skills: document preparation, document review, and filing and organization.",
+    "Throughout, the legal assistant supports the attorney; legal judgments stay with the attorney."
+   ]
+  },
+  {
+   "title": "What Is Probate and Which Assets Go Through It",
+   "start": 4,
+   "end": 5,
+   "summary": "Probate is the court process of proving and administering a decedent's will, or handling assets under intestacy when there is no will. Only probate assets go through it: assets owned solely by the decedent with no beneficiary designation that do not pass automatically by law or contract.",
+   "keyPoints": [
+    "Probate involves identifying assets, paying debts and taxes, and distributing what is left to the rightful heirs.",
+    "Typical probate assets: a house titled solely in the decedent's name, a bank account with no joint owner or POD designation, a solely owned car, and personal belongings.",
+    "Probate assets must go through probate before they can be transferred to heirs."
+   ]
+  },
+  {
+   "title": "The Probate Process, Step by Step",
+   "start": 6,
+   "end": 15,
+   "summary": "The deck walks through ten steps of probate, from filing the petition in the county where the decedent lived to the court's final discharge of the executor or administrator, and lists the legal assistant's role at each step.",
+   "keyPoints": [
+    "File the petition, give notice to heirs and interested parties (mailed and published), and attend the hearing at which Letters Testamentary or Letters of Administration issue.",
+    "Inventory and appraise the assets, notify creditors and track claims, then pay debts, expenses and taxes.",
+    "Prepare the final accounting and the petition for final distribution, distribute the assets, and petition for final discharge.",
+    "The legal assistant prepares forms and notices, calendars hearings and deadlines, organizes asset records and receipts, and drafts petitions and closing documents for attorney review.",
+    "In California, creditors must file claims by the later of four months after letters first issue or 60 days after notice of administration is mailed or delivered to them (Prob. Code §9100)."
+   ]
+  },
+  {
+   "title": "Non-Probate Assets and Transfers",
+   "start": 16,
+   "end": 20,
+   "summary": "Non-probate assets pass directly to beneficiaries by contract, title or trust, without probate and without regard to the will. The deck compares probate and non-probate transfers and lays out the four-step non-probate claim process.",
+   "keyPoints": [
+    "Joint tenancy with right of survivorship, POD and TOD designations, life insurance, retirement accounts and revocable trust assets all pass outside probate.",
+    "Non-probate transfers are private, cheaper and faster; probate is public, costlier and slower.",
+    "Non-probate designations override the will, so beneficiary designations must be verified and kept current.",
+    "To collect a non-probate asset, the beneficiary or successor trustee notifies the institution and submits a certified death certificate, a claim form, ID and sometimes an affidavit."
+   ]
+  },
+  {
+   "title": "Intestacy Basics",
+   "start": 21,
+   "end": 28,
+   "summary": "Intestacy occurs when someone dies without a valid will, or with a will that is partly invalid or does not cover all probate assets. State intestate succession law then decides who inherits, in what shares, and who administers the estate.",
+   "keyPoints": [
+    "Intestacy law applies only to probate assets, not to joint accounts, trust assets or assets with named beneficiaries.",
+    "The general hierarchy runs spouse, children and descendants, parents, siblings and their descendants, grandparents and their descendants, extended family, then the state (escheat).",
+    "Adopted children inherit like biological children; unmarried partners generally do not inherit (California treats registered domestic partners like spouses).",
+    "Key terms: decedent, heirs, administrator, probate assets, escheat, and the survivorship rule (120 hours in California)."
+   ]
+  },
+  {
+   "title": "Legal Assistant Responsibilities in Intestacy Cases",
+   "start": 29,
+   "end": 36,
+   "summary": "The deck lists six areas of legal assistant work in an intestate estate, from intake through distribution, then the common challenges and practical tips.",
+   "keyPoints": [
+    "Intake: decedent's date of death and residence, known relatives, death certificate and vital documents.",
+    "Petition and heirs: help prepare the Petition for Letters of Administration, list probate assets, build a family tree and help confirm heirship.",
+    "Notices, inventory and distribution: mailed and published notice, deadline tracking, Inventory and Appraisal, accounting, Petition for Final Distribution and receipts.",
+    "Challenges include unknown heirs, heirship disputes, partial intestacy, complex assets and simultaneous deaths.",
+    "Check the state statutes (California Probate Code §§6400-6455), keep records of every communication, and flag minor or incapacitated heirs for the attorney."
+   ]
+  },
+  {
+   "title": "Intestate Distribution Examples",
+   "start": 37,
+   "end": 40,
+   "summary": "Example tables show basic intestate distribution in California and Florida and a general 'Intestate Succession Act' infographic. The California table is simplified: under current law a surviving spouse takes all community property, and the 50/50 and similar splits apply to the decedent's separate property.",
+   "keyPoints": [
+    "With no spouse, children share equally; with no spouse or children, parents inherit; then siblings or their descendants.",
+    "Florida notes: descendants of a predeceased heir take by representation, half-siblings inherit equally, a 120-hour survivorship rule applies, and documented advancements may reduce a child's share.",
+    "In California a surviving spouse or registered domestic partner takes all community and quasi-community property plus a share of separate property that depends on which children, parents or siblings survive (Prob. Code §6401).",
+    "Distribution examples are general; the attorney determines the heirs and shares in each case."
+   ]
+  },
+  {
+   "title": "Wills vs. Trusts",
+   "start": 41,
+   "end": 49,
+   "summary": "A will directs probate assets and names guardians and an executor; a revocable living trust holds titled assets, avoids probate if funded, stays private and lets a successor trustee act during incapacity. The deck compares them feature by feature and lists the legal assistant's duties for each.",
+   "keyPoints": [
+    "Wills control only probate assets and go through public probate; trusts avoid probate only for assets titled in the trust, with a pour-over will catching the rest.",
+    "Only a will can nominate guardians for minor children; a trust names a successor trustee instead of an executor.",
+    "An unfunded trust works like a will: funding (retitling assets and updating beneficiary designations) is the most common mistake to avoid.",
+    "In California a will needs two witnesses present at the same time (Prob. Code §6110); notarization is not required.",
+    "Legal assistant duties include drafting support, execution logistics, certifications of trust, funding paperwork and asset tracking."
+   ]
+  },
+  {
+   "title": "Powers of Attorney and Advance Directives",
+   "start": 50,
+   "end": 56,
+   "summary": "A power of attorney lets a principal appoint an agent for financial or legal matters; an advance directive covers health care decisions. The deck covers types of POAs and directives, intake and post-execution tasks, state execution requirements, the scope of authority and common challenges.",
+   "keyPoints": [
+    "A durable POA survives incapacity; a springing POA takes effect only when incapacity is certified; a limited POA covers a specific task.",
+    "California: a durable POA is notarized or signed before two qualified witnesses (Prob. Code §4121); an advance health care directive is signed before two qualified witnesses or a notary (Prob. Code §4673), and the agent may not be a witness.",
+    "Gifting and similar powers exist only if expressly granted.",
+    "POAs can be challenged for lack of capacity, undue influence, fraud or forgery; institutions sometimes refuse to honor them."
+   ]
+  },
+  {
+   "title": "Guardianship Avoidance and the POA Workflow",
+   "start": 57,
+   "end": 60,
+   "summary": "Without incapacity documents, a court must appoint a guardian or conservator. The legal assistant's workflow is to draft from attorney-approved templates, coordinate a proper execution, and help the client distribute copies afterward.",
+   "keyPoints": [
+    "A durable POA covers finances and a health care agent covers medical decisions; a living will guides care but appoints no one.",
+    "Drafts include HIPAA releases, guardian nominations and optional gifting or trust-creation powers only as the attorney directs.",
+    "At signing, confirm capacity concerns have been flagged to the attorney, the witnesses are proper (not agents or beneficiaries), and a notary is present if required.",
+    "After signing, help the client get copies to physicians, financial institutions and family."
+   ]
+  },
+  {
+   "title": "Basic Estate Planning Documents",
+   "start": 61,
+   "end": 67,
+   "summary": "The core package: last will and testament, revocable living trust with pour-over will, durable financial POA, advance health care directive, HIPAA authorization and an optional disposition of remains authorization, with a summary chart of purpose and timing.",
+   "keyPoints": [
+    "A will distributes assets at death, names the executor and guardians, and does not avoid probate.",
+    "A revocable living trust avoids probate only for assets titled in it and comes with a pour-over will.",
+    "The durable POA, advance health care directive and HIPAA authorization work during life; they do not transfer property at death.",
+    "A disposition of remains authorization names who controls final arrangements and helps prevent family disputes."
+   ]
+  },
+  {
+   "title": "Document Preparation",
+   "start": 68,
+   "end": 71,
+   "summary": "Accurate drafts start with complete client information, attorney-approved templates customized carefully to the jurisdiction, and a completion checklist before anything goes to the attorney.",
+   "keyPoints": [
+    "Gather full legal names, dates of birth, addresses, family relationships and asset titling.",
+    "Follow jurisdiction-specific execution requirements and insert correct names, dates and fiduciary roles.",
+    "Double-check optional clauses, fill every blank, remove template notes, and save under the firm's naming convention."
+   ]
+  },
+  {
+   "title": "Document Review",
+   "start": 72,
+   "end": 75,
+   "summary": "Review follows four steps before attorney review or client signing: cross-check basic information, verify legal content, check completeness, and flag common errors.",
+   "keyPoints": [
+    "Verify name spellings, dates and property descriptions.",
+    "Confirm fiduciary roles and powers and the state-specific execution clauses.",
+    "Make sure schedules (such as Schedule A to a trust) are attached and every signature, witness and notary block is present.",
+    "Flag mismatched pronouns or roles, duplicate or missing sections, and incomplete signature blocks."
+   ]
+  },
+  {
+   "title": "Filing, Organization and Confidentiality",
+   "start": 76,
+   "end": 78,
+   "summary": "Use a consistent naming convention and structured folders, and protect client confidentiality in both paper and digital files. At Hollister Estate Planning Group the house naming rule (LASTNAME - Document Title - MM.DD.YYYY) replaces the slide's example format.",
+   "keyPoints": [
+    "Store files in Client Intake, Drafts, Final Signed Documents, Correspondence and Scanned Originals folders.",
+    "Never leave documents unattended, log out of client files, and send documents only by secure email with client consent.",
+    "The day closes with a thank-you slide."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Probate",
+   "definition": "The court process of proving and administering a decedent's will, or handling assets under intestacy if there is no will: identifying assets, paying debts and taxes, and distributing what is left."
+  },
+  {
+   "term": "Probate asset",
+   "definition": "An asset owned solely by the decedent, with no beneficiary designation, that does not pass automatically by law or contract, such as a house titled only in the decedent's name."
+  },
+  {
+   "term": "Non-probate asset",
+   "definition": "An asset that passes directly to a beneficiary by contract, title or trust, such as joint tenancy property, a POD or TOD account, life insurance or a retirement account with a named beneficiary, or a trust asset."
+  },
+  {
+   "term": "Decedent",
+   "definition": "The person who has died."
+  },
+  {
+   "term": "Intestacy",
+   "definition": "Dying without a valid will, or with a will that does not dispose of all probate assets; state intestate succession law then decides who inherits."
+  },
+  {
+   "term": "Partial intestacy",
+   "definition": "When part of the estate passes under a will and the rest passes under intestate succession law."
+  },
+  {
+   "term": "Heirs",
+   "definition": "The people entitled to inherit under intestate succession law."
+  },
+  {
+   "term": "Administrator",
+   "definition": "The court-appointed personal representative who manages an intestate estate."
+  },
+  {
+   "term": "Letters of Administration",
+   "definition": "The court document that authorizes an administrator to act for an intestate estate; Letters Testamentary do the same for an executor named in a will."
+  },
+  {
+   "term": "Probate referee",
+   "definition": "In California, a court-appointed appraiser who values the estate's non-cash assets for the Inventory and Appraisal."
+  },
+  {
+   "term": "Escheat",
+   "definition": "The transfer of an estate to the state when no heirs can be found."
+  },
+  {
+   "term": "Survivorship rule",
+   "definition": "An heir must outlive the decedent by a set period to inherit; in California intestate succession the period is 120 hours (Prob. Code §6403)."
+  },
+  {
+   "term": "By representation",
+   "definition": "When an heir has died before the decedent, that heir's descendants share the part the heir would have taken."
+  },
+  {
+   "term": "Payable-on-death (POD) designation",
+   "definition": "A bank account designation that sends the balance directly to a named beneficiary at the owner's death, outside probate."
+  },
+  {
+   "term": "Joint tenancy with right of survivorship",
+   "definition": "Co-ownership under which a deceased owner's share passes automatically to the surviving owner, outside probate."
+  },
+  {
+   "term": "Revocable living trust",
+   "definition": "A trust the creator can change during life, in which a trustee holds titled assets for beneficiaries; it avoids probate for assets titled in the trust and names a successor trustee for incapacity or death."
+  },
+  {
+   "term": "Pour-over will",
+   "definition": "A will that sends any assets left outside a trust at death into the trust."
+  },
+  {
+   "term": "Trust funding",
+   "definition": "Retitling assets into the trust's name and updating beneficiary designations so the trust actually controls them."
+  },
+  {
+   "term": "Durable power of attorney",
+   "definition": "A power of attorney that stays in effect if the principal becomes incapacitated; it ends at death or revocation."
+  },
+  {
+   "term": "Springing power of attorney",
+   "definition": "A power of attorney that takes effect only when the principal's incapacity is certified."
+  },
+  {
+   "term": "Advance health care directive",
+   "definition": "A document stating a person's medical treatment wishes and naming an agent to make health care decisions if they cannot."
+  },
+  {
+   "term": "HIPAA authorization",
+   "definition": "A release that allows named people to access a person's medical records, supporting the health care agent's and POA agent's authority."
+  },
+  {
+   "term": "Certification of trust",
+   "definition": "A short document summarizing a trust's existence and the trustee's powers, given to banks and title companies instead of the full trust."
+  },
+  {
+   "term": "Inventory and Appraisal",
+   "definition": "The court filing that lists and values the estate's probate assets."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Estate Planning Law - Day 2",
+   "text": "Title slide: 'Estate Planning Law, Day 2' with the Legal Support Help logo, beside a photo of a 'Last Will and Testament' document with a pen and a small model house."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: To be able to understand and explain essential Estate Planning concepts and effectively support Attorneys in the preparation, review, and organization of core documents, including wills, trusts, powers of attorney, and advance healthcare directives. (Shown beside a painting of a family embracing.)"
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training Agenda: Probate vs. Non-Probate Assets; Intestacy Laws; Wills vs. Trusts; Powers of Attorney (POAs) and Advance Directives; Basic Estate Planning Documents; How-To Skills for Legal Assistants, covering Document Preparation, Document Review, and Filing and Organization. (Shown with an icon of a family under a house roof.)"
+  },
+  {
+   "n": 4,
+   "title": "What Is Probate?",
+   "text": "Probate vs. Non-Probate: What is probate? Probate is the legal process of proving and administering a decedent's will (or handling assets under intestacy if there is no will). It happens in court and involves identifying assets, paying debts and taxes, and distributing what's left to rightful heirs. Only probate assets go through this process. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 5,
+   "title": "Probate Assets",
+   "text": "Probate assets are assets that are owned solely by the decedent without a beneficiary designation and do not pass automatically by law or contract. Examples: a house titled solely in the decedent's name; a bank account with no joint owner or payable-on-death (POD) designation; a car owned solely by the decedent; personal belongings (furniture, jewelry, etc.). These must go through probate before being transferred to heirs. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 6,
+   "title": "Process Flow of Probate: Step 1",
+   "text": "Process flow of probate, Step 1: File the Petition for Probate. Where: the probate court in the county where the decedent lived. What's filed: the Petition for Probate (with or without a will), the original will (if applicable), and the death certificate. Goal: ask the court to appoint a personal representative (executor/administrator). Legal assistant's role: prepare forms, ensure filing is timely and complete, and obtain necessary signatures and documents. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 7,
+   "title": "Process Flow of Probate: Step 2",
+   "text": "Step 2: Notice to Heirs and Interested Parties. Who gets notice: named heirs/beneficiaries; potential heirs under intestacy; creditors (in some states). How: the Notice of Petition is mailed and published in a local newspaper. Legal assistant's role: draft and send notice letters, arrange for newspaper publication, and file proofs of service and publication with the court. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 8,
+   "title": "Process Flow of Probate: Step 3",
+   "text": "Step 3: Court Hearing and Appointment. Hearing date: scheduled 4-6 weeks after filing (varies by jurisdiction). Purpose: the judge reviews documents and appoints the executor/administrator. Outcome: issuance of Letters Testamentary or Letters of Administration. Legal assistant's role: calendar the hearing date, prepare the client for court (if needed), and obtain certified copies of Letters. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 9,
+   "title": "Process Flow of Probate: Step 4",
+   "text": "Step 4: Inventory and Appraisal of Assets. The executor must locate and safeguard all assets, file an Inventory and Appraisal with the court, and possibly hire a probate referee or appraiser. Legal assistant's role: help gather asset information, organize documentation (deeds, account statements, titles), and complete and file inventory forms. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 10,
+   "title": "Process Flow of Probate: Step 5",
+   "text": "Step 5: Notice to Creditors. Executor's duty: notify known creditors and publish notice. Claims period: creditors usually have 3-4 months to file claims. Legal assistant's role: draft and send creditor notices, track creditor claims and deadlines, and prepare summaries for attorney review. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 11,
+   "title": "Process Flow of Probate: Step 6",
+   "text": "Step 6: Pay Debts, Expenses, and Taxes. Debts may include funeral costs, medical bills, court fees, and taxes (income, estate, property). Legal assistant's role: organize receipts and bills, coordinate with accountants, and track payments and file receipts. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 12,
+   "title": "Process Flow of Probate: Step 7",
+   "text": "Step 7: Final Accounting. A detailed report of estate income and expenses and distributions made or planned, filed with the court for approval before final distribution. Legal assistant's role: prepare the accounting spreadsheet and draft and file the Final Accounting and related petitions. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 13,
+   "title": "Process Flow of Probate: Step 8",
+   "text": "Step 8: Petition for Final Distribution. Request court approval to distribute remaining assets to beneficiaries; may include a request for executor's fees. Legal assistant's role: draft the petition, prepare the proposed order and schedule the hearing. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 14,
+   "title": "Process Flow of Probate: Step 9",
+   "text": "Step 9: Distribution of Assets. Once approved, assets are distributed per the will or intestacy laws, and the executor closes out accounts and transfers titles. Legal assistant's role: draft distribution letters or deeds, update beneficiary files, and ensure documentation is complete. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 15,
+   "title": "Process Flow of Probate: Step 10",
+   "text": "Step 10: Close the Estate. File the Petition for Final Discharge; the court formally discharges the executor/administrator. Legal assistant's role: prepare final forms, file closing documents, and archive the case file. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 16,
+   "title": "What Is Non-Probate?",
+   "text": "What is non-probate? Non-probate refers to assets that pass directly to beneficiaries without going through probate court. These transfers occur automatically by contract, title, or trust, and are not governed by a will or probate proceedings. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 17,
+   "title": "Common Types of Non-Probate Assets",
+   "text": "Common types of non-probate assets (asset type and how it passes): jointly owned property with right of survivorship passes automatically to the surviving owner; payable-on-death (POD) bank accounts pass directly to the named beneficiary; transfer-on-death (TOD) securities or real estate pass directly to the beneficiary upon death; life insurance policies pass to the named beneficiary; retirement accounts (e.g., 401(k), IRA) pass to the designated beneficiary; assets held in a revocable living trust are distributed per the terms of the trust without probate. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 18,
+   "title": "Let's Compare: Non-Probate vs. Probate",
+   "text": "Let's compare (non-probate vs. probate): court involvement, no vs. yes; privacy, private vs. public; cost, lower vs. higher; speed, faster vs. slower; applicable assets, only those with beneficiary designations or joint ownership vs. all other assets not titled in a trust or with designated beneficiaries. (Shown beside a photo of a 'Probate Court' document stamped 'Intestate'.)"
+  },
+  {
+   "n": 19,
+   "title": "Legal Assistant Tips",
+   "text": "Legal assistant tips: Always verify beneficiary designations during estate planning reviews. Help clients understand that non-probate assets override the will. Ensure that trust funding is complete (i.e., title to assets is properly transferred into the trust). Keep updated lists of asset titles and beneficiary forms. Assist with preparing affidavits or claim forms as permitted. (Shown with a hand tipping a row of colored dominoes and a hand checking off a clipboard.)"
+  },
+  {
+   "n": 20,
+   "title": "Non-Probate Process",
+   "text": "Non-probate process, four steps: 1. Death of owner: the asset owner dies, triggering the non-probate transfer process. 2. Notification to asset holder: the beneficiary (or trustee, if it's a trust asset) notifies the relevant financial institution or entity. 3. Submission of documentation: typical documents required are a certified death certificate, a completed claim form (for insurance or financial assets), ID of the beneficiary, and an affidavit of entitlement (in some cases). 4. Transfer of asset: the institution transfers the asset directly to the named beneficiary or successor trustee. (Shown as a flow diagram with arrows between the steps.)"
+  },
+  {
+   "n": 21,
+   "title": "What Is Intestacy?",
+   "text": "Intestacy laws: What is intestacy? Intestacy is the legal term for the situation that occurs when a person dies without a valid will. When this happens, the person's estate is distributed according to the default inheritance laws of the state, known as intestate succession laws. When someone dies 'intestate', it means they didn't leave a valid will, or the will doesn't dispose of all their assets. In such cases, state intestacy laws step in to determine who inherits the assets, in what proportions, and who manages the estate (often called an 'administrator'). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 22,
+   "title": "When Intestacy Occurs",
+   "text": "Intestacy occurs when a decedent (person who has died) did not leave a valid will, left a will that is wholly or partially invalid, or the will does not cover all probate assets. In these situations, the estate is distributed according to the intestate succession laws of the state where the decedent resided (or where real property is located). A side infographic, 'What is the order of inheritance?', says that in most states the intestate beneficiaries are: 1. spouse, children and grandchildren; 2. parents; 3. siblings, nieces or nephews; 4. grandparents, aunts and uncles; 5. extended blood relatives; and if an administrator finds no living relatives, your estate passes to the state under probate laws, also known as escheat. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 23,
+   "title": "Key Principles of Intestacy Law",
+   "text": "Key principles of intestacy law (order of priority, common heirs, notes): 1. Spouse: the surviving spouse, who often receives all or a large portion. 2. Children: biological/adopted children; stepchildren usually excluded unless legally adopted. 3. Parents: if no spouse or children. 4. Siblings: includes nieces/nephews if a sibling is deceased. 5. Extended family: grandparents, cousins, etc. 6. State: if no legal heirs, assets escheat (revert) to the state. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 24,
+   "title": "Important Factors",
+   "text": "Important factors: Marital status: a spouse may receive the entire estate or a portion, depending on whether children or parents are alive. Community property vs. common law states: in community property states (e.g., CA, TX) the spouse may get all community property; in common law states (e.g., NY, IL) shares may be split between spouse and children. Half-siblings and illegitimate children may be entitled to inherit depending on the jurisdiction. Adopted children inherit the same as biological children. Unmarried partners generally do not inherit under intestacy laws. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 25,
+   "title": "Key Points",
+   "text": "Key points: No will = no named heirs, so the state decides who inherits; this applies only to probate assets (not joint accounts, trusts, or assets with named beneficiaries). The order of inheritance is determined by a fixed legal hierarchy, typically starting with a spouse and children, then moving to parents, siblings, and more distant relatives. If no eligible heirs exist, the estate may escheat (revert) to the state. Example: if someone dies intestate and has a spouse and two children, the estate is divided between them based on state rules; no spouse, no children, but living parents, the estate goes to the parents; no relatives at all, the estate goes to the state. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 26,
+   "title": "Key Legal Concepts",
+   "text": "Key legal concepts (term and definition): Decedent, the person who has died. Heirs, individuals entitled to inherit under intestate laws. Administrator, a court-appointed person who manages an intestate estate. Probate assets, assets owned solely by the decedent and requiring court involvement. Escheat, when no heirs exist, the estate transfers to the state. Survivorship rule, heirs must outlive the decedent by a specific period (e.g., 120 hours in many states). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 27,
+   "title": "Common Causes of Intestacy",
+   "text": "Common causes of intestacy: no will was ever created; a will was improperly executed or invalidated; the will only distributes part of the estate (partial intestacy); all named beneficiaries predeceased the decedent, and no contingent beneficiaries were listed. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate, with cartoon figures of a man reading a document and family groups.)"
+  },
+  {
+   "n": 28,
+   "title": "Hierarchy of Heirs Under Intestate Succession",
+   "text": "Hierarchy of heirs under intestate succession (varies slightly by state; this is a general framework): surviving spouse; children/descendants (biological and adopted); parents; siblings (and their descendants); grandparents and their descendants; extended family (aunts, uncles, cousins); the state (escheat if no heirs found). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate, with cartoon figures of family groups.)"
+  },
+  {
+   "n": 29,
+   "title": "Legal Assistant Responsibilities in Intestacy Cases: Initial Intake",
+   "text": "Legal assistant responsibilities in intestacy cases, 1. Initial intake: gather personal information about the decedent (date of death, residence); identify and list known relatives; collect the death certificate and other vital documents. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 30,
+   "title": "Legal Assistant Responsibilities: Probate Petition Preparation",
+   "text": "2. Probate petition preparation: assist with preparing the Petition for Letters of Administration; identify and list all probate assets (bank accounts, real estate, personal property); prepare and file supporting forms (e.g., notice of hearing, proposed order). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 31,
+   "title": "Legal Assistant Responsibilities: Heir Determination",
+   "text": "3. Heir determination: create a family tree based on the decedent's relatives; research and confirm heirship, especially in blended or estranged families; assist with preparing an Affidavit of Heirship if required. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 32,
+   "title": "Legal Assistant Responsibilities: Court and Creditor Notifications",
+   "text": "4. Court and creditor notifications: ensure notice is published and mailed to heirs and creditors; track deadlines for objections or creditor claims. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 33,
+   "title": "Legal Assistant Responsibilities: Asset Inventory and Valuation",
+   "text": "5. Asset inventory and valuation: work with the administrator to gather records; prepare the Inventory and Appraisal for court submission. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 34,
+   "title": "Legal Assistant Responsibilities: Distribution of Assets",
+   "text": "6. Distribution of assets: once debts and taxes are paid, help prepare accounting documents, the Petition for Final Distribution, and Receipts on Distribution for each heir. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 35,
+   "title": "Common Intestacy Challenges",
+   "text": "Common intestacy challenges: locating distant or unknown heirs; disputes over heirship (e.g., alleged children); partial intestacy (when part of the estate is governed by a will, the rest by intestate law); complex asset structures (multiple properties, business interests); simultaneous deaths (requiring survivorship rules). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 36,
+   "title": "Legal Assistant Tips",
+   "text": "Legal assistant tips: Always check state-specific statutes (e.g., California Probate Code §6400-6455). Use certified genealogical research if heirship is unclear. Track important deadlines and required filings using a probate case checklist. Keep detailed, organized records of all communication with heirs and courts. Flag issues like minor heirs or incapacitated heirs for attorney review (these require guardianship or conservatorship involvement). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 37,
+   "title": "Example: Basic Intestate Distribution in California",
+   "text": "Example: Basic intestate distribution in California (community property state), situation and who inherits: spouse only (no children, parents, siblings), spouse gets 100%; spouse + 1 child, spouse gets 50% and child gets 50%; no spouse, 3 children, children share equally; no spouse or children, parents alive, parents share 100%; no spouse, children, or parents, siblings share equally. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 38,
+   "title": "Example: Florida Intestate Succession Rules",
+   "text": "Example: Florida intestate succession rules (situation and distribution of estate): spouse only (no children or parents), 100% to spouse; spouse and only children shared with the spouse, 100% to spouse; spouse and at least one child not shared with the spouse, 50% to spouse and 50% equally to the decedent's children; children only (no spouse), equally to children (biological and adopted); no spouse, no children, but both parents, 100% to parents, equally or all to the surviving one; no spouse, children, or parents, equally to siblings, or their descendants if a sibling is deceased; no living heirs, estate escheats to the State of Florida. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 39,
+   "title": "Example: Florida Rules, Important Notes",
+   "text": "Example, Florida intestate succession rules, important notes: Stepchildren do not inherit unless legally adopted. If an heir predeceases the decedent but leaves children, their descendants inherit by representation. Half-siblings inherit equally with full siblings. The survivorship requirement is 120 hours (5 days): a person must survive the decedent by that period to inherit. Advancements may be deducted from a child's share if the decedent gave a substantial lifetime gift and intended it to be an early inheritance (must be documented). (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 40,
+   "title": "Intestate Succession",
+   "text": "Intestate Succession: an infographic titled 'Intestate Succession Act: Distribution After Death' (credited to SmartWealth) shows who receives the estate: spouse only, spouse 100%; spouse and children, spouse 50% and children 50% (shared equally); children only (or children of a deceased child), children 100% (shared equally); spouse and parents, spouse 50% and parents 50% (shared equally); parents only, parents 100% (shared equally); siblings (or children of a deceased sibling), siblings 100% (shared equally); grandparents only, grandparents 100% (shared equally); uncles and aunties, uncles and aunties 100% (shared equally); none, government 100%. (Shown beside a photo of a gavel and an 'Intestacy Law' nameplate.)"
+  },
+  {
+   "n": 41,
+   "title": "Wills vs. Trusts: Definition Overview",
+   "text": "Wills vs. Trusts, definition overview (tool and definition): Will, a legal document that states how a person's probate assets should be distributed after death and names guardians, executors, etc. Trust, a fiduciary arrangement where a trustee holds and manages property for the benefit of named beneficiaries, often during life and after death; most common is the revocable living trust. For further references: Uniform Probate Code (UPC), the national model code for wills/probate; Restatement (Third) of Trusts; Nolo Press and American Bar Association (ABA) guides for estate planning; state-specific probate court websites for filing checklists and sample forms. (Shown beside a green street sign pointing one way to 'Will' and the other way to 'Trust'.)"
+  },
+  {
+   "n": 42,
+   "title": "Will and Trust: Legal Basis",
+   "text": "Will (Last Will and Testament): legal basis, governed by state probate codes (e.g., Florida Statutes Ch. 732). It must be in writing, signed by the testator, and witnessed by two competent witnesses (in most jurisdictions). Trust (typically a revocable living trust): legal basis, governed by state trust codes and the Uniform Trust Code (adopted in whole or part by many states), e.g., the Florida Trust Code, Fla. Stat. §§ 736.0101-736.1301. Key principle: trusts are not filed with the court unless contested or involving litigation (unlike wills). (Shown beside a green street sign pointing one way to 'Will' and the other way to 'Trust'.)"
+  },
+  {
+   "n": 43,
+   "title": "Probate vs. Non-Probate Asset Control",
+   "text": "Probate vs. non-probate asset control. Wills only control probate assets, such as solely owned real estate, bank accounts without a beneficiary, and personal property, and must be administered through probate court, which can be costly (4%-7% of the estate), can take 6 months to 2+ years, and is public record. Trusts can hold real estate, bank/brokerage accounts and business interests, and avoid probate if the property is titled in the name of the trust; pour-over wills are used for residual assets. (Shown beside a green street sign pointing one way to 'Will' and the other way to 'Trust'.)"
+  },
+  {
+   "n": 44,
+   "title": "Capacity and Incapacity Planning",
+   "text": "Capacity and incapacity planning (situation, will, trust): incapacity of the testator, a will grants no authority to a personal representative before death, while the trustee (or successor trustee) manages affairs immediately; requires a separate POA, yes for a will, often unnecessary for a trust if all assets are in the trust; beneficial for dementia, stroke, etc., limited for a will, yes for a trust. (Shown beside a green street sign pointing one way to 'Will' and the other way to 'Trust'.)"
+  },
+  {
+   "n": 45,
+   "title": "Practical Considerations for Legal Assistants",
+   "text": "Practical considerations for legal assistants. When preparing a will: ensure proper execution (2 witnesses, notarization if self-proving); confirm the family situation (guardianship needs, blended families); identify all probate assets. When preparing a trust: prepare a Certification of Trust for banking/real estate transactions; coordinate trust funding (asset titling, beneficiary changes); review the durable POA and advance directives. Common mistakes to avoid: not funding the trust (it will function like a will!); outdated beneficiary designations; not updating documents after life changes (marriage, divorce, children). (Shown beside a green street sign pointing one way to 'Will' and the other way to 'Trust'.)"
+  },
+  {
+   "n": 46,
+   "title": "Comparison Chart: Will vs. Revocable Living Trust",
+   "text": "Comparison chart (feature, will, revocable living trust): goes through probate? will yes, trust no (if properly funded). Effective when? will only after death, trust immediately upon signing. Covers what type of assets? will probate assets only, trust probate and non-probate (if titled in trust). Public or private? will public (through court), trust private. Names guardians for minor children? will yes, trust no (must still have a will for this). Names executor/personal representative? will yes, trust no (names successor trustee instead). Can manage incapacity? will no, trust yes (trustee can step in if grantor is incapacitated). Easy to set up? will yes, simpler and less expensive; trust more complex and costly to set up. Needs to be funded? will no (covers what's left at death), trust yes (assets must be retitled in the trust's name). Can include funeral instructions? will yes (but often not read until after burial), trust not ideal (best in a separate letter or directive)."
+  },
+  {
+   "n": 47,
+   "title": "Probate vs. Avoiding Probate",
+   "text": "Probate vs. avoiding probate: a will-based estate must be filed with the probate court, leading to delays, public disclosure, and court costs. A trust-based estate avoids probate if assets are titled in the trust, allowing quicker, private distribution. (Shown beside a green street sign pointing one way to 'Will' and the other way to 'Trust'.)"
+  },
+  {
+   "n": 48,
+   "title": "Legal Assistant Duties: Wills vs. Trusts",
+   "text": "Legal assistant duties, wills vs. trusts (task, for wills, for trusts): drafting support, prepare basic forms, clauses, and property lists for attorney review vs. assist with trust document prep, schedules, and certification. Signing and witnessing, ensure proper execution with 2 witnesses (Florida and most states) and notarization if needed vs. ensure proper notarization, often recorded if holding real property. Filing, file the will with the probate court upon death (even if no probate needed) vs. no filing required, but may record a trust certificate for real property. Asset coordination, list probate assets and help identify what passes through the will vs. help prepare trust funding forms and track retitled assets. Incapacity planning, use a durable power of attorney with the will vs. the trust can name a successor trustee to act immediately upon incapacity."
+  },
+  {
+   "n": 49,
+   "title": "When to Use Each",
+   "text": "When to use each (situation and best tool): client has young children, will (to name guardians) + trust (for asset control); client wants to avoid probate, trust; client has a modest estate and limited assets, will; client owns property in multiple states, trust (avoids multiple probates); client is elderly or concerned about incapacity, trust (can manage assets during incapacity)."
+  },
+  {
+   "n": 50,
+   "title": "Power of Attorney and Advance Directive",
+   "text": "Powers of Attorney (POAs) and Advance Directives: Legal Assistant's Guide. Power of attorney (POA): a POA is a legal document where a principal appoints an agent (also called attorney-in-fact) to act on their behalf in financial, legal, or medical matters. Advance directive: an umbrella term for legal documents that outline a person's preferences for healthcare decisions if they become incapacitated. Includes a living will, a designation of health care surrogate, and a Do Not Resuscitate (DNR) order. (Shown beside a photo of a man in a suit explaining a document across a desk.)"
+  },
+  {
+   "n": 51,
+   "title": "Types of POAs",
+   "text": "Types of POAs (type, description, effective when, ends when): General POA, broad powers over financial/legal matters, effective immediately, ends when revoked or upon incapacity or death. Durable POA, survives incapacity, effective immediately or upon a trigger, ends when revoked or upon death. Springing POA, only effective upon incapacity, effective when incapacity is certified, ends when revoked or upon death. Limited/special POA, narrow specific tasks (e.g., a real estate closing), effective as defined, ends when the task is completed or revoked. (Shown beside a photo of a man in a suit explaining a document across a desk.)"
+  },
+  {
+   "n": 52,
+   "title": "Types of Advance Directives",
+   "text": "Types of advance directives (directive, purpose, who it affects): Living will, expresses wishes about life-sustaining treatment (e.g., resuscitation, tube feeding), affects medical providers and family. Health care surrogate designation, appoints someone to make health care decisions, affects doctors and hospitals. DNR order, tells emergency responders not to perform CPR, affects EMTs and hospitals (must be on a state-approved form). (Shown beside a photo of a man in a suit explaining a document across a desk.)"
+  },
+  {
+   "n": 53,
+   "title": "Legal Assistant Tasks",
+   "text": "V. Legal assistant tasks. During client intake: identify whether the client has any prior POAs or directives; confirm any incapacity concerns or diagnosis; clarify who the client trusts to act as agent/surrogate. When preparing documents: use state-specific statutory forms (especially for POAs and DNRs); ensure witnesses are not agents or family members (in most states); discuss 'HIPAA release' language to allow access to medical records. Post-execution tasks: provide certified copies to healthcare providers (for medical directives) and financial institutions (for POAs); advise the client to carry a copy of health directives while traveling; consider recording the POA at the local clerk's office if used for real estate. (Shown beside a photo of a man in a suit explaining a document across a desk.)"
+  },
+  {
+   "n": 54,
+   "title": "Legal Requirements (Jurisdictional)",
+   "text": "Legal requirements, jurisdictional (state, POA execution, health care directive execution, notes): Florida, 2 witnesses + notarized (F.S. § 709.2105); 2 witnesses, notary optional (F.S. § 765.302); springing POAs not allowed after 2011. California, notarized or 2 witnesses (Prob. Code § 4121); 2 witnesses or notarized (Prob. Code § 4673); POLST widely accepted. Texas, notarized (Estates Code § 751.0021); 2 witnesses, 1 must be disinterested (Health and Safety Code Ch. 166); recognizes out-of-state POAs. New York, statutory form, notarized, agent signs acceptance; health care proxy + living will (NY Public Health Law Art. 29-C); springing POAs allowed. Illinois, POA Act, must use statutory short-form; health care power of attorney (755 ILCS 45/4-1 et seq.); witnesses required, no notary."
+  },
+  {
+   "n": 55,
+   "title": "Scope of Authority and Limitations",
+   "text": "Scope of authority and limitations. A. Financial POAs can authorize real estate transactions, banking and tax filings, contract execution, and gifting (only if expressly authorized). Restrictive clause example: Fla. Stat. § 709.2202(1), certain powers (e.g., creating a trust) must be specifically enumerated. B. Health care POAs / health surrogates: powers typically include consent/refusal of medical treatment, access to medical records (HIPAA compliant), and end-of-life decisions (unless governed by a living will). Legal note: agent decisions must align with known patient wishes or best interest (substituted judgment standard). (Shown beside a photo of a man in a suit explaining a document across a desk.)"
+  },
+  {
+   "n": 56,
+   "title": "Legal Challenges and Litigation Issues",
+   "text": "Legal challenges and litigation issues. A. Contesting POA validity: grounds include lack of capacity, undue influence, and fraud or forgery; common in elder abuse claims. Relevant case: In re Estate of K.E.J., 887 So. 2d 773 (Fla. 2d DCA 2004), explores standards for revocation and third-party reliance. B. Banks and third parties rejecting POAs: UPOAA § 119, banks must accept properly executed POAs or face liability unless specific exceptions apply; some states allow certification of POA or an affidavit of validity."
+  },
+  {
+   "n": 57,
+   "title": "Incapacity and Guardianship Avoidance",
+   "text": "Incapacity and guardianship avoidance (tool, prevents guardianship?, conditions): durable POA, yes for finances, must be accepted by institutions; health care surrogate, yes for medical, must be known and accepted by providers; living will, limited, guides care but doesn't appoint; no documents, no, the court must appoint a guardian/conservator."
+  },
+  {
+   "n": 58,
+   "title": "Legal Assistant Workflow: Document Drafting and Customization",
+   "text": "Legal assistant workflow, document drafting and customization: use attorney-approved templates. Include HIPAA releases, nomination of guardians (if needed), and gifting clauses and trust creation authority (if desired)."
+  },
+  {
+   "n": 59,
+   "title": "Legal Assistant Workflow: Execution Coordination",
+   "text": "Legal assistant workflow, execution coordination. Confirm: mental capacity; proper witnesses (not agents/beneficiaries); notarization if required."
+  },
+  {
+   "n": 60,
+   "title": "Legal Assistant Workflow: Certified or Original Copies",
+   "text": "Legal assistant workflow, execution coordination: provide certified or original copies. Help the client notify physicians/hospitals, financial institutions, and family members."
+  },
+  {
+   "n": 61,
+   "title": "Last Will and Testament",
+   "text": "Basic estate planning documents: Last Will and Testament. Purpose: distributes assets after death; appoints a personal representative (executor); names guardians for minor children. Notes: does not avoid probate; may create testamentary trusts; must be properly witnessed (and notarized if self-proving). (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 62,
+   "title": "Revocable Living Trust (RLT)",
+   "text": "Revocable Living Trust (RLT). Purpose: avoids probate; manages assets during life and after death; names successor trustees for incapacity or death. Notes: still allows control during life; assets must be titled in the trust to be effective; accompanied by a pour-over will. (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 63,
+   "title": "Durable Power of Attorney (Financial)",
+   "text": "Durable Power of Attorney (Financial). Purpose: authorizes an agent to act in financial/legal matters; remains valid during incapacity. Notes: may be immediate or springing (varies by state); common tasks are banking, property and taxes; requires notarization and witnesses (jurisdiction-specific). (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 64,
+   "title": "Advance Health Care Directive",
+   "text": "Advance Health Care Directive. Purpose: states wishes for medical treatment; names a health care surrogate (agent). Components: living will, for end-of-life decisions; medical power of attorney, an agent for healthcare decisions. Notes: requires 2 witnesses (some states require disinterested parties); optional notarization. (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 65,
+   "title": "HIPAA Authorization",
+   "text": "HIPAA Authorization. Purpose: allows specified individuals to access medical records; supports health care surrogate and POA authority. Notes: required for compliance with privacy laws; usually included in health care directives or as a standalone document. (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 66,
+   "title": "Disposition of Remains Authorization",
+   "text": "Disposition of Remains Authorization (optional but important). Purpose: states funeral and burial/cremation preferences; authorizes one person to control final arrangements. Notes: required in some states to ensure legal control (e.g., Florida, Texas); prevents family disputes. (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 67,
+   "title": "Summary Chart",
+   "text": "Summary chart (document, purpose, effective when, avoids probate): will, distribute assets and name guardians, at death, no; revocable trust, control/transfer assets, immediately, yes; durable POA, financial decisions, immediately/incapacity, marked yes; health directive, medical decisions, incapacity, marked yes; living will, end-of-life treatment, terminal condition, marked yes; HIPAA, access health records, immediately, marked yes. (Shown above a strip of photos of document binders, files and paperwork.)"
+  },
+  {
+   "n": 68,
+   "title": "Document Preparation: Gather Complete Client Information",
+   "text": "How-to skills for legal assistants, document preparation: gather complete client information, including full legal names, DOBs and addresses; family relationships (e.g., spouses, children); and asset lists and titling (real estate, bank accounts, insurance). Goal: Draft accurate, legally compliant, and customized documents using attorney-approved templates. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 69,
+   "title": "Document Preparation: Use Templates and Customize Carefully",
+   "text": "Document preparation: use templates and customize carefully. Follow jurisdiction-specific requirements (e.g., number of witnesses, notary); insert correct names, dates, and fiduciary roles; double-check optional clauses (e.g., gifting powers, guardianship). Goal: Draft accurate, legally compliant, and customized documents using attorney-approved templates. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 70,
+   "title": "Document Preparation: Common Documents to Prepare",
+   "text": "Document preparation, common documents to prepare: Last Will and Testament; Revocable Living Trust and schedules; Durable Power of Attorney; Advance Health Care Directive / Living Will; HIPAA Authorization; client letters / estate planning summaries. Goal: Draft accurate, legally compliant, and customized documents using attorney-approved templates. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 71,
+   "title": "Document Preparation: Checklist for Completion",
+   "text": "Document preparation, checklist for completion: review document formatting (spacing, headers, font); confirm all blanks are filled; remove template notes or comments; save under the correct naming convention and file type (e.g., 'Doe_Trust_FINAL.docx'). Goal: Draft accurate, legally compliant, and customized documents using attorney-approved templates. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 72,
+   "title": "Document Review: Cross-Check Basic Information",
+   "text": "Document review, steps to follow: 1. Cross-check basic information: verify spelling of names; consistency of dates (birth, marriage, etc.); accurate property descriptions (e.g., legal descriptions for deeds). Goal: Assist in identifying errors, missing information, or inconsistencies before attorney review or client signing. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 73,
+   "title": "Document Review: Verify Legal Content",
+   "text": "Document review, steps to follow: 2. Verify legal content: ensure proper fiduciary roles are named (e.g., successor trustees, agents); confirm appropriate powers are granted or limited; check state-specific execution clauses. Goal: Assist in identifying errors, missing information, or inconsistencies before attorney review or client signing. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 74,
+   "title": "Document Review: Check for Completeness",
+   "text": "Document review, steps to follow: 3. Check for completeness: are all exhibits/schedules attached (e.g., Schedule A to a trust)? Does each document include execution lines with required witnesses and notary blocks? Goal: Assist in identifying errors, missing information, or inconsistencies before attorney review or client signing. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 75,
+   "title": "Document Review: Flag Common Errors",
+   "text": "Document review, steps to follow: 4. Flag common errors: mismatched pronouns or roles (e.g., he/she for agents); duplicate numbering or missing sections; incomplete or missing signature blocks. Goal: Assist in identifying errors, missing information, or inconsistencies before attorney review or client signing. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 76,
+   "title": "Filing and Organization: File Naming and Digital Organization",
+   "text": "Filing and organization, file naming and digital organization: use a standard format, LastName_DocumentType_Date.pdf (e.g., Smith_Will_2025-05-21.pdf). Store in structured folders: Client Intake, Drafts, Final Signed Documents, Correspondence, Scanned Originals. Goal: Maintain a reliable, professional filing system (both digital and physical) that ensures client confidentiality and document accessibility. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 77,
+   "title": "Confidentiality Tips",
+   "text": "Confidentiality tips: never leave documents on desks unattended; log out of client files when not in use; use secure email for sending documents (with client consent). Goal: Maintain a reliable, professional filing system (both digital and physical) that ensures client confidentiality and document accessibility. (Shown beside an image of scales of justice resting on stacked hands.)"
+  },
+  {
+   "n": 78,
+   "title": "Thank You",
+   "text": "Closing slide: the quote 'Live as if you were to die tomorrow. Learn as if you were to live forever.' attributed to Mahatma Gandhi, beside a silhouette of a person with arms raised on a rock, the Legal Support Help logo, and 'Thank You' with a red heart on torn paper."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Brennan File",
+  "role": "Estate planning legal assistant (VA) at Hollister Estate Planning Group",
+  "caseFile": {
+   "client": "Siobhan Brennan, individually and as proposed administrator of the Estate of Kevin J. Brennan",
+   "matter": "Intestate probate administration of the Estate of Kevin J. Brennan (Los Angeles County Superior Court), and a new estate plan for Siobhan Brennan",
+   "summary": "Kevin J. Brennan, 63, a retired Pasadena Unified School District facilities manager, died suddenly on October 14, 2026, at his home at 2276 Brigden Road, Pasadena, CA 91104. He left no will that anyone has found. Kevin was divorced in 2015 from Carol Whitfield and had no children; both his parents have died. His surviving family is his sister Siobhan Brennan, 58, of Thousand Oaks (Ventura County), his brother Patrick Brennan, 61, of Portland, Oregon, and the two adult children of his brother Michael, who died in 2019: Liam Brennan and Nora Brennan. For seven years Kevin lived with his partner, Denise Farrell, who is not married to him and was never registered as his domestic partner. Kevin's estate is a mix of probate assets (his house, a checking account, his truck, his belongings, and a life insurance policy that names his estate as beneficiary) and non-probate assets (a POD savings account, a joint brokerage account with Patrick, and a 401(k) naming Denise). Siobhan found Hollister Estate Planning Group through her credit union's attorney referral list and signed an engagement letter on Friday, December 4, 2026, for the firm to petition for her appointment as administrator. Watching Kevin's estate head to court, Siobhan also wants a plan of her own with her husband, Tomas Reyes. This week the file opens, the heirs are mapped, the petition is prepared and signed, Siobhan's planning documents are drafted, and the petition is filed. You do intake, inventories, family trees, drafts from attorney-approved templates, calendaring, file naming and logistics. You do not tell anyone who inherits, whether a document is a valid will, or which plan to choose: every legal question goes to Atty. Hollister.",
+   "people": [
+    {
+     "name": "Siobhan Brennan",
+     "role": "Client; sister of the decedent; proposed administrator",
+     "detail": "58, physical therapist; 1187 Calle Almendro, Thousand Oaks, CA 91360 (Ventura County); (805) 555-0147; siobhan.brennan@example.com; prefers email, then text. Married to Tomas Reyes; two adult children."
+    },
+    {
+     "name": "Kevin J. Brennan",
+     "role": "Decedent",
+     "detail": "Died 10/14/2026 at 63; domiciled at 2276 Brigden Road, Pasadena (Los Angeles County). Divorced from Carol Whitfield in 2015; no children; parents deceased (father 2008, mother 2021). No will found."
+    },
+    {
+     "name": "Patrick Brennan",
+     "role": "Brother of the decedent; heir",
+     "detail": "61, Portland, Oregon; (503) 555-0162; patrick.brennan@example.com. Joint owner with Kevin of a brokerage account. Not the firm's client."
+    },
+    {
+     "name": "Liam Brennan and Nora Brennan",
+     "role": "Nephew and niece; children of Kevin's late brother Michael (d. 2019)",
+     "detail": "Liam, 34, San Diego, (619) 555-0171; Nora, 31, Sacramento, (916) 555-0175. Michael's widow, Rachel Brennan, lives in San Diego. Not the firm's clients."
+    },
+    {
+     "name": "Denise Farrell",
+     "role": "Kevin's partner of seven years (not married, not a registered domestic partner)",
+     "detail": "56; still living at the Brigden Road house; (626) 555-0183; denise.farrell@example.com. Named beneficiary of Kevin's 401(k). Not the firm's client."
+    },
+    {
+     "name": "Tomas Reyes",
+     "role": "Siobhan's husband",
+     "detail": "60, engineer; same address as Siobhan; (805) 555-0148. Will plan with Siobhan."
+    },
+    {
+     "name": "Aoife Reyes and Declan Reyes",
+     "role": "Siobhan's adult children",
+     "detail": "Aoife, 29, Thousand Oaks, (805) 555-0152; Declan, 26, Denver, Colorado. Siobhan wants Aoife as her backup agent."
+    },
+    {
+     "name": "Marcus Bell / Dana Ortiz",
+     "role": "Senior paralegal / office manager and notary public",
+     "detail": "Marcus runs the probate calendar and e-filing; Dana notarizes and manages the conference room calendar."
+    }
+   ],
+   "assets": [
+    {
+     "asset": "House, 2276 Brigden Road, Pasadena, CA 91104",
+     "title": "Kevin J. Brennan, a single man (grant deed recorded 2016)",
+     "value": 1180000,
+     "passes": "Probate"
+    },
+    {
+     "asset": "First Arroyo Bank checking x4471",
+     "title": "Kevin J. Brennan, sole owner; no joint owner, no POD",
+     "value": 46300,
+     "passes": "Probate"
+    },
+    {
+     "asset": "First Arroyo Bank savings x4472",
+     "title": "Kevin J. Brennan, POD Siobhan Brennan",
+     "value": 82000,
+     "passes": "Beneficiary designation (POD to Siobhan)"
+    },
+    {
+     "asset": "Crestline Securities brokerage account",
+     "title": "Kevin J. Brennan and Patrick Brennan, joint tenants with right of survivorship",
+     "value": 63000,
+     "passes": "Joint tenancy (to Patrick)"
+    },
+    {
+     "asset": "401(k), Pasadena Schools Retirement Plan",
+     "title": "Kevin J. Brennan; designated beneficiary Denise Farrell",
+     "value": 214000,
+     "passes": "Beneficiary designation (to Denise)"
+    },
+    {
+     "asset": "Golden Mesa Life term policy",
+     "title": "Insured Kevin J. Brennan; beneficiary 'Estate of the Insured'",
+     "value": 150000,
+     "passes": "Probate (estate named as beneficiary)"
+    },
+    {
+     "asset": "2019 Toyota Tacoma",
+     "title": "Registered owner Kevin J. Brennan",
+     "value": 24500,
+     "passes": "Probate"
+    },
+    {
+     "asset": "Household furnishings, tools and guitar collection",
+     "title": "Owned by Kevin J. Brennan",
+     "value": 18000,
+     "passes": "Probate"
+    }
+   ],
+   "keyDates": [
+    {
+     "date": "10/14/2026",
+     "item": "Kevin J. Brennan dies at home in Pasadena"
+    },
+    {
+     "date": "12/04/2026",
+     "item": "Siobhan signs the engagement letter"
+    },
+    {
+     "date": "12/09/2026",
+     "item": "2:00 p.m. Siobhan signs the petition at the office; 3:00 p.m. her estate planning consultation with Atty. Hollister"
+    },
+    {
+     "date": "12/10/2026",
+     "item": "Target date to e-file the Petition for Letters of Administration"
+    },
+    {
+     "date": "02/04/2027",
+     "item": "Hearing on the petition, 8:30 a.m. (set by the court at filing)"
+    }
+   ]
+  },
+  "activities": [
+   {
+    "id": "d2a1",
+    "title": "Opening the Brennan Estate File",
+    "minutes": 10,
+    "slideRefs": [
+     4,
+     5,
+     16,
+     17,
+     18,
+     19,
+     20,
+     29
+    ],
+    "clock": "Mon 12/07/2026 · 8:45 a.m.",
+    "brief": "Siobhan dropped off a folder on Friday after signing the engagement letter, and Atty. Hollister wants the asset picture before she drafts anything. Sort Kevin's assets into probate and non-probate, log what you received, and handle the calls that come in while you work.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Decedent intake sheet",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - DECEDENT INTAKE\nMatter: Estate of Kevin J. Brennan (intestate - no will located)\nClient: Siobhan Brennan (sister), proposed administrator\n\nDecedent: Kevin James Brennan   DOB 03/22/1963   DOD 10/14/2026\nResidence at death: 2276 Brigden Road, Pasadena, CA 91104 (Los Angeles County)\nMarital status: divorced (Carol Whitfield, judgment 2015)\nChildren: none   Parents: both deceased\nSiblings: Siobhan Brennan (living); Patrick Brennan (living); Michael Brennan (d. 2019; children Liam and Nora)\nLives at house: Denise Farrell (partner, 7 yrs; not married; no domestic partnership registered)\n\nReceived from client 12/04/2026:\n[x] 3 certified death certificates\n[x] grant deed (2016)\n[x] First Arroyo Bank statements (checking x4471, savings x4472)\n[x] Crestline Securities statement\n[x] 401(k) statement + beneficiary confirmation\n[x] Golden Mesa Life policy\n[x] DMV registration, 2019 Tacoma\n[ ] Will - client searched house and safe deposit box; none found"
+     },
+     {
+      "label": "Exhibit 2 - Asset list from Siobhan (as titled)",
+      "kind": "table",
+      "content": "ASSET                                   TITLE / BENEFICIARY                       VALUE\nHouse, 2276 Brigden Rd, Pasadena        Kevin J. Brennan, a single man          $1,180,000\nFirst Arroyo checking x4471             Kevin only, no POD                         $46,300\nFirst Arroyo savings x4472              Kevin, POD Siobhan Brennan                 $82,000\nCrestline brokerage                     Kevin & Patrick Brennan, JTWROS            $63,000\n401(k)                                  Beneficiary: Denise Farrell               $214,000\nGolden Mesa Life term policy            Beneficiary: 'Estate of the Insured'      $150,000\n2019 Toyota Tacoma                      Kevin J. Brennan                           $24,500\nFurnishings, tools, guitars             Kevin                                      $18,000"
+     },
+     {
+      "label": "Exhibit 3 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: 12/07/2026 8:31 a.m.\nRe: Brennan estate - first steps\n\nMorning. Please sort Kevin's assets into probate and non-probate and give me the gross probate estate from Siobhan's list. Log the documents she dropped off.\n\nNobody gets information about this estate except Siobhan unless I say so. That includes Kevin's partner, Denise, and the other relatives. If anyone calls with questions about who gets what, take a message and send it to me.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which of Kevin's assets on Exhibit 2 are probate assets? Select ALL that apply.",
+      "options": [
+       "The house titled 'Kevin J. Brennan, a single man'",
+       "First Arroyo checking x4471 (Kevin only, no POD)",
+       "First Arroyo savings x4472 (POD Siobhan Brennan)",
+       "Crestline brokerage (Kevin and Patrick, JTWROS)",
+       "Golden Mesa Life policy payable to 'Estate of the Insured'",
+       "401(k) with Denise Farrell as beneficiary"
+      ],
+      "answer": [
+       0,
+       1,
+       4
+      ],
+      "explanation": "Probate assets are owned solely by the decedent with no beneficiary designation and do not pass automatically by law or contract. The house and the checking account are in Kevin's name alone. Life insurance is usually non-probate, but this policy names Kevin's estate as beneficiary, so the proceeds are paid to the estate and become probate property. The POD savings account goes to Siobhan, the JTWROS brokerage account goes to Patrick as surviving joint tenant, and the 401(k) goes to Denise by beneficiary designation, all outside probate. Atty. Hollister confirms the final classification.",
+      "slideRef": 5,
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "8:31 a.m.",
+       "line": "Please sort Kevin's assets into probate and non-probate and give me the gross probate estate from Siobhan's list."
+      }
+     },
+     {
+      "type": "number",
+      "prompt": "Using Exhibit 2 and your classification, what is the gross value of Kevin's probate estate? Include the truck and the household items. (to the dollar)",
+      "answer": 1418800,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Probate assets: house $1,180,000 + checking $46,300 + life insurance payable to the estate $150,000 + 2019 Tacoma $24,500 + furnishings, tools and guitars $18,000 = $1,418,800. The POD savings ($82,000), the JTWROS brokerage account ($63,000) and the 401(k) ($214,000), a total of $359,000, pass outside probate and are left out.",
+      "slideRef": 5
+     },
+     {
+      "type": "fields",
+      "prompt": "Log the documents Siobhan dropped off. Type a client file note in the firm format MM/DD/YYYY - what you did. (your initials), dated today, that mentions the certified death certificates.",
+      "fields": [
+       {
+        "label": "File note",
+        "re": "^12/07/2026 - .*death certificates?.*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Logged documents from Siobhan Brennan: 3 certified death certificates, deed, account statements, policy and DMV registration. (MB)"
+       }
+      ],
+      "explanation": "The firm's file note format is MM/DD/YYYY - what you did. (your initials). Collecting the death certificate and other vital documents is the first intake task in an intestacy case, and certified death certificates will be needed for both the probate petition and every non-probate claim.",
+      "slideRef": 29
+     },
+     {
+      "type": "mc",
+      "prompt": "Siobhan calls: 'First Arroyo says Kevin's savings account was payable on death to me. Can I go in and close it this week, or do I have to wait for the judge?' What is the best reply?",
+      "options": [
+       "'You have to wait until the probate case is finished. Everything is frozen until then.'",
+       "'It's yours now, so go ahead and spend it however you like.'",
+       "'I can't give legal advice, but I'll send your question to Atty. Hollister today. For the logistics, banks usually ask for a certified death certificate, a claim form and your ID, and you have certified copies.'",
+       "'Ask the bank manager whether you need probate. Whatever they say is fine.'"
+      ],
+      "answer": 2,
+      "explanation": "Whether and when Siobhan can collect the account is a legal question for Atty. Hollister, so the VA routes it. The VA can share the logistics the training lists for non-probate claims: the beneficiary notifies the institution and submits a certified death certificate, a completed claim form, ID and sometimes an affidavit. Telling her everything is frozen, or that the money is hers to spend, is legal advice (and the first answer is also inaccurate, since a POD account passes outside probate).",
+      "slideRef": 20,
+      "from": {
+       "who": "Siobhan Brennan",
+       "via": "call",
+       "time": "9:20 a.m.",
+       "line": "First Arroyo says Kevin's savings account was payable on death to me. Can I go in and close it this week, or do I have to wait for the judge?"
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Denise Farrell calls the main line: 'I'm Kevin's partner. I've lived in that house for seven years. Can you email me the list of his accounts so I know where things stand with the house?' What do you do?",
+      "options": [
+       "Email her the asset list, since she lives in the house and clearly cared for Kevin",
+       "Tell her she has no rights to the house because she was never married to Kevin",
+       "Read her only the house value over the phone, since that is public record anyway",
+       "Politely tell her you can't discuss the estate, take her name, number and message, and send it to Atty. Hollister"
+      ],
+      "answer": 3,
+      "explanation": "Denise is not the firm's client, and Atty. Hollister's email says nobody gets information about the estate except Siobhan. Client information stays confidential. Telling Denise what rights she has would be legal advice to a non-client, so the VA takes a message and routes it.",
+      "slideRef": 77,
+      "from": {
+       "who": "Denise Farrell",
+       "via": "call",
+       "time": "9:48 a.m.",
+       "line": "I'm Kevin's partner. I've lived in that house for seven years. Can you email me the list of his accounts so I know where things stand with the house?"
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Before she hangs up, Denise adds: 'Also, I found a note in Kevin's desk that says he wanted me to have the house. Doesn't that count as a will?' What is the right response?",
+      "options": [
+       "'A note isn't a will in California. Throw it away so it doesn't confuse things.'",
+       "'I can't say whether it's a will. Please keep the original exactly as you found it, don't write on it, and I'll tell Atty. Hollister about it right away.'",
+       "'Yes, a handwritten note counts. The house is yours.'",
+       "'Mail the original to me today and I'll decide whether it's valid.'"
+      ],
+      "answer": 1,
+      "explanation": "Whether a document is a valid will is a legal judgment for the attorney. California does recognize holographic wills when the signature and material provisions are in the testator's handwriting (Prob. Code §6111), so the note could matter, and the original must be preserved. A will that is wholly or partly invalid is one cause of intestacy, so the answer affects the whole case. The VA preserves, reports and routes.",
+      "slideRef": 22,
+      "from": {
+       "who": "Denise Farrell",
+       "via": "call",
+       "time": "9:51 a.m.",
+       "line": "Also, I found a note in Kevin's desk that says he wanted me to have the house. Doesn't that count as a will?"
+      }
+     },
+     {
+      "type": "order",
+      "prompt": "Siobhan asks what the bank process will look like for the POD savings account. Put the non-probate transfer steps in the order the training presents them.",
+      "items": [
+       "Death of the owner (Kevin, 10/14/2026) triggers the non-probate transfer",
+       "Siobhan, as named beneficiary, notifies First Arroyo Bank",
+       "Siobhan submits a certified death certificate, the bank's claim form, her ID and any affidavit the bank requires",
+       "First Arroyo transfers the savings balance directly to Siobhan"
+      ],
+      "explanation": "The non-probate process runs: death of owner, notification to the asset holder by the beneficiary (or trustee for a trust asset), submission of documentation, and transfer of the asset directly to the named beneficiary. The VA can assist with claim forms as permitted, but the beneficiary makes the claim.",
+      "slideRef": 20
+     }
+    ]
+   },
+   {
+    "id": "d2a2",
+    "title": "Mapping the Heirs",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     31,
+     35,
+     36,
+     39
+    ],
+    "clock": "Mon 12/07/2026 · 2:15 p.m.",
+    "brief": "Atty. Hollister has looked at Denise's note and has decided the estate is intestate. She wants a family tree for the heirship section of the petition and a draft distribution illustration. The relatives have started calling.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: 12/07/2026 1:58 p.m.\nRe: Brennan - heirs\n\nDenise brought the note in at lunch. It is a typed, unsigned printout, so it is not a holographic will, and I am treating the estate as intestate. Dana made a copy for the file and Denise kept the original.\n\nKevin left no spouse, no domestic partner, no descendants and no surviving parent. Under Prob. Code §6402 and §240 the estate goes to his parents' descendants: one-third each to Siobhan and Patrick, and Michael's one-third split equally between Liam and Nora.\n\nPlease build the family tree (save it as a draft) and work out each heir's share of a $1,314,000 net distributable estate for my illustration. Use that number only; it is my estimate after debts, costs and fees.\n\nEH"
+     },
+     {
+      "label": "Exhibit 2 - Family notes from Siobhan",
+      "kind": "note",
+      "content": "Parents: James Brennan (d. 2008) and Maureen Brennan (d. 2021)\nChildren of James and Maureen:\n  - Patrick (b. 1965) - Portland, OR\n  - Michael (b. 1961, d. 2019) - married Rachel; children Liam (b. 1992) and Nora (b. 1995)\n  - Kevin (b. 1963, d. 10/14/2026) - divorced from Carol Whitfield 2015; no children\n  - Siobhan (b. 1968) - married Tomas Reyes; children Aoife and Declan\nDenise Farrell - lived with Kevin 2019-2026; never married; no registered partnership"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "For the family tree's cover note, put the general intestate hierarchy from the training in order, starting with whoever takes first.",
+      "items": [
+       "Surviving spouse (or, in California, registered domestic partner)",
+       "Children and other descendants",
+       "Parents",
+       "Siblings and the descendants of deceased siblings",
+       "Grandparents and their descendants",
+       "The state (escheat), if no heirs are found"
+      ],
+      "explanation": "The training's general framework runs spouse, children and descendants, parents, siblings and their descendants, grandparents and their descendants, extended family, then the state. California follows this order in Prob. Code §6402 (with some further steps, such as relatives of a predeceased spouse, before escheat). Kevin had no spouse, partner, descendants or parents, so his estate goes to the sibling line.",
+      "slideRef": 28
+     },
+     {
+      "type": "multi",
+      "prompt": "According to Atty. Hollister's analysis, who are Kevin's heirs? Select ALL that apply.",
+      "options": [
+       "Siobhan Brennan",
+       "Patrick Brennan",
+       "Liam and Nora Brennan, sharing their late father Michael's part",
+       "Denise Farrell",
+       "Carol Whitfield, Kevin's former wife",
+       "Rachel Brennan, Michael's widow"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Kevin's heirs are his parents' descendants: Siobhan, Patrick, and Michael's children by representation. Denise is an unmarried partner who never registered a domestic partnership, and unmarried partners generally do not inherit by intestacy. A former spouse divorced before death is not a surviving spouse. Rachel is related only by marriage to Michael and is not Kevin's heir. These are the attorney's conclusions; the VA records them on the family tree.",
+      "slideRef": 24
+     },
+     {
+      "type": "number",
+      "prompt": "Using Atty. Hollister's $1,314,000 net distributable estate, what is Nora Brennan's share? (to the dollar)",
+      "answer": 219000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Michael's one-third passes by representation to his two children in equal shares, so Nora takes one-sixth. $1,314,000 / 3 = $438,000 for Michael's line; $438,000 / 2 = $219,000 for Nora (and $219,000 for Liam). Siobhan and Patrick each take $438,000. Check: 438,000 + 438,000 + 219,000 + 219,000 = 1,314,000.",
+      "slideRef": 39
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the family tree as a draft under the firm's house rule: LASTNAME - Document Title - MM.DD.YYYY, with 'DRAFT v1' after the title. The title is 'Heirship Family Tree'. Type the file name.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^brennan - (the )?heirship family tree draft v ?1 - 12\\.07\\.2026$",
+        "answer": "BRENNAN - Heirship Family Tree DRAFT v1 - 12.07.2026"
+       }
+      ],
+      "explanation": "House rule: client surname in capitals, the document title, DRAFT vN for drafts, and the date as MM.DD.YYYY. Building a family tree from the decedent's relatives is the first heir-determination task in the training.",
+      "slideRef": 31
+     },
+     {
+      "type": "mc",
+      "prompt": "Patrick calls from Portland: 'Kevin always said I could have the Tacoma. Siobhan has the keys. Can I just drive it home this weekend?' What do you say?",
+      "options": [
+       "'Sure, it's only a truck and you're family.'",
+       "'No. Taking it would be theft.'",
+       "'I can't advise you on that. I'll pass your request to Atty. Hollister today and someone will get back to you.'",
+       "'Ask Siobhan. If she gives you the keys, it's fine.'"
+      ],
+      "answer": 2,
+      "explanation": "The truck is titled in Kevin's sole name, so it is listed as a probate asset, and what happens to it is a legal matter for the attorney and, once appointed, the administrator. Patrick is not the firm's client. The VA neither authorizes nor forbids anything; it takes the request and routes it. Calling it theft is a legal conclusion too.",
+      "slideRef": 5,
+      "from": {
+       "who": "Patrick Brennan",
+       "via": "call",
+       "time": "2:40 p.m.",
+       "line": "Kevin always said I could have the Tacoma. Siobhan has the keys. Can I just drive it home this weekend?"
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Denise leaves a voicemail: 'It's Denise again. I was his partner for seven years. Am I an heir or not? Just tell me yes or no.' Atty. Hollister has asked you to return the call. What is the best way to handle it?",
+      "options": [
+       "Call back and tell her she is not an heir because unmarried partners don't inherit",
+       "Call back, explain that the firm represents Siobhan and you can't discuss the estate or give her legal advice, and pass any message to Atty. Hollister",
+       "Don't return the call; she isn't a client",
+       "Call back and tell her she will probably get the house because she lives there"
+      ],
+      "answer": 1,
+      "explanation": "The training says unmarried partners generally do not inherit under intestacy laws, but telling Denise her legal position would be legal advice to an unrepresented non-client. The VA returns the call as instructed, stays courteous, explains the firm's role and routes the message. Atty. Hollister decides what, if anything, the firm says to her.",
+      "slideRef": 24,
+      "from": {
+       "who": "Denise Farrell",
+       "via": "voicemail",
+       "time": "3:05 p.m.",
+       "line": "It's Denise again. I was his partner for seven years. Am I an heir or not? Just tell me yes or no."
+      }
+     }
+    ]
+   },
+   {
+    "id": "d2a3",
+    "title": "Preparing the Petition and the Signing",
+    "minutes": 10,
+    "slideRefs": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     30,
+     32,
+     33
+    ],
+    "clock": "Tue 12/08/2026 · 9:30 a.m.",
+    "brief": "Atty. Hollister has approved the heirship section. Today you prepare the Petition for Letters of Administration and the notice packet from the firm's templates, book Siobhan's signing, and work out the statutory fee figure for the attorney's estimate letter.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Instructions from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant; Marcus Bell\nDate: 12/08/2026 8:50 a.m.\nRe: Brennan - petition packet\n\n1. Prepare the Petition for Letters of Administration (DE-111) from our template. Petitioner: Siobhan. Estimated probate estate from your inventory.\n2. Prepare the Notice of Petition to Administer Estate and the mailing list. Marcus will arrange publication once we have a hearing date.\n3. Prepare bond waivers for Patrick, Liam and Nora to sign.\n4. Book Siobhan to sign Wednesday 12/9 at 2:00 p.m. in Conference Room B, before her 3:00 planning consult. Confirm by email.\n5. For my estimate letter, compute my statutory attorney fee under Prob. Code §10810 on the gross probate estate you calculated yesterday (assume no gains, receipts or losses).\n\nEH"
+     },
+     {
+      "label": "Exhibit 2 - Petition draft, page 1 (excerpt)",
+      "kind": "document",
+      "content": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF ______________\nESTATE OF: KEVIN JAMES BRENNAN, aka KEVIN J. BRENNAN, DECEDENT\nPETITION FOR [ ] Probate of Will  [x] Letters of Administration\n\n1. Petitioner SIOBHAN BRENNAN requests that SIOBHAN BRENNAN be appointed administrator ...\n3. a. Decedent died on: 10/14/2026   b. Decedent was a resident of the county named above.\n   Street address: 2276 Brigden Road, Pasadena, CA 91104\n   c. Character and estimated value of the property of the estate: [from inventory]\n4. Decedent died intestate.\n[Bond: waivers from all heirs attached - Atty. to confirm]"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Marcus messages you: 'Quick check before I format the caption: which county goes in the blank on page 1?'",
+      "options": [
+       "Ventura County, because the petitioner, Siobhan, lives in Thousand Oaks",
+       "Los Angeles County, because Kevin lived in Pasadena when he died",
+       "Any county the firm chooses, since we are in Pasadena",
+       "Multnomah County, Oregon, because Patrick is the oldest heir"
+      ],
+      "answer": 1,
+      "explanation": "The petition is filed with the probate court in the county where the decedent lived. Kevin was a resident of Pasadena, in Los Angeles County, so the petition goes to the Superior Court of California, County of Los Angeles. Where the petitioner or an heir lives does not decide it.",
+      "slideRef": 6,
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "9:34 a.m.",
+       "line": "Quick check before I format the caption: which county goes in the blank on page 1?"
+      }
+     },
+     {
+      "type": "multi",
+      "prompt": "Prepare the notice packet. Which of these belong in your notice work for the petition? Select ALL that apply.",
+      "options": [
+       "Mail the Notice of Petition to Administer Estate to Patrick Brennan",
+       "Mail the notice to Liam Brennan and Nora Brennan",
+       "Mail the notice to Denise Farrell because she lives in the house",
+       "Arrange publication of the notice in a local newspaper (Marcus will place it)",
+       "Mail the notice to Carol Whitfield, Kevin's former wife",
+       "Keep the proofs of mailing and publication to file with the court"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       5
+      ],
+      "explanation": "Step 2 of probate is notice to heirs and interested parties: the Notice of Petition is mailed and published in a local newspaper, and proofs of service and publication are filed with the court. In California the notice is mailed to each heir at least 15 days before the hearing (Prob. Code §8110). Kevin's heirs are Patrick, Liam and Nora (Siobhan is the petitioner). Denise and Carol are not heirs, and the attorney decides any other notice.",
+      "slideRef": 7
+     },
+     {
+      "type": "number",
+      "prompt": "Compute Atty. Hollister's statutory attorney fee under Prob. Code §10810 on the $1,418,800 gross probate estate (4% of the first $100,000, 3% of the next $100,000, 2% of the next $800,000, 1% of the next $9,000,000). (to the dollar)",
+      "answer": 27188,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "4% x $100,000 = $4,000; 3% x $100,000 = $3,000; 2% x $800,000 = $16,000; 1% x the remaining $418,800 ($1,418,800 - $1,000,000) = $4,188. Total $4,000 + $3,000 + $16,000 + $4,188 = $27,188. The administrator's statutory compensation (Prob. Code §10800) uses the same schedule, so it is also $27,188. The petition for final distribution is where the court is asked to approve these fees.",
+      "slideRef": 13,
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "8:50 a.m.",
+       "line": "For my estimate letter, compute my statutory attorney fee under Prob. Code §10810 on the gross probate estate you calculated yesterday."
+      }
+     },
+     {
+      "type": "fields",
+      "prompt": "Book the signing. Type the calendar entry (MM/DD/YYYY - CLIENT SURNAME - event) and the subject line of your confirmation email to Siobhan (Client Full Name - Topic).",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/09/2026 - brennan - .*sign.*$",
+        "answer": "12/09/2026 - BRENNAN - Petition Signing, 2:00 p.m., Conference Room B"
+       },
+       {
+        "label": "Email subject",
+        "re": "^siobhan brennan - .*sign.*$",
+        "answer": "Siobhan Brennan - Petition Signing Appointment Confirmation"
+       }
+      ],
+      "explanation": "House rules: calendar entries read MM/DD/YYYY - CLIENT SURNAME - event, and email subjects read Client Full Name - Topic. Obtaining the necessary signatures is part of the legal assistant's role in Step 1 of probate.",
+      "slideRef": 6
+     },
+     {
+      "type": "mc",
+      "prompt": "Siobhan emails: 'Liam just told me he won't sign the bond waiver unless he gets Kevin's guitars. What should I tell him?' What is the best reply?",
+      "options": [
+       "'Promise him the guitars. They're only worth a few thousand dollars.'",
+       "'Tell him he has to sign or he loses his share.'",
+       "'That's a question for Atty. Hollister. I'm forwarding your email to her now, and she'll advise you before you respond to Liam.'",
+       "'Ignore him. We'll file without his waiver.'"
+      ],
+      "answer": 2,
+      "explanation": "Heirship disputes and family negotiations are among the common intestacy challenges, and how to answer Liam, and what bond is needed without his waiver, are legal decisions. The VA does not negotiate, threaten or promise anything. It routes the issue to the attorney and documents it.",
+      "slideRef": 35,
+      "from": {
+       "who": "Siobhan Brennan",
+       "via": "email",
+       "time": "11:15 a.m.",
+       "line": "Liam just told me he won't sign the bond waiver unless he gets Kevin's guitars. What should I tell him?"
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Siobhan asks how the house will be valued for the court after she is appointed. Under California practice, what will the Inventory and Appraisal use?",
+      "options": [
+       "An appraisal by the probate referee the court appoints, while the administrator values cash items such as the checking account",
+       "A value Siobhan picks from a real estate website",
+       "Whatever price Denise says Kevin paid in 2016",
+       "Your estimate, since you prepared the asset list"
+      ],
+      "answer": 0,
+      "explanation": "Step 4 of probate is the Inventory and Appraisal. In California the personal representative values cash and similar items, and a court-appointed probate referee appraises the other assets, such as the house and the truck. The VA gathers deeds, statements and titles and prepares the forms; the VA does not value property. Atty. Hollister explains the process to Siobhan.",
+      "slideRef": 9
+     },
+     {
+      "type": "order",
+      "prompt": "Siobhan asks for a simple roadmap of her case. Put these probate stages in order for the attorney's roadmap letter.",
+      "items": [
+       "File the Petition for Letters of Administration in Los Angeles County",
+       "Mail and publish the notice of the petition to the heirs",
+       "Hearing: the court appoints Siobhan and Letters of Administration issue",
+       "Inventory and Appraisal of the probate assets",
+       "Creditor claim period runs; valid debts, expenses and taxes are paid",
+       "Final accounting and petition for final distribution, then distribution and discharge"
+      ],
+      "explanation": "The training's process flow: petition, notice, hearing and letters, inventory and appraisal, notice to creditors, payment of debts, final accounting, petition for final distribution, distribution, and discharge. In California, creditors file claims by the later of four months after letters first issue or 60 days after notice is mailed to them (Prob. Code §9100).",
+      "slideRef": 8
+     }
+    ]
+   },
+   {
+    "id": "d2a4",
+    "title": "Siobhan's Own Estate Plan",
+    "minutes": 10,
+    "slideRefs": [
+     43,
+     44,
+     45,
+     46,
+     49,
+     51,
+     53,
+     54,
+     58,
+     59,
+     62,
+     63,
+     64,
+     70
+    ],
+    "clock": "Wed 12/09/2026 · 10:30 a.m.",
+    "brief": "Siobhan signs the petition at 2:00 and meets Atty. Hollister about her own plan at 3:00. Her planning questionnaire came in overnight. Prepare the consult file and first drafts from the firm's templates, and keep every planning decision with the attorney and the client.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Estate planning questionnaire (excerpt)",
+      "kind": "form",
+      "content": "CLIENTS: Siobhan Brennan (DOB 05/02/1968) and Tomas Reyes (DOB 08/19/1966)\nAddress: 1187 Calle Almendro, Thousand Oaks, CA 91360\nMarried: 1994. Children: Aoife Reyes (29), Declan Reyes (26). No minor children.\nExisting documents: none\nReal property: residence, title 'Siobhan Brennan and Tomas Reyes, wife and husband, as community property'\nAccounts: joint checking/savings; Siobhan IRA (beneficiary Tomas); Tomas 401(k) (beneficiary Siobhan)\nGoals (client's words): 'After Kevin, I never want my kids in probate court. I want them to be able to handle things if I have a stroke.'\nFinancial agent: Tomas, then Aoife\nHealth care agent: Tomas, then Aoife\nHealth notes: none reported"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: 12/09/2026 9:55 a.m.\nRe: Reyes/Brennan consult at 3\n\nPut together my standard consult file and start first drafts from our templates so we can move fast if they engage us. Agents as listed on the questionnaire; I'll confirm with them.\n\nI will discuss will vs. trust with them at 3. Do not answer that question in advance.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Siobhan texts: 'Quick question before 3. Kevin's mess convinced me. A trust is better than a will for us, right? Yes or no.' What is the best reply?",
+      "options": [
+       "'Yes, a trust is always better than a will.'",
+       "'No, a will is cheaper, so do that.'",
+       "'A trust, but only if you have more than $1 million.'",
+       "'That's exactly what Atty. Hollister will go over with you at 3:00. I can't give legal advice, but I've added your question to her notes.'"
+      ],
+      "answer": 3,
+      "explanation": "The training compares wills and trusts on probate, privacy, incapacity and cost, but choosing between them for a client is legal advice. Atty. Hollister told you not to answer in advance. The VA routes and records the question.",
+      "slideRef": 49,
+      "from": {
+       "who": "Siobhan Brennan",
+       "via": "text",
+       "time": "10:41 a.m.",
+       "line": "Quick question before 3. Kevin's mess convinced me. A trust is better than a will for us, right? Yes or no."
+      }
+     },
+     {
+      "type": "multi",
+      "prompt": "Assemble the standard consult file. Which documents from the training's list of common documents to prepare belong in it as template drafts? Select ALL that apply.",
+      "options": [
+       "Durable Power of Attorney",
+       "Advance Health Care Directive",
+       "Petition for Letters of Administration",
+       "HIPAA Authorization",
+       "Revocable Living Trust and schedules, with a pour-over will",
+       "Affidavit of Heirship"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4
+      ],
+      "explanation": "The training's common documents are the last will, revocable living trust and schedules, durable power of attorney, advance health care directive or living will, HIPAA authorization, and client letters or summaries. A pour-over will accompanies a trust. The petition and heirship documents belong to Kevin's probate, not to Siobhan's plan. Which documents the clients actually sign is Atty. Hollister's call.",
+      "slideRef": 70
+     },
+     {
+      "type": "mc",
+      "prompt": "For Atty. Hollister's comparison handout, fill the 'Effective when?' row. Which pair matches the training's chart?",
+      "options": [
+       "Will: only after death. Revocable living trust: immediately upon signing.",
+       "Will: immediately upon signing. Revocable living trust: only after death.",
+       "Both: only after death.",
+       "Both: only when a court approves them."
+      ],
+      "answer": 0,
+      "explanation": "Per the comparison chart, a will is effective only after death, while a revocable living trust is effective immediately upon signing, which is why a trustee can manage trust assets during incapacity. The trust only controls assets actually titled in it, so funding matters.",
+      "slideRef": 46
+     },
+     {
+      "type": "mc",
+      "prompt": "Siobhan calls: 'Aoife is coming at 2:00 anyway. She can be the witness on my health care directive so we don't need strangers, right?' Aoife is the backup health care agent. What do you do?",
+      "options": [
+       "Say yes, since family members make the best witnesses",
+       "Tell Siobhan you'll let Atty. Hollister know, and that the firm will arrange qualified witnesses or a notary for the signing; then flag to Atty. Hollister that Aoife is a named agent",
+       "Tell her the directive is invalid if any family member is in the building",
+       "Have Aoife sign as witness and fix it later if there's a problem"
+      ],
+      "answer": 1,
+      "explanation": "Execution coordination means confirming proper witnesses who are not agents or beneficiaries. In California an advance health care directive is signed before two qualified witnesses or a notary, and the person named as agent may not be a witness (Prob. Code §§4673-4674). The VA flags it to the attorney and plans the signing with staff witnesses or Dana as notary, as the attorney directs.",
+      "slideRef": 59,
+      "from": {
+       "who": "Siobhan Brennan",
+       "via": "call",
+       "time": "11:05 a.m.",
+       "line": "Aoife is coming at 2:00 anyway. She can be the witness on my health care directive so we don't need strangers, right?"
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Marcus asks on Teams: 'For Siobhan's durable POA, what does California require at signing so I can set up the room?'",
+      "options": [
+       "Nothing beyond Siobhan's signature",
+       "Three witnesses and a court filing",
+       "Two witnesses and a notary, both required",
+       "Siobhan's signature, plus either a notary's acknowledgment or two qualified adult witnesses (we'll book Dana to notarize, per Atty. Hollister's checklist)"
+      ],
+      "answer": 3,
+      "explanation": "Under Prob. Code §4121 a California durable power of attorney must be signed by the principal and either acknowledged before a notary or signed by two qualified adult witnesses. Notarizing is the practical choice because a POA that may be used for real property must be acknowledged to be recorded.",
+      "slideRef": 54,
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "11:30 a.m.",
+       "line": "For Siobhan's durable POA, what does California require at signing so I can set up the room?"
+      }
+     },
+     {
+      "type": "fields",
+      "prompt": "Start the first draft of Siobhan's durable power of attorney. Type the file name using the house rule (LASTNAME - Document Title - MM.DD.YYYY, with DRAFT v1). The title is 'Durable Power of Attorney'.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^brennan - (the )?durable power of attorney draft v ?1 - 12\\.09\\.2026$",
+        "answer": "BRENNAN - Durable Power of Attorney DRAFT v1 - 12.09.2026"
+       }
+      ],
+      "explanation": "Client surname in capitals, the document title, DRAFT v1, and today's date as MM.DD.YYYY. The durable POA authorizes an agent to act in financial and legal matters and remains valid during incapacity, which matches Siobhan's stated goal; Atty. Hollister confirms the agents with her.",
+      "slideRef": 63
+     },
+     {
+      "type": "fields",
+      "prompt": "Atty. Hollister asks you to email Siobhan the consult agenda before 3:00. Type the subject line using the firm format Client Full Name - Topic. The topic is the estate planning consultation.",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^siobhan brennan - .*(estate planning|planning) consult(ation)?.*$",
+        "answer": "Siobhan Brennan - Estate Planning Consultation Agenda"
+       }
+      ],
+      "explanation": "House rule: Client Full Name - Topic. Keep the subject about logistics; the substance of the consult belongs to the attorney.",
+      "slideRef": 62,
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "12:10 p.m.",
+       "line": "Send Siobhan a short agenda for 3:00 so she brings the deed and her IRA statement."
+      }
+     }
+    ]
+   },
+   {
+    "id": "d2a5",
+    "title": "Review, Filing and Calendar",
+    "minutes": 10,
+    "slideRefs": [
+     8,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77
+    ],
+    "clock": "Fri 12/11/2026 · 10:00 a.m.",
+    "brief": "Siobhan signed the petition on Wednesday and engaged the firm for her plan. Marcus e-filed the petition yesterday and the court set a hearing. Calendar it, file the signed petition correctly, review the POA draft before it goes to Atty. Hollister, and deal with an email from Patrick.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - E-filing confirmation",
+      "kind": "document",
+      "content": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES - E-FILING RECEIPT\nFiled: 12/10/2026 3:42 p.m.\nCase: Estate of Kevin James Brennan   Case No. 26STPB09931\nDocument: Petition for Letters of Administration (verified 12/09/2026)\nHearing: 02/04/2027, 8:30 a.m.\nSubmitted by: Marcus Bell, Hollister Estate Planning Group"
+     },
+     {
+      "label": "Exhibit 2 - Durable POA DRAFT v1 (excerpts)",
+      "kind": "document",
+      "content": "UNIFORM STATUTORY FORM POWER OF ATTORNEY (California Probate Code §4401)\nI, SIOBAHN BRENNAN, of Ventura County, California, appoint TOMAS REYES as my agent ...\n...\n4. Successor agent. If Tomas Reyes is unable or unwilling to serve, she shall be replaced by AOIFE REYES ...\n4. Gifts. [ATTY: confirm whether gifting power is wanted - delete if not]\n...\nSigned: ____________________ Date: ________\n         Siobhan Brennan\n[end of document - no notary acknowledgment page]"
+     },
+     {
+      "label": "Exhibit 3 - Email from Patrick Brennan",
+      "kind": "email",
+      "content": "From: Patrick Brennan <patrick.brennan@example.com>\nTo: Legal Assistant\nDate: 12/11/2026 9:12 a.m.\nSubject: Kevin's estate\n\nHi - can you send me everything you have? The petition, the asset list, the family tree, and that note Denise found. Please cc Denise (denise.farrell@example.com), she's basically family. My personal Gmail is fine if your system is a pain.\n\nThanks, Pat"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "fields",
+      "prompt": "Calendar the hearing from Exhibit 1. Type the entry in the firm format MM/DD/YYYY - CLIENT SURNAME - event.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^02/04/2027 - brennan - .*hearing.*$",
+        "answer": "02/04/2027 - BRENNAN - Hearing on Petition for Letters of Administration, 8:30 a.m."
+       }
+      ],
+      "explanation": "House rule: MM/DD/YYYY - CLIENT SURNAME - event. Calendaring the hearing date is the legal assistant's job in Step 3; at that hearing the judge reviews the petition and, if it is granted, Letters of Administration issue.",
+      "slideRef": 8,
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "10:02 a.m.",
+       "line": "Petition's in. Hearing is 2/4 at 8:30. Can you get it on the firm calendar?"
+      }
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the scanned signed petition. Type the file name using the house rule for signed originals (LASTNAME - Document Title EXECUTED - MM.DD.YYYY), dated the day Siobhan signed it. The title is 'Petition for Letters of Administration'.",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^brennan - (the )?petition for letters of administration executed - 12\\.09\\.2026$",
+        "answer": "BRENNAN - Petition for Letters of Administration EXECUTED - 12.09.2026"
+       }
+      ],
+      "explanation": "Signed originals use EXECUTED instead of DRAFT vN, and the date is the signing date, 12/09/2026. The firm's house rule replaces the slide's example format (LastName_DocumentType_Date.pdf), but the point is the same: one consistent naming convention.",
+      "slideRef": 76
+     },
+     {
+      "type": "mc",
+      "prompt": "Where does the scanned signed petition belong in the firm's structured folders?",
+      "options": [
+       "Drafts",
+       "Client Intake",
+       "Correspondence",
+       "Final Signed Documents"
+      ],
+      "answer": 3,
+      "explanation": "The training's structure separates Client Intake, Drafts, Final Signed Documents, Correspondence and Scanned Originals. A verified, filed petition is a final signed document; the paper original goes to Scanned Originals or the physical file according to firm practice.",
+      "slideRef": 76
+     },
+     {
+      "type": "order",
+      "prompt": "Before the POA draft goes to Atty. Hollister, review it in the order the training sets out.",
+      "items": [
+       "Cross-check basic information: name spellings, dates, addresses",
+       "Verify legal content: fiduciary roles, powers granted or limited, state execution clauses",
+       "Check completeness: schedules attached, signature lines, witness and notary blocks",
+       "Flag common errors: mismatched pronouns or roles, duplicate or missing sections, incomplete signature blocks",
+       "Send the marked-up draft to Atty. Hollister for review"
+      ],
+      "explanation": "Document review has four steps: cross-check basic information, verify legal content, check for completeness, and flag common errors, all before attorney review or client signing. The attorney decides any substantive question the review raises.",
+      "slideRef": 72
+     },
+     {
+      "type": "multi",
+      "prompt": "Review Exhibit 2. Which problems should you flag for Atty. Hollister? Select ALL that apply.",
+      "options": [
+       "The principal's name is misspelled 'SIOBAHN' in the opening paragraph",
+       "The successor agent clause refers to Tomas Reyes as 'she'",
+       "There are two sections numbered 4",
+       "A template note '[ATTY: confirm whether gifting power is wanted]' is still in the draft",
+       "The draft ends with no notary acknowledgment page",
+       "The draft names Siobhan's county of residence"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "Each flagged item is on the training's checklists: name spelling (cross-check basic information), mismatched pronouns or roles and duplicate numbering (common errors), template notes left in (completion checklist), and a missing notary block (completeness). Whether to include a gifting power is the attorney's decision with the client: gifting is allowed only if expressly authorized. Naming the county is not an error.",
+      "slideRef": 75,
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "10:20 a.m.",
+       "line": "Before I read the POA draft, give it a proper review and tell me what you find."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to Patrick's email (Exhibit 3)?",
+      "options": [
+       "Reply that you will check with Atty. Hollister about what can be shared, send nothing yet, and forward his request to her; nothing goes to Denise",
+       "Send everything to his Gmail and cc Denise, since he is an heir",
+       "Send everything except Denise's note",
+       "Ignore the email because Patrick is not the client"
+      ],
+      "answer": 0,
+      "explanation": "The firm represents Siobhan, and Atty. Hollister decides what is shared with heirs and how. Even when sharing is approved, the training says to use secure email with client consent, not a personal account chosen for convenience, and Denise is not entitled to client information. Ignoring an heir is also poor practice; a short, courteous holding reply is right.",
+      "slideRef": 77,
+      "from": {
+       "who": "Patrick Brennan",
+       "via": "email",
+       "time": "9:12 a.m.",
+       "line": "Can you send me everything you have? The petition, the asset list, the family tree, and that note Denise found. Please cc Denise, she's basically family."
+      }
+     },
+     {
+      "type": "fields",
+      "prompt": "Close the loop. Type today's client file note in the firm format MM/DD/YYYY - what you did. (your initials), recording that you calendared the 02/04/2027 hearing.",
+      "fields": [
+       {
+        "label": "File note",
+        "re": "^12/11/2026 - .*(calendar|hearing).*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/11/2026 - Calendared 02/04/2027 hearing on Petition for Letters of Administration; saved executed petition to Final Signed Documents. (MB)"
+       }
+      ],
+      "explanation": "The firm's note format is MM/DD/YYYY - what you did. (your initials). Keeping detailed records of filings and deadlines is one of the training's tips for intestacy cases.",
+      "slideRef": 36
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A new client asks the front desk what 'probate' means. Which description matches the training?",
+   "options": [
+    "A private agreement among family members about who gets what",
+    "A tax return filed for every person who dies",
+    "The court process of proving and administering a decedent's will, or handling assets under intestacy, including identifying assets, paying debts and taxes, and distributing what is left",
+    "The process of transferring a joint account to the surviving owner"
+   ],
+   "answer": 2,
+   "explanation": "Probate is the legal process of proving and administering a decedent's will (or handling assets under intestacy if there is no will). It happens in court and involves identifying assets, paying debts and taxes, and distributing what is left to the rightful heirs. Only probate assets go through it.",
+   "slideRef": 4
+  },
+  {
+   "q": "Which of these assets of a deceased Hollister client would go through probate?",
+   "options": [
+    "A car registered only in the decedent's name",
+    "A brokerage account held with a sister as joint tenants with right of survivorship",
+    "A savings account with a POD designation to a son",
+    "An IRA with a named beneficiary"
+   ],
+   "answer": 0,
+   "explanation": "Probate assets are owned solely by the decedent without a beneficiary designation and do not pass automatically by law or contract; a car owned solely by the decedent is the training's example. Joint tenancy, POD accounts and retirement accounts with named beneficiaries pass outside probate.",
+   "slideRef": 5
+  },
+  {
+   "q": "A decedent lived in Pasadena; his daughter, who will be the petitioner, lives in San Diego. Where is the petition filed?",
+   "options": [
+    "San Diego County, where the petitioner lives",
+    "Any California county",
+    "The county where the decedent's bank is headquartered",
+    "Los Angeles County, where the decedent lived"
+   ],
+   "answer": 3,
+   "explanation": "Step 1 of the probate process: the petition is filed in the probate court in the county where the decedent lived. Pasadena is in Los Angeles County.",
+   "slideRef": 6
+  },
+  {
+   "q": "A client's mother died with no will. If the court grants the petition, what document will authorize the client to act for the estate?",
+   "options": [
+    "Letters Testamentary",
+    "Letters of Administration",
+    "A certification of trust",
+    "A durable power of attorney"
+   ],
+   "answer": 1,
+   "explanation": "At the hearing the judge appoints the personal representative, and the court issues Letters Testamentary (when a will names an executor) or Letters of Administration (for an administrator, as in an intestate estate). A POA ends at death and a certification of trust relates to trusts.",
+   "slideRef": 8
+  },
+  {
+   "q": "Atty. Hollister's client has just been appointed administrator. Under California practice, who appraises the decedent's house for the Inventory and Appraisal?",
+   "options": [
+    "The legal assistant, from online listings",
+    "The heir who will receive the house",
+    "A probate referee appointed by the court",
+    "Nobody; real property is not listed in the inventory"
+   ],
+   "answer": 2,
+   "explanation": "Step 4 requires an Inventory and Appraisal filed with the court. In California the personal representative values cash and similar items, and a court-appointed probate referee appraises other assets such as real property. The legal assistant gathers deeds, statements and titles and prepares the forms.",
+   "slideRef": 9
+  },
+  {
+   "q": "You are calendaring the creditor claim deadline in a California probate. Which rule applies?",
+   "options": [
+    "Creditors always have exactly 3 months from the date of death",
+    "Claims are due by the later of four months after letters first issue or 60 days after notice of administration is mailed or delivered to the creditor",
+    "Creditors may file at any time until the estate closes",
+    "Claims are due 30 days after the hearing"
+   ],
+   "answer": 1,
+   "explanation": "The slide says creditors usually have 3-4 months. California's rule (Prob. Code §9100) is the later of four months after letters first issue or 60 days after notice is mailed or personally delivered to the creditor. The legal assistant tracks the deadlines and prepares summaries for the attorney; the attorney decides on each claim.",
+   "slideRef": 10
+  },
+  {
+   "q": "A decedent's bank account has a valid payable-on-death designation to her nephew. How does it pass?",
+   "options": [
+    "Directly to the nephew as named beneficiary, without probate",
+    "Through probate, under the will",
+    "Through probate, under intestacy",
+    "To the state, unless the nephew files a lawsuit"
+   ],
+   "answer": 0,
+   "explanation": "POD bank accounts pass directly to the named beneficiary outside probate. Non-probate transfers happen by contract, title or trust and are not governed by a will or probate proceedings.",
+   "slideRef": 17
+  },
+  {
+   "q": "During a plan review you notice that a client's draft will splits everything equally among her three children, but her $500,000 life insurance names only her oldest son. What do you do?",
+   "options": [
+    "Change the beneficiary form to all three children yourself",
+    "Nothing; the will controls the insurance",
+    "Note the mismatch and flag it for Atty. Hollister, since the insurance passes to the named beneficiary regardless of the will",
+    "Tell the client the will is invalid"
+   ],
+   "answer": 2,
+   "explanation": "Non-probate assets override the will: life insurance goes to the named beneficiary. The training tells legal assistants to verify beneficiary designations during estate planning reviews. Whether and how to change them is the attorney's advice and the client's choice.",
+   "slideRef": 19
+  },
+  {
+   "q": "A decedent's valid will leaves her house to her brother but says nothing about her $90,000 bank account, which has no POD designation. What happens to the account?",
+   "options": [
+    "It passes under intestacy as a partial intestacy",
+    "It goes to the brother automatically",
+    "It escheats to the state immediately",
+    "It goes to the bank"
+   ],
+   "answer": 0,
+   "explanation": "Intestacy also occurs when a will does not cover all probate assets. The undisposed probate asset passes under state intestate succession law: a partial intestacy. The attorney determines the heirs.",
+   "slideRef": 22
+  },
+  {
+   "q": "A man died intestate in California. His partner of ten years lived with him; they never married and never registered a domestic partnership. Under the training and California law, what is the general rule?",
+   "options": [
+    "The partner inherits the whole estate after five years together",
+    "The partner inherits half of everything",
+    "The partner inherits only the house",
+    "Unmarried partners generally do not inherit by intestacy; California treats only registered domestic partners like spouses"
+   ],
+   "answer": 3,
+   "explanation": "The training notes that unmarried partners generally do not inherit under intestacy laws. In California a registered domestic partner has the same intestate rights as a spouse, but an unregistered partner does not. The partner may still receive non-probate assets that name them, and any questions go to the attorney.",
+   "slideRef": 24
+  },
+  {
+   "q": "A married Californian dies intestate leaving a community property home, a separate property brokerage account inherited from her father, her husband, and one adult child. Under current California law, how does her estate pass?",
+   "options": [
+    "Husband 50% and child 50% of everything",
+    "Child 100%, because children take first",
+    "Husband takes all the community property; the separate property is split one-half to the husband and one-half to the child",
+    "Husband 100% of everything"
+   ],
+   "answer": 2,
+   "explanation": "Under Prob. Code §6401 a surviving spouse takes the decedent's half of the community property (and quasi-community property). For separate property, the spouse takes one-half when one child survives. The slide's 'spouse 50%, child 50%' row is accurate only for separate property. The attorney makes the determination.",
+   "slideRef": 37
+  },
+  {
+   "q": "Two sisters were in a car accident; one died at the scene and the other died 36 hours later. Neither had a will. Under California's survivorship rule, does the second sister inherit from the first by intestacy?",
+   "options": [
+    "Yes, because she survived for a day and a half",
+    "No, because an heir must survive the decedent by 120 hours",
+    "Yes, if her family petitions within 120 days",
+    "No, because siblings never inherit"
+   ],
+   "answer": 1,
+   "explanation": "The key concepts slide lists the survivorship rule: heirs must outlive the decedent by a set period, 120 hours in many states. California applies 120 hours for intestate succession (Prob. Code §6403). Simultaneous deaths are one of the common intestacy challenges, so the case goes to the attorney.",
+   "slideRef": 26
+  },
+  {
+   "q": "While building a family tree you learn that one heir is a 15-year-old grandchild. What does the training say to do?",
+   "options": [
+    "List the child and send the notice to the child's school",
+    "Leave the child off the tree to keep the case simple",
+    "Ask the child's parent to sign for the share",
+    "Flag the minor heir for attorney review, since it requires guardianship or similar involvement"
+   ],
+   "answer": 3,
+   "explanation": "Legal assistant tips: flag issues like minor or incapacitated heirs for attorney review, because they require guardianship or conservatorship involvement. A minor cannot simply receive or sign for an inheritance.",
+   "slideRef": 36
+  },
+  {
+   "q": "A client signed a revocable living trust last year, but her house is still titled in her individual name. What is the concern?",
+   "options": [
+    "The trust is not funded for the house, so the house may still need probate; flag it to Atty. Hollister",
+    "None; signing the trust automatically moves the house",
+    "The trust is void",
+    "The house now belongs to the successor trustee"
+   ],
+   "answer": 0,
+   "explanation": "A common mistake is not funding the trust; an unfunded trust functions like a will. Trusts avoid probate only for property titled in the name of the trust, and a pour-over will catches residual assets through probate. The legal assistant coordinates funding paperwork as the attorney directs.",
+   "slideRef": 45
+  },
+  {
+   "q": "Clients with an eight-year-old son want a living trust. They ask the paralegal which document will name a guardian for their son. According to the comparison chart, which is it?",
+   "options": [
+    "The revocable living trust",
+    "The will",
+    "The HIPAA authorization",
+    "The durable power of attorney"
+   ],
+   "answer": 1,
+   "explanation": "Only a will names guardians for minor children; the trust names a successor trustee instead, so the clients must still have a will (usually a pour-over will). The attorney advises on the guardian nomination.",
+   "slideRef": 46
+  },
+  {
+   "q": "A Hollister client signs her will in California. Which execution matches current California law?",
+   "options": [
+    "She signs, and two adult witnesses who are present at the same time and understand it is her will sign as witnesses; notarization is not required",
+    "She signs and a notary notarizes; no witnesses are needed",
+    "She signs alone; witnesses are optional",
+    "She signs before one witness and records the will with the county"
+   ],
+   "answer": 0,
+   "explanation": "Prob. Code §6110 requires a will to be signed by the testator and by two adult witnesses who are present at the same time and understand that the instrument is the will. California does not require notarization (the slide's 'notarized if self-proving' note reflects other states). A holographic will is valid if the signature and material provisions are in the testator's handwriting (§6111).",
+   "slideRef": 61
+  },
+  {
+   "q": "A client wants an agent to be able to pay her bills if she develops dementia. Which type of POA, as the training defines it, survives incapacity?",
+   "options": [
+    "General POA",
+    "Limited/special POA",
+    "Durable POA",
+    "None; every POA ends at incapacity"
+   ],
+   "answer": 2,
+   "explanation": "A durable POA survives incapacity and ends at revocation or death. A general POA ends at incapacity, and a limited POA covers a specific task. Which type to use is the attorney's recommendation.",
+   "slideRef": 51
+  },
+  {
+   "q": "Which execution satisfies California's requirements for a durable power of attorney?",
+   "options": [
+    "The principal's signature alone",
+    "Filing it with the county clerk",
+    "Signatures of the principal and the agent only",
+    "The principal's signature, plus either a notary's acknowledgment or two qualified witnesses"
+   ],
+   "answer": 3,
+   "explanation": "The jurisdictional chart lists California POA execution as notarized or two witnesses (Prob. Code §4121). A POA that may be used for real property is usually notarized so it can be recorded.",
+   "slideRef": 54
+  },
+  {
+   "q": "You are reviewing a trust draft before it goes to Atty. Hollister. The text refers to 'the property listed on Schedule A', but there is no Schedule A in the file. What step of review is this, and what do you do?",
+   "options": [
+    "Check for completeness: flag the missing Schedule A for the attorney",
+    "Cross-check basic information: ignore it",
+    "Verify legal content: draft your own Schedule A from memory and send it to the client",
+    "Flag common errors: delete the reference to Schedule A"
+   ],
+   "answer": 0,
+   "explanation": "The completeness step asks whether all exhibits and schedules are attached (e.g., Schedule A to a trust) and whether each document has its execution lines, witness and notary blocks. The VA flags the gap; the attorney decides what goes on the schedule.",
+   "slideRef": 74
+  },
+  {
+   "q": "A client's son calls and asks you to email his mother's signed trust to his personal email so he can 'look it over'. What is the right approach?",
+   "options": [
+    "Email it, since he is family",
+    "Read it to him over the phone instead",
+    "Do not send it; take a message, and route the request to Atty. Hollister, because documents go out only with the client's consent and by secure email",
+    "Mail him a copy without telling the client"
+   ],
+   "answer": 2,
+   "explanation": "Confidentiality tips: never leave documents unattended, log out of client files, and use secure email for sending documents with client consent. The son is not the client; the attorney confirms what the client authorizes.",
+   "slideRef": 77
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Eleven days after the petition is filed, Denise Farrell calls you again: 'I got a newspaper notice about Kevin's estate. Am I going to lose the house? Can you at least send me the inventory so I know what Siobhan is claiming?' Describe how you handle the call and what you send to Atty. Hollister.",
+   "modelAnswer": "I would be courteous and patient, since Denise is grieving and worried about her home. I would explain that the firm represents Siobhan Brennan as proposed administrator, so I cannot discuss the estate, send her the inventory or any other file document, or give her legal advice about the house or her rights. I would not tell her whether she is or is not an heir, even though the training says unmarried partners generally do not inherit by intestacy, because that would be legal advice to a non-client. I would take her full name, number and email, the date and time, and her exact questions, and tell her I will pass her message to Atty. Hollister. Then I would send Atty. Hollister a short email (subject 'Siobhan Brennan - Call from Denise Farrell') noting that Denise saw the published notice, is worried about losing the house, which is a probate asset in Kevin's sole name, and asked for the inventory. I would also note that she still lives there, which may matter for securing the asset, and that she is the 401(k) beneficiary. Finally I would log the call in the file: '12/21/2026 - Took call from Denise Farrell re notice and house; routed to Atty. Hollister; no information disclosed. (MB)'.",
+   "rubric": [
+    "Declines to share the inventory or other client information with a non-client",
+    "Does not tell Denise whether she inherits or what her rights are; routes to Atty. Hollister",
+    "Sends the attorney a clear summary: published notice, concern about the house as a probate asset, request for inventory, occupancy",
+    "Logs the call in the firm's file note format"
+   ],
+   "slideRef": 24,
+   "keys": [
+    [
+     "represent siobhan",
+     "firm represents",
+     "our client",
+     "client is siobhan",
+     "not our client",
+     "not the client"
+    ],
+    [
+     "cannot discuss",
+     "can't discuss",
+     "confidential",
+     "not able to discuss",
+     "unable to discuss"
+    ],
+    [
+     "inventory",
+     "won't send",
+     "will not send",
+     "cannot send",
+     "can't send",
+     "not send"
+    ],
+    [
+     "legal advice",
+     "can't advise",
+     "cannot advise",
+     "not advise",
+     "rights"
+    ],
+    [
+     "name",
+     "phone",
+     "number",
+     "contact"
+    ],
+    [
+     "hollister",
+     "attorney"
+    ],
+    [
+     "log",
+     "note",
+     "file note",
+     "record"
+    ]
+   ]
+  },
+  {
+   "prompt": "Atty. Hollister asks for a one-page status memo on the Estate of Kevin J. Brennan before the February 4, 2027 hearing. Write the key points you would include.",
+   "modelAnswer": "Status memo, Estate of Kevin J. Brennan, LASC Case No. 26STPB09931. 1. Filing: Petition for Letters of Administration verified by Siobhan 12/09/2026, e-filed 12/10/2026; hearing 02/04/2027 at 8:30 a.m. (calendared). 2. Notice: Notice of Petition mailed to Patrick, Liam and Nora; publication arranged by Marcus; proofs of mailing and publication to be filed before the hearing. 3. Bond: waivers signed by Patrick and Nora; Liam has not signed and has said he wants the guitars first (Siobhan's email of 12/08, routed to you). 4. Probate assets per the inventory worksheet: house $1,180,000, checking $46,300, Golden Mesa Life policy payable to the estate $150,000, 2019 Tacoma $24,500, furnishings, tools and guitars $18,000, for a gross of $1,418,800. The statutory attorney fee under §10810 on that figure is $27,188, and the administrator's statutory compensation under §10800 is the same amount. 5. Non-probate assets, which pass outside the estate: POD savings to Siobhan $82,000; Crestline JTWROS account to Patrick $63,000; 401(k) to Denise Farrell $214,000. 6. Heirs per your analysis: Siobhan 1/3, Patrick 1/3, Liam 1/6, Nora 1/6. 7. Open items for your decision: Patrick asked to take the Tacoma and asked for the full file to be sent to him and Denise (nothing sent); Denise has called twice about the house and the note (typed and unsigned per your review; copy in file, she holds the original); Denise still lives in the house. 8. After the hearing: obtain certified Letters, prepare the Inventory and Appraisal for the probate referee, and calendar the creditor claim deadline (the later of four months after letters issue or 60 days after notice is mailed).",
+   "rubric": [
+    "Accurate filing, hearing, notice and bond status",
+    "Correct probate vs. non-probate split with the $1,418,800 probate total",
+    "States the heirs' shares as the attorney's analysis, not the VA's conclusion",
+    "Lists open issues (truck, records request, Denise, Liam) for the attorney's decision and the next steps after the hearing"
+   ],
+   "slideRef": 29,
+   "keys": [
+    [
+     "petition",
+     "letters of administration"
+    ],
+    [
+     "hearing",
+     "02/04/2027",
+     "february 4"
+    ],
+    [
+     "notice",
+     "publication",
+     "mailed"
+    ],
+    [
+     "bond",
+     "waiver"
+    ],
+    [
+     "1,418,800",
+     "1418800",
+     "gross probate",
+     "probate assets",
+     "inventory"
+    ],
+    [
+     "27,188",
+     "27188",
+     "statutory fee",
+     "10810",
+     "statutory"
+    ],
+    [
+     "401(k)",
+     "non-probate",
+     "nonprobate",
+     "beneficiary"
+    ],
+    [
+     "calendar",
+     "deadline",
+     "next step",
+     "pending"
+    ]
+   ]
+  }
+ ]
+}

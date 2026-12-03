@@ -1,0 +1,373 @@
+{
+ "title": "Estate Planning Law Training · Day 3",
+ "sections": [
+  [
+   1,
+   4,
+   "Overview"
+  ],
+  [
+   5,
+   12,
+   "Succession Planning and Intestacy"
+  ],
+  [
+   13,
+   14,
+   "The Uniform Probate Code"
+  ],
+  [
+   15,
+   21,
+   "UPC Articles I-VII"
+  ],
+  [
+   22,
+   23,
+   "UPC Features and Adoption"
+  ],
+  [
+   24,
+   29,
+   "Estate Planning for Diverse Family Structures"
+  ],
+  [
+   30,
+   39,
+   "Retirement Accounts: Inventory and Account Types"
+  ],
+  [
+   40,
+   44,
+   "Beneficiary Designations and Coordination"
+  ],
+  [
+   45,
+   51,
+   "Elder Law and Healthcare Directives"
+  ],
+  [
+   52,
+   54,
+   "Legal Considerations in Elder Law"
+  ],
+  [
+   55,
+   58,
+   "Trust Funding: Retitling Assets"
+  ],
+  [
+   59,
+   60,
+   "Document Automation Tools and Close"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "ep-day3",
+   "n": 1
+  },
+  {
+   "src": "ep-day3",
+   "n": 2
+  },
+  {
+   "src": "ep-day3",
+   "n": 3
+  },
+  {
+   "src": "ep-day3",
+   "n": 4
+  },
+  {
+   "src": "ep-day3",
+   "n": 5
+  },
+  {
+   "src": "ep-day3",
+   "n": 6
+  },
+  {
+   "src": "ep-day3",
+   "n": 7
+  },
+  {
+   "src": "ep-day3",
+   "n": 8
+  },
+  {
+   "src": "ep-day3",
+   "n": 9
+  },
+  {
+   "src": "ep-day3",
+   "n": 10
+  },
+  {
+   "src": "ep-day3",
+   "n": 11
+  },
+  {
+   "src": "ep-day3",
+   "n": 12
+  },
+  {
+   "src": "ep-day3",
+   "n": 13
+  },
+  {
+   "src": "ep-day3",
+   "n": 14
+  },
+  {
+   "src": "ep-day3",
+   "n": 15
+  },
+  {
+   "src": "ep-day3",
+   "n": 16
+  },
+  {
+   "src": "ep-day3",
+   "n": 17
+  },
+  {
+   "src": "ep-day3",
+   "n": 18
+  },
+  {
+   "src": "ep-day3",
+   "n": 19
+  },
+  {
+   "src": "ep-day3",
+   "n": 20
+  },
+  {
+   "src": "ep-day3",
+   "n": 21
+  },
+  {
+   "src": "ep-day3",
+   "n": 22
+  },
+  {
+   "src": "ep-day3",
+   "n": 23
+  },
+  {
+   "src": "ep-day3",
+   "n": 24
+  },
+  {
+   "src": "ep-day3",
+   "n": 25
+  },
+  {
+   "src": "ep-day3",
+   "n": 26
+  },
+  {
+   "src": "ep-day3",
+   "n": 27
+  },
+  {
+   "src": "ep-day3",
+   "n": 28
+  },
+  {
+   "src": "ep-day3",
+   "n": 29
+  },
+  {
+   "src": "ep-day3",
+   "n": 30
+  },
+  {
+   "src": "ep-day3",
+   "n": 31
+  },
+  {
+   "src": "ep-day3",
+   "n": 32
+  },
+  {
+   "src": "ep-day3",
+   "n": 33
+  },
+  {
+   "src": "ep-day3",
+   "n": 34
+  },
+  {
+   "src": "ep-day3",
+   "n": 35
+  },
+  {
+   "src": "ep-day3",
+   "n": 36
+  },
+  {
+   "src": "ep-day3",
+   "n": 37
+  },
+  {
+   "src": "ep-day3",
+   "n": 38
+  },
+  {
+   "src": "ep-day3",
+   "n": 39
+  },
+  {
+   "src": "ep-day3",
+   "n": 40
+  },
+  {
+   "src": "ep-day3",
+   "n": 41
+  },
+  {
+   "src": "ep-day3",
+   "n": 42
+  },
+  {
+   "src": "ep-day3",
+   "n": 43
+  },
+  {
+   "src": "ep-day3",
+   "n": 44
+  },
+  {
+   "src": "ep-day3",
+   "n": 45
+  },
+  {
+   "src": "ep-day3",
+   "n": 46
+  },
+  {
+   "src": "ep-day3",
+   "n": 47
+  },
+  {
+   "src": "ep-day3",
+   "n": 48
+  },
+  {
+   "src": "ep-day3",
+   "n": 49
+  },
+  {
+   "src": "ep-day3",
+   "n": 50
+  },
+  {
+   "src": "ep-day3",
+   "n": 51
+  },
+  {
+   "src": "ep-day3",
+   "n": 52
+  },
+  {
+   "src": "ep-day3",
+   "n": 53
+  },
+  {
+   "src": "ep-day3",
+   "n": 54
+  },
+  {
+   "src": "ep-day3",
+   "n": 55
+  },
+  {
+   "src": "ep-day3",
+   "n": 56
+  },
+  {
+   "src": "ep-day3",
+   "n": 57
+  },
+  {
+   "src": "ep-day3",
+   "n": 58
+  },
+  {
+   "src": "ep-day3",
+   "n": 59
+  },
+  {
+   "src": "ep-day3",
+   "n": 60
+  }
+ ],
+ "titles": [
+  "Estate Planning Law - Day 3",
+  "Objective",
+  "Training Agenda",
+  "Introduction",
+  "Succession Planning: Dying Intestate",
+  "Succession Planning: Why Plan",
+  "Succession Planning: Who Intestacy Leaves Out",
+  "Order of Inheritance 1: Surviving Spouse and Descendants",
+  "Order of Inheritance 2: Descendants",
+  "Order of Inheritance 3: Parents",
+  "Order of Inheritance 4: Siblings and Their Descendants",
+  "Order of Inheritance 5: Extended Relatives",
+  "Uniform Probate Code (UPC)",
+  "UPC Quick Guide",
+  "UPC Article I: General Provisions and Jurisdiction",
+  "UPC Article II: Intestate Succession and Wills",
+  "UPC Article III: Probate of Wills and Administration",
+  "UPC Article IV: Foreign Personal Representatives",
+  "UPC Article V: Protection of Persons Under Disability",
+  "UPC Article VI: Non-Probate Transfers on Death",
+  "UPC Article VII: Trust Administration",
+  "UPC Key Features and Benefits",
+  "States That Adopted the UPC",
+  "Diverse Family Structures: Same-Sex Couples",
+  "Diverse Family Structures: Unmarried Partners",
+  "Diverse Family Structures: Blended Families",
+  "Diverse Family Structures: Adoption, Surrogacy, Assisted Reproduction",
+  "Diverse Family Structures: Multi-Generational Households",
+  "Takeaway for Legal Virtual Assistants",
+  "Retirement Accounts: 1. Inventory and Document",
+  "Traditional IRA",
+  "Five Things to Know About Traditional IRAs",
+  "Roth IRA",
+  "Roth IRA: How It Works",
+  "401(k) Plan",
+  "Five Rules for Roth 401(k) Withdrawals",
+  "403(b) Plan",
+  "403(b) Quick Facts",
+  "Other Tax-Advantaged Plans",
+  "Retirement Accounts: 2. Review and Update Beneficiary Designations",
+  "Retirement Accounts: 3. Tax Implications and Distribution",
+  "Retirement Accounts: 4. Coordinate with Estate Planning Documents",
+  "Retirement Accounts: 5. Regular Reviews and Updates",
+  "Retirement Accounts: 6. Utilize Professional Resources",
+  "Elder Law: Legal Matters for Older Adults",
+  "Understanding Healthcare Directives",
+  "Types of Healthcare Directives: Living Will",
+  "Types of Healthcare Directives: Healthcare Power of Attorney",
+  "Types of Healthcare Directives: Advance Directive",
+  "Types of Healthcare Directives: Mental Health Treatment Preference Declaration",
+  "Types of Healthcare Directives: POLST",
+  "Legal Considerations in Elder Law",
+  "Legal Considerations: Funding the Trust",
+  "Legal Considerations: Importance of Communication",
+  "Trust Funding: Steps to Retitle Assets",
+  "Trust Funding: Remember",
+  "Common Assets to Retitle into a Trust",
+  "Assets Typically Not Retitled",
+  "Contract Automation and Document Generation Tools",
+  "Thank You"
+ ],
+ "handouts": {
+  "ep-day3": "/handouts/ep-day3.pdf"
+ },
+ "updates": {}
+}

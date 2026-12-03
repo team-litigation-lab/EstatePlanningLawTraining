@@ -1,0 +1,1939 @@
+{
+ "day": 4,
+ "title": "Wills, Trusts, Execution Formalities and Guardianship",
+ "subtitle": "The structure of a will and a revocable living trust, the pour-over will, the trust process flow from drafting to termination, key trust provisions, execution, witnessing and notarization rules, guardianship of minors and incapacitated persons, and how a legal assistant drafts and finalizes estate planning documents.",
+ "objective": "Understand how estate planning documents are created and signed, learn the formalities required for legally binding execution, assist with in-office and remote signings, and support trust funding by preparing key supporting documents.",
+ "learningOutcomes": [
+  "Identify the core components of a valid will and the key people named in it.",
+  "Explain how a pour-over will works with a revocable living trust and why it does not avoid probate.",
+  "Describe the legal assistant's tasks at each stage of the trust process flow, from drafting through funding, incapacity, death and termination.",
+  "Recognize the essential provisions of a revocable living trust and the documents that support it, such as Schedule A and the certification of trust.",
+  "Apply California execution rules for wills, trusts, powers of attorney and health care directives when organizing a signing, and escalate interested-witness and remote-signing issues to the attorney.",
+  "Distinguish guardianship of the person from guardianship of the estate, and guardianship of minors from conservatorship of adults in California.",
+  "Support guardians' court obligations, including inventories, accountings, status reports and deadlines.",
+  "Prepare, proofread and finalize drafts from attorney-approved templates using the firm's naming conventions, without giving legal advice."
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "Day 4 covers how estate planning documents are created and signed, the formalities for binding execution, in-office and remote signings, and the supporting documents that fund a trust.",
+   "keyPoints": [
+    "Objectives: understand document creation and signing, execution formalities, signings, and trust funding support.",
+    "The agenda runs from the structure of wills and trusts to key trust provisions, state execution requirements, guardianship, witnessing and notarizing, and document drafting.",
+    "The legal assistant prepares and organizes; the attorney decides and advises."
+   ]
+  },
+  {
+   "title": "Structure of a Will",
+   "start": 4,
+   "end": 6,
+   "summary": "Wills are governed by each state's probate code (in California, Probate Code section 6100 and following). A valid will has standard parts, from the title and declaration to the residuary clause and attestation, and names key people: testator, executor, beneficiaries, guardian and witnesses.",
+   "keyPoints": [
+    "Core components: title, declaration, revocation clause, family information, executor appointment, guardianship provisions, specific bequests, residuary clause, testimonium and attestation.",
+    "The executor (personal representative) administers the estate through probate.",
+    "The residuary clause disposes of everything not specifically given away.",
+    "Witnesses observe the signing and attest to the will's validity."
+   ]
+  },
+  {
+   "title": "Wills vs. Trusts and the Pour-Over Will",
+   "start": 7,
+   "end": 11,
+   "summary": "A funded trust avoids probate, stays private, can manage assets during incapacity and gives detailed control over distributions; a will takes effect only at death and goes through probate. A pour-over will catches assets left outside the trust and sends them into it, but those assets still go through probate.",
+   "keyPoints": [
+    "A funded revocable trust avoids probate, including ancillary probate for property in other states.",
+    "A will is the usual place to nominate a guardian for minor children.",
+    "The pour-over will is a safety net; the assets it catches still pass through probate.",
+    "Legal assistants review asset titling so the plan relies on the pour-over as little as possible."
+   ]
+  },
+  {
+   "title": "Trust Process Flow",
+   "start": 12,
+   "end": 17,
+   "summary": "The trust life cycle runs through drafting, execution, funding, the trustor's lifetime, incapacity and death. At each stage the legal assistant gathers information, schedules, prepares documents and keeps records under attorney direction.",
+   "keyPoints": [
+    "Drafting: gather names, family, assets and the distribution plan; identify trustors, trustees, successor trustees and beneficiaries.",
+    "Execution: schedule the signing with a notary, confirm all pages and create the execution copy with signature, notary and date blocks.",
+    "Funding: trust transfer deeds, retitling letters, beneficiary designation updates as the attorney directs, and an accurate Schedule A.",
+    "Incapacity and death: certification of trust for institutions, inventories, CPA coordination, receipts and releases, and documenting termination."
+   ]
+  },
+  {
+   "title": "Key Provisions in a Revocable Living Trust",
+   "start": 18,
+   "end": 21,
+   "summary": "In California, trusts are governed by Probate Code sections 15000 to 19403. Essential provisions include the declaration, revocability, trustee succession, distributions during life and at death, incapacity, spendthrift and funding clauses. Trusts generally need no witnesses, but notarization is standard.",
+   "keyPoints": [
+    "The incapacity clause says how incapacity is determined and how the successor trustee steps in.",
+    "The trust funding clause and Schedule A identify the trust property.",
+    "A spendthrift provision protects beneficiaries' interests from creditors.",
+    "Notarization is needed to record a deed into the trust and is expected by institutions accepting a certification of trust."
+   ]
+  },
+  {
+   "title": "Witnessing, Notarizing and Drafting Best Practices",
+   "start": 22,
+   "end": 26,
+   "summary": "The deck's general witnessing and notarization rules, remote online notarization, a seven-step drafting method and the most common drafting mistakes. Under California law an interested witness does not void a will but can create a presumption of undue influence, and wills are not notarized.",
+   "keyPoints": [
+    "Witnesses must be present at the signing and competent adults; using disinterested witnesses avoids a California presumption problem.",
+    "Notarization is required for deeds to be recorded and is used for powers of attorney and certifications of trust.",
+    "Drafting steps: approved template, client data, clauses, proofreading, redline for attorney, clean copy, signature flags.",
+    "Common mistakes: duplicated or missing fiduciaries, inconsistent names, missing notary blocks, missing Schedule A, sending unreviewed drafts."
+   ]
+  },
+  {
+   "title": "Execution Requirements for Wills and Trusts by State",
+   "start": 27,
+   "end": 32,
+   "summary": "A state-by-state comparison of will and trust formalities for California, Florida, Texas, New York and Illinois, with notes on self-proving affidavits, electronic wills, the harmless error doctrine and foreign wills.",
+   "keyPoints": [
+    "California wills: in writing, signed by the testator, and signed by two witnesses who were present at the same time; holographic wills are valid.",
+    "Trusts of real property must be in writing; trusts generally need no witnesses, and notarization is recommended.",
+    "Some states accept electronic wills and apply harmless error; California has not adopted electronic wills.",
+    "Always confirm current statutes and local court preferences before finalizing execution procedures."
+   ]
+  },
+  {
+   "title": "Guardianship Basics",
+   "start": 33,
+   "end": 43,
+   "summary": "A guardianship is a court-created relationship in which a guardian acts for a ward. It can cover the person, the property (estate) or both, can be plenary or limited, and is proven by Letters of Guardianship issued after an oath and, for the estate, a bond. In California, guardianship is for minors; adults are protected through conservatorship.",
+   "keyPoints": [
+    "Guardian of the person handles care, housing, health care and education; guardian of the estate manages money and property.",
+    "Courts do not usually appoint a guardian for a minor with living parents unless the parents consent or are unfit, unwilling or unavailable.",
+    "Letters of Guardianship issue after the oath and, for estate guardians, a bond.",
+    "Guardians owe a fiduciary duty of undivided loyalty to the ward."
+   ]
+  },
+  {
+   "title": "Guardians of the Person",
+   "start": 44,
+   "end": 50,
+   "summary": "A guardian of the person cares for the ward much as a parent would, within the limits of the court order: deciding residence, health care and education, keeping the court informed of address changes and filing periodic status reports.",
+   "keyPoints": [
+    "The order of appointment defines and may limit the guardian's authority.",
+    "Support the ward's dignity, independence and the least restrictive suitable setting.",
+    "Moves out of state or far away generally need court approval; address changes must be reported.",
+    "Legal assistants help draft accurate, timely status reports."
+   ]
+  },
+  {
+   "title": "Guardians of the Property",
+   "start": 51,
+   "end": 59,
+   "summary": "A guardian of the property collects, protects and manages the ward's assets with ordinary care and prudence, titles assets in a fiduciary capacity, avoids commingling, needs court approval for sales and transfers, files tax returns and submits inventories and accountings.",
+   "keyPoints": [
+    "Title accounts as 'Name, as Guardian of the Estate of Ward' and never commingle.",
+    "Sales, transfers and mortgages need a court petition with notice.",
+    "The guardian files the ward's income tax returns.",
+    "Inventories and periodic accountings are reviewed and approved by the court."
+   ]
+  },
+  {
+   "title": "Emergency, Adult and Minors' Property Guardianships",
+   "start": 60,
+   "end": 68,
+   "summary": "Emergency temporary guardians act only to prevent immediate harm, for a limited time. Courts protect incapacitated adults after a petition, counsel, evaluations and a hearing, and guardians of a minor's property manage an inheritance or settlement until age 18.",
+   "keyPoints": [
+    "Temporary authority is limited to what the court order states.",
+    "Legal assistants draft petitions and proposed orders and track deadlines.",
+    "In California an incapacitated adult's protective proceeding is a conservatorship, not a guardianship.",
+    "A minor's estate guardianship ends at 18 with a transfer of assets and final report."
+   ]
+  },
+  {
+   "title": "Guardian Advocates, Screening and Reporting",
+   "start": 69,
+   "end": 81,
+   "summary": "The deck describes guardian advocates for people with developmental disabilities, guardian background checks and training, reporting deadlines, tax filings and court-approved fees. Several of these figures follow Florida practice; in California, the attorney confirms the local rules and deadlines.",
+   "keyPoints": [
+    "Guardian advocates are a less restrictive option in some states.",
+    "Guardians may face background checks, fingerprinting and training requirements.",
+    "Plans, inventories, accountings and final reports have court deadlines that must be calendared.",
+    "Guardian and attorney fees require court approval and itemized petitions."
+   ]
+  },
+  {
+   "title": "Witnessing and Notarization of Wills and Trusts",
+   "start": 82,
+   "end": 89,
+   "summary": "Wills depend on witnesses; trusts depend on the settlor's intent and signature. Notarization is not required for a will, but it is standard for trusts because banks, title companies and agencies rely on it. Holographic and electronic wills are recognized in some states.",
+   "keyPoints": [
+    "California accepts holographic wills: signature and material provisions in the testator's handwriting.",
+    "Electronic wills are recognized in states such as Florida, Arizona, Indiana, Utah and Colorado, but not California.",
+    "Notarizing the settlor's signature confirms identity and reduces later challenges.",
+    "Trusts of real property may need recording or certification steps."
+   ]
+  },
+  {
+   "title": "How to Draft: Legal VA",
+   "start": 90,
+   "end": 101,
+   "summary": "A nine-step drafting method and template structures for the will, revocable living trust, durable power of attorney, advance health care directive and certification of trust, plus a final review checklist.",
+   "keyPoints": [
+    "Do: use approved templates, enter factual client data, and flag inconsistencies or missing information.",
+    "Don't: give legal advice or customize terms without attorney review.",
+    "Steps: document type, intake review, attorney instructions, template, drafting, internal review, attorney review, finalization.",
+    "Final check: personal data, intake cross-check, correct state version, witness and notary blocks, saved under the naming convention."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Testator",
+   "definition": "The person who makes a will."
+  },
+  {
+   "term": "Executor (personal representative)",
+   "definition": "The person named in a will to administer the estate through probate; in California the court issues letters to the executor."
+  },
+  {
+   "term": "Residuary clause",
+   "definition": "The will or trust provision that disposes of everything not given away by specific gifts."
+  },
+  {
+   "term": "Attestation clause",
+   "definition": "The witnesses' signed statement at the end of a will that they saw the testator sign (or acknowledge) it and understood it was the will."
+  },
+  {
+   "term": "Pour-over will",
+   "definition": "A will that leaves any assets not already in the testator's revocable living trust to that trust at death. Assets it catches still pass through probate."
+  },
+  {
+   "term": "Revocable living trust",
+   "definition": "A trust the trustor creates during life and can amend or revoke; when funded, it avoids probate and provides for management during incapacity."
+  },
+  {
+   "term": "Trust funding",
+   "definition": "Transferring title to assets into the trust, for example by recording a trust transfer deed or retitling bank and brokerage accounts."
+  },
+  {
+   "term": "Schedule A",
+   "definition": "The exhibit to a trust listing the property transferred to it; it must be attached and kept up to date."
+  },
+  {
+   "term": "Certification of trust",
+   "definition": "A short document signed by the trustee confirming the trust's existence, trustee powers and revocability, used instead of the full trust with banks and title companies (Cal. Prob. Code 18100.5)."
+  },
+  {
+   "term": "Successor trustee",
+   "definition": "The person who takes over managing the trust when the original trustee dies, resigns or becomes incapacitated."
+  },
+  {
+   "term": "Spendthrift provision",
+   "definition": "A trust clause that protects a beneficiary's interest from the beneficiary's creditors and prevents the beneficiary from assigning it."
+  },
+  {
+   "term": "Ancillary probate",
+   "definition": "A second probate in another state where the decedent owned real property outside the trust."
+  },
+  {
+   "term": "Holographic will",
+   "definition": "A will whose signature and material provisions are in the testator's own handwriting; valid in California without witnesses (Prob. Code 6111)."
+  },
+  {
+   "term": "Interested witness",
+   "definition": "A witness who receives a gift under the will. In California this does not void the will but can create a presumption that the gift was obtained by duress, fraud or undue influence unless two other disinterested witnesses also signed (Prob. Code 6112)."
+  },
+  {
+   "term": "Self-proving affidavit",
+   "definition": "A notarized witness affidavit used in states such as Texas and Florida so witnesses need not testify in probate. California wills do not use one; the attestation clause signed under penalty of perjury serves that purpose."
+  },
+  {
+   "term": "Remote online notarization (RON)",
+   "definition": "Notarization over a live audio-video connection on an approved platform, allowed in states such as Florida, Texas and New York under strict rules."
+  },
+  {
+   "term": "Ward",
+   "definition": "The person, a minor or (in some states) an incapacitated adult, under the protection of a court-appointed guardian."
+  },
+  {
+   "term": "Guardian of the person / of the estate",
+   "definition": "A guardian of the person handles the ward's care, housing, health care and education; a guardian of the estate (property) manages the ward's money and property under court supervision."
+  },
+  {
+   "term": "Letters of Guardianship",
+   "definition": "The court document that proves the guardian's authority, issued after the guardian takes the oath and, for an estate, posts any required bond."
+  },
+  {
+   "term": "Conservatorship",
+   "definition": "California's court proceeding to protect an adult who cannot provide for personal needs or manage finances (Prob. Code 1800 and following); California uses guardianship only for minors."
+  },
+  {
+   "term": "Emergency temporary guardian",
+   "definition": "A guardian appointed quickly for a short time to prevent immediate harm to the ward or the ward's property, with authority limited to the court's order."
+  },
+  {
+   "term": "Durable power of attorney",
+   "definition": "A document in which a principal names an agent to handle financial matters, which stays effective if the principal becomes incapacitated."
+  },
+  {
+   "term": "Advance health care directive",
+   "definition": "A document naming a health care agent and stating health care wishes; in California it is signed before two qualified witnesses or acknowledged before a notary."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Estate Planning Day 4",
+   "text": "Title slide: Legal Support Help, Estate Planning, Day 4. (Shown beside a photo of a hand placing a coin on stacks of coins next to a small model house.)"
+  },
+  {
+   "n": 2,
+   "title": "Objectives",
+   "text": "Objectives: understand how estate planning documents are created and signed; learn the formalities required for legally binding execution; assist with in-office and remote signings; support trust funding through preparation of key supporting documents."
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training agenda: structure of a will / trust; key trust provisions; execution requirements (state-specific); guardianship; witnessing and notarizing; how-to / document drafting."
+  },
+  {
+   "n": 4,
+   "title": "Structure of a Will: Legal Basis",
+   "text": "Legal basis: wills are governed by each state's probate code. For example: Florida, Fla. Stat. 732.501-732.518; California, Cal. Prob. Code 6100 et seq.; Texas, Tex. Est. Code 251.001-256.054. (Shown with a photo of a 'Last Will and Testament' and a gavel.)"
+  },
+  {
+   "n": 5,
+   "title": "Structure of a Will: Core Components of a Valid Will",
+   "text": "Core components of a valid will, section by section: Title, identifies the document (e.g., 'Last Will and Testament of John Doe'); Declaration Clause, states the testator's name, domicile, and intent to create a will; Revocation Clause, revokes prior wills and codicils; Family Information, identifies spouse, children, or stepchildren; Appointment of Executor, names the personal representative and alternates; Guardianship Provisions, for minor children; Specific Bequests, gifts of money, personal property, or specific assets; Residuary Clause, disposes of the remainder of the estate; Testimonium and Attestation Clause, signature line plus witness section. (Shown with a photo of a will and a gavel.)"
+  },
+  {
+   "n": 6,
+   "title": "Structure of a Will: Key People in a Will",
+   "text": "Key people in a will: the testator, the person who creates the will; the executor (personal representative), who administers the estate through probate; beneficiaries, individuals or organizations receiving assets; the guardian, the person named to care for minor children (if any); witnesses, individuals who observe the signing of the will to attest to its validity. (Shown as illustrated icons for each role.)"
+  },
+  {
+   "n": 7,
+   "title": "Wills vs Trusts",
+   "text": "A 'Will vs. Trust' chart compares them feature by feature: goes through probate (will yes; trust no, if funded); public record (will yes, once probated; trust no); control over when assets are distributed (will limited; trust detailed control); effective when (will at death; trust immediately upon signing); covers incapacity (will no; trust yes, with successor trustee); termination (trust, with successor trustee). A 'When to use a will and a trust' panel: use a will when you have minimal assets, need to name a guardian for minor children (only a will can legally designate guardianship), or are comfortable with probate; use a trust when you want to avoid probate, own property in multiple states (avoids ancillary probate), want privacy, want control over distribution, or want incapacity planning. The slide says to use both a will and a trust for comprehensive estate planning: a trust privately manages assets, avoids probate and plans for incapacity, while a pour-over will ensures any untransferred assets are distributed as desired; a will is also essential for designating guardians for minor children, serving as a crucial backup to a trust."
+  },
+  {
+   "n": 8,
+   "title": "Wills vs Trusts: Pour-Over Will",
+   "text": "Pour-over will: a legal document that directs any assets not already placed in a revocable living trust at the time of death to be transferred ('poured over') into that trust after death. Key purpose: to ensure that all assets, even those not titled in the trust before death, are eventually governed by the trust's terms."
+  },
+  {
+   "n": 9,
+   "title": "Pour-Over Will: How It Works",
+   "text": "How it works: the decedent creates a revocable living trust during their lifetime; some assets are formally transferred into the trust (trust funding); the pour-over will acts as a backup, so any remaining assets that weren't transferred during life are moved to the trust via probate after death; once transferred, the assets are distributed according to the trust's instructions, not the will's."
+  },
+  {
+   "n": 10,
+   "title": "Pour-Over Will: Benefits",
+   "text": "Benefits: maintains privacy, since once assets are in the trust, distribution is private (though the pour-over will itself goes through probate); ensures consistency in how assets are handled and distributed; acts as a safety net for forgotten or newly acquired assets not titled in the trust."
+  },
+  {
+   "n": 11,
+   "title": "Pour-Over Will: Important Considerations",
+   "text": "Important considerations: the pour-over will does not avoid probate for assets outside the trust; it is most effective when combined with proper trust funding during life; legal assistants should always review asset titling to minimize reliance on the pour-over."
+  },
+  {
+   "n": 12,
+   "title": "Trusts Process Flow: Drafting Stage",
+   "text": "1. Drafting stage. Gather client information: full legal names, marital status, children, asset list, desired distribution plan. Identify key roles: trustor(s), initial trustee(s), successor trustee(s), beneficiaries. Check jurisdictional requirements: confirm state-specific trust formalities and statutes. Coordinate with attorney: prepare the draft based on intake data and attorney instructions. (A 'Trust Process Flow' diagram cycles through Drafting, During Lifetime, Upon Incapacity, Upon Death and Funding the Trust.)"
+  },
+  {
+   "n": 13,
+   "title": "Trusts Process Flow: Execution Stage",
+   "text": "2. Execution stage. Schedule signing: ensure notary availability. Document review: confirm all pages are included and parties understand their roles. Witness requirements: not typically required for trusts, but confirm based on state law. Create execution copy: include signature lines, notarization block, and date fields. (A 'Trust Process Flow' diagram cycles through Drafting, During Lifetime, Upon Incapacity, Upon Death and Funding the Trust.)"
+  },
+  {
+   "n": 14,
+   "title": "Trusts Process Flow: Funding the Trust",
+   "text": "3. Funding the trust. Real property: prepare the trust transfer deed and coordinate with the title company or recorder's office. Financial accounts: assist with retitling instructions (banks, brokerages) and draft letters of instruction where necessary. Beneficiary designations: ensure life insurance and retirement accounts list the trust if applicable. Asset schedule (Exhibit A): maintain an accurate and updated list of trust property. (A 'Trust Process Flow' diagram cycles through Drafting, During Lifetime, Upon Incapacity, Upon Death and Funding the Trust.)"
+  },
+  {
+   "n": 15,
+   "title": "Trusts Process Flow: During the Trustor's Lifetime",
+   "text": "4. During the trustor's lifetime. Trustee assistance: help trustees understand basic duties (e.g., record-keeping, fiduciary duty). Document storage: secure originals and provide copies as needed. Review periodically: assist in scheduling reviews to update the trust with life changes (birth, marriage, divorce, acquisitions). (A 'Trust Process Flow' diagram cycles through Drafting, During Lifetime, Upon Incapacity, Upon Death and Funding the Trust.)"
+  },
+  {
+   "n": 16,
+   "title": "Trusts Process Flow: Upon Incapacity",
+   "text": "5. Upon incapacity. Successor trustee notification: assist the attorney or family in documenting incapacity and notifying the successor trustee. Prepare certification of trust: for use by financial institutions to confirm trustee authority. Support ongoing administration: keep records of transactions, disbursements, and correspondence. (A 'Trust Process Flow' diagram cycles through Drafting, During Lifetime, Upon Incapacity, Upon Death and Funding the Trust.)"
+  },
+  {
+   "n": 17,
+   "title": "Trusts Process Flow: Upon Death",
+   "text": "6. Upon death. Locate original trust and death certificates: ensure originals are available and copies of the death certificate are ordered. Inventory and valuation: assist with organizing asset details for the trustee. Debt and tax matters: coordinate with the CPA or attorney for tax filings and creditor notifications. Distribution of assets: help draft receipts and release forms for beneficiaries. Terminate the trust: once all distributions are complete, assist in documenting trust termination. (A 'Trust Process Flow' diagram cycles through Drafting, During Lifetime, Upon Incapacity, Upon Death and Funding the Trust.)"
+  },
+  {
+   "n": 18,
+   "title": "Key Provisions in a Revocable Living Trust: Legal Foundation",
+   "text": "Legal foundation: trusts are governed by state statutes and common law. Examples: Florida, Fla. Stat. Chapter 736 (Florida Trust Code); California, Cal. Prob. Code 15000-19403; Texas, Tex. Prop. Code 112.001 et seq. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 19,
+   "title": "Key Provisions in a Revocable Living Trust: Essential Provisions",
+   "text": "Essential provisions, clause by clause: Name and Declaration, establishes the trust and identifies grantor/trustee; Revocability Clause, grants power to amend or revoke; Trustee Provisions, duties, powers, and succession of trustees; Distributions During Life, access to trust funds while living; Distributions Upon Death, how and to whom assets are distributed; Incapacity Clause, defines how incapacity is determined and how the successor trustee steps in; Spendthrift Provision, protects beneficiaries from creditors; Trust Funding Clause, authorizes transfer of assets into the trust (often Schedule A lists these). (Shown beside a photo of an older couple.)"
+  },
+  {
+   "n": 20,
+   "title": "Key Provisions in a Revocable Living Trust: Execution Requirements (State-Specific Overview)",
+   "text": "Execution requirements, state-specific overview table (witnesses required / notary required / remote execution): Florida, 2 disinterested witnesses / optional (for self-proving) / yes (Fla. Stat. 117.201); California, 2 witnesses / optional (self-proving via affidavit) / yes, under strict RON laws; Texas, 2 witnesses / optional (self-proving affidavit) / yes; New York, 2 witnesses / no / yes (Exec. Order 202.14, continued in various statutes); Illinois, 2 witnesses / optional / yes (755 ILCS 5/4-3). (Shown beside a photo of an older couple.)"
+  },
+  {
+   "n": 21,
+   "title": "Key Provisions in a Revocable Living Trust: Trusts",
+   "text": "Trusts: no formal witness requirement in most states. Notarization is best practice and often required for: 1. funding with real property (recording deeds); 2. certificate of trust acceptance. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 22,
+   "title": "Witnessing and Notarizing: Legal Rules and Best Practices (Witnessing)",
+   "text": "Witnessing: witnesses must be present at the time of signing; must be disinterested (not a beneficiary); must be legally competent adults (age 18+); and should sign in the presence of the testator and each other (for attestation validity). Note: witnesses should not be blood relatives; in some firms, licensed paralegals may serve as both witnesses and notaries. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 23,
+   "title": "Witnessing and Notarizing: Legal Rules and Best Practices (Notarization)",
+   "text": "Notarization: not required to validate a will itself, but strongly recommended for self-proving affidavits attached to wills. Mandatory for: durable powers of attorney; deeds transferring property to trusts; certificates of trust. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 24,
+   "title": "Witnessing and Notarizing: Legal Rules and Best Practices (Remote Notarization)",
+   "text": "Remote notarization: states such as Florida, Texas, and New York now allow Remote Online Notarization (RON) with strict compliance rules. Legal assistants must coordinate approved RON platforms (e.g., Notarize.com, DocuSign Notary), audio-visual recordings, and proper credential verification. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 25,
+   "title": "How-To: Document Drafting for Legal Assistants",
+   "text": "How-to steps: 1. use attorney-approved templates tailored to the jurisdiction; 2. fill in client data (names, DOB, addresses, roles); 3. customize clauses (e.g., special bequests, trust terms); 4. double-check spelling, dates, and legal names; 5. redline changes for attorney review; 6. prepare a clean version for signature; 7. use signature flags and organize pages for signing. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 26,
+   "title": "Common Mistakes to Avoid",
+   "text": "Common mistakes to avoid: omitting or duplicating fiduciary appointments; using beneficiary names inconsistently across documents; leaving out required notarization blocks; failing to attach exhibits (e.g., Schedule A in trusts); sending unreviewed drafts to clients. (Shown beside a photo of an older couple reviewing papers.)"
+  },
+  {
+   "n": 27,
+   "title": "Execution Requirements for Wills and Trusts (By State)",
+   "text": "State-by-state table. California: wills must be in writing, signed by the testator (or someone in their presence and at their direction), witnessed by 2 people present at the same time who sign the will; holographic wills allowed (no witnesses if all material provisions and the signature are in the testator's handwriting). Trusts can be oral or written, but real property requires a written trust; no witness requirement unless notarized for recordation; certificate of trust must be notarized for use with third parties. Florida: wills in writing, signed at the end by the testator, witnessed by 2 witnesses in the presence of the testator and each other; no holographic wills. Trusts must be in writing for testamentary trusts; notarization not required for validity but usually done for recordkeeping and title companies; certificate of trust should be notarized. Texas: wills in writing, signed by the testator (or another at direction), attested by 2 witnesses over 14 (not necessarily present at the same time); holographic wills allowed if entirely in the testator's handwriting. Written trust required for real property; no witness requirement unless notarized for third-party transactions; certificate of trust usually notarized. New York: wills in writing, signed at the end, acknowledged by the testator to 2 witnesses who must also sign; holographic wills allowed only for armed forces/mariner exceptions. Trusts involving real property must be in writing; no formal witness requirement; certificate of trust must be notarized when used with third parties. Illinois: wills in writing, signed by the testator, attested by 2 witnesses who sign in the presence of the testator; holographic wills not recognized. Writing required for most trusts (especially those holding real property); no witness requirement unless for testamentary components; certificate of trust should be notarized."
+  },
+  {
+   "n": 28,
+   "title": "Execution Requirements: Notes for Legal Assistants",
+   "text": "Notes for legal assistants: always confirm local court preferences or statutory updates before finalizing execution procedures; for remote notarization or e-wills, check for recent legislative changes, as many states updated laws post-2020; a self-proving affidavit may be included with wills (particularly in FL, TX, CA) to avoid witness testimony later in probate."
+  },
+  {
+   "n": 29,
+   "title": "Execution Requirements: Notes on Trusts",
+   "text": "Notes for legal assistants: trust execution requirements are generally less stringent than those for wills. Across most states: written trusts are required for trusts involving real property; typically the settlor's signature is required and notarization is common but not always mandatory; witnesses are not universally required, though some states may have specific provisions."
+  },
+  {
+   "n": 30,
+   "title": "Execution Requirements: State Examples for Trusts",
+   "text": "For example: California, no witness requirement, notarization recommended for real property trusts; Florida, no witness requirement, notarization recommended; Texas, no witness requirement, notarization recommended; New York, no witness requirement, notarization recommended; Illinois, no witness requirement, notarization recommended."
+  },
+  {
+   "n": 31,
+   "title": "Execution Requirements: Special Considerations",
+   "text": "Special considerations. Electronic wills: states like Nevada, Florida, Arizona, and Indiana have enacted laws recognizing electronic wills, each with specific requirements for electronic signatures, witnesses, and storage. Harmless error doctrine: states such as Colorado and Michigan may accept wills that don't strictly meet execution requirements if clear and convincing evidence shows the testator's intent. Foreign wills: some states recognize wills executed in accordance with the laws of another jurisdiction, even if they don't meet local requirements."
+  },
+  {
+   "n": 32,
+   "title": "Will and Trust Execution Requirements by State (Map)",
+   "text": "A U.S. map titled 'Will and Trust Execution Requirements by State' color-codes states as 2 witnesses required, notarization accepted, both witnesses or notarization allowed, or electronic wills recognized. Side notes: wills, most states require 2 witnesses and notarization is often used for self-proving wills; trusts rarely require witnesses, and notarization is usually recommended for real estate and banking transactions."
+  },
+  {
+   "n": 33,
+   "title": "Guardianship: Understanding the Role of a Guardian in Probate Proceedings",
+   "text": "In probate proceedings across all U.S. states, a guardian may be appointed by the court to make legal, personal, or financial decisions for another individual who is deemed legally incapacitated. That individual is referred to as the ward. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 34,
+   "title": "Guardianship: Core Responsibilities",
+   "text": "The legal process and authority granted to the guardian is known as a guardianship. Although guardianship laws vary by state, the core responsibilities are similar nationwide: personal guardianship, managing the ward's day-to-day needs such as housing, healthcare, and education; financial (or estate) guardianship, managing the ward's money, property, and legal obligations; plenary or limited guardianship, where depending on the ward's level of capacity, courts may assign full or limited powers to the guardian. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 35,
+   "title": "Guardianship: The Legal Assistant's Role",
+   "text": "As a legal assistant, you support attorneys and guardians by preparing court filings, monitoring deadlines, maintaining guardianship reports, and ensuring compliance with legal standards. A foundational knowledge of guardianship proceedings and key variations across jurisdictions like California, Florida, Texas, New York, and Illinois is essential. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 36,
+   "title": "Guardianship: Understanding Guardianship in the United States",
+   "text": "As a legal assistant, you support attorneys and guardians by preparing court filings, monitoring deadlines, maintaining guardianship reports, and ensuring compliance with legal standards. A foundational knowledge of guardianship proceedings and key variations across jurisdictions like California, Florida, Texas, New York, and Illinois is essential. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 37,
+   "title": "Guardianship: A Court-Created Relationship",
+   "text": "Guardianship is a legal relationship established by a court between a guardian (the person appointed to act) and a ward (the individual, minor or incapacitated adult, in need of protection). This relationship is similar to that of an agent or attorney-in-fact, but it arises not from a private agreement but from a formal court order issued under proper jurisdiction. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 38,
+   "title": "Guardianship: Court Jurisdiction",
+   "text": "Across all U.S. states, probate or surrogate courts generally have jurisdiction over guardianship matters. These courts determine whether a person is legally incapacitated and in need of a guardian to manage their personal, financial, or both types of affairs. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 39,
+   "title": "Guardianship: Types of Guardianship",
+   "text": "Types of guardianship: guardian of the person, responsible for the ward's personal needs, including healthcare, housing, and education; guardian of the property (estate), manages the ward's income, assets, and financial affairs; plenary or limited guardianship, where courts may assign full (plenary) authority or limited powers depending on the ward's capacity and specific needs. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 40,
+   "title": "Guardianship: Important Distinction",
+   "text": "Important distinction: guardianship of the person of a minor differs from legal custody. Courts typically cannot appoint a guardian over a minor with living parents unless the parents consent or are found to be unfit, unwilling, or unavailable. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 41,
+   "title": "Guardianship: Multiple Guardians",
+   "text": "Multiple guardians: one individual can be a guardian for both personal and property matters, or these roles can be divided among co-guardians. After court appointment, Letters of Guardianship are issued, providing official proof of the guardian's authority to act for the ward in personal care and financial management. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 42,
+   "title": "Guardianship: Before Letters Issue",
+   "text": "Before these letters are issued, guardians are typically required to take and sign an oath, affirming their intent to comply with applicable laws and fulfill their duties, and to post a surety bond (for guardians of property), in an amount determined by the court, to protect against potential mismanagement or misuse of the ward's assets. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 43,
+   "title": "Guardianship: Fiduciary Duty",
+   "text": "Guardians have a fiduciary duty to act solely in the best interest of the ward. This includes maintaining undivided loyalty; avoiding even the appearance of a conflict of interest; and ensuring that all decisions and expenditures directly benefit the ward, not the guardian or any third party. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 44,
+   "title": "Guardianship: Guardians of the Person, Duties and Legal Authority",
+   "text": "Duties and legal authority: a guardian of the person is entrusted with the care and well-being of the ward. This role is similar in many respects to that of a parent toward a minor child, carrying both the legal authority and fiduciary duty to make decisions that are in the ward's best interest, even when the ward may not agree. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 45,
+   "title": "Guardians of the Person: Core Responsibilities",
+   "text": "Core responsibilities: support and care for the ward's well-being; help develop talents, skills, and self-confidence; encourage appropriate independence and autonomy; preserve the ward's dignity and personal rights in all interactions. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 46,
+   "title": "Guardians of the Person: Legal Authority",
+   "text": "Legal authority: guardians have legal custody of the ward and can determine the ward's residence per court orders and make healthcare, educational, and personal care decisions. They participate in legal proceedings on the ward's behalf when needed. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 47,
+   "title": "Guardians of the Person: Limits Set by the Court Order",
+   "text": "Legal authority: the court may limit or reserve certain rights for the ward. In such cases, the guardian's authority is specifically governed by the language of the court order of appointment. It's essential that legal assistants ensure that all communications and filings respect these judicially defined boundaries. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 48,
+   "title": "Guardians of the Person: Professional and Ethical Standards",
+   "text": "Professional and ethical standards: keep regular and accessible contact with the ward; interact respectfully and courteously with the ward; avoid actions that undermine the ward's dignity or individuality; support the ward's placement in the least restrictive suitable environment. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 49,
+   "title": "Guardians of the Person: Relocation and Notification",
+   "text": "Relocation and notification: relocation procedures differ by jurisdiction, but generally guardians need court approval to move the ward to another state or distant county, and changes in the ward's residence or contact information must be reported to the court within a specified timeframe (usually 10 to 15 days). Guardians must keep the court informed of their and the ward's current addresses and phone numbers. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 50,
+   "title": "Guardians of the Person: Court Reporting Obligations",
+   "text": "Court reporting obligations: guardians of the person are required to submit periodic written reports to the court, often referred to as annual plans or status reports. These reports generally include the ward's living arrangements; medical condition and progress; social, educational, or therapeutic developments; and any new needs or challenges. Legal assistants play a crucial role in ensuring these reports are drafted accurately and submitted in a timely manner. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 51,
+   "title": "Guardians of the Property: Responsibilities, Legal Authority, and Best Practices",
+   "text": "A guardian of the property is appointed by the court to manage the financial assets and property of the ward. This guardian acts as a fiduciary and is legally obligated to exercise ordinary care, skill, and prudence in administering the ward's estate. Failure to do so may result in liability for any losses due to mismanagement or negligence. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 52,
+   "title": "Guardians of the Property: Core Duties",
+   "text": "Core duties: the guardian of the property must collect, preserve, and protect all of the ward's assets, including real estate, bank accounts, investments, personal property, and intangible property, and ensure all funds and property are used solely for the benefit of the ward and, when appropriate, the ward's legal dependents. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 53,
+   "title": "Guardians of the Property: Financial Management",
+   "text": "Core duties: the guardian's financial management should maintain the ward's standard of living within estate limits; consider other income sources for the ward and dependents; and account for the expected duration of the guardianship for long-term sustainability. The main focus is the ward's well-being, not preserving the estate for heirs, while avoiding waste and excessive spending. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 54,
+   "title": "Guardians of the Property: Managing and Investing Assets",
+   "text": "Managing and investing assets: the guardian must properly manage cash and non-cash assets, ensuring that income-producing property is dedicated to earning a reasonable return unless there is a compelling reason otherwise, and preserve or liquidate non-income-producing assets when appropriate, with court approval. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 55,
+   "title": "Guardians of the Property: Titling and Segregation",
+   "text": "Managing and investing assets: all property must be titled or registered in a fiduciary capacity (e.g., 'Jane Doe, as Guardian of the Property of John Smith'); segregated from the guardian's personal property to prevent commingling and maintain legal identity; and reported under the ward's Social Security number for interest and tax purposes. Bank and investment accounts should be clearly labeled and not used for the guardian's personal debts. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 56,
+   "title": "Guardians of the Property: Restrictions on Property Transfers",
+   "text": "Restrictions on property transfers: a guardian requires court approval to sell, transfer, mortgage, or dispose of a ward's property. Proposed transactions must be submitted through a petition with notice to interested parties, and reviewed to ensure they serve the ward's best interest and align with guardianship goals. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 57,
+   "title": "Guardians of the Property: Approved Sales and Tax Filings",
+   "text": "If approved, the court may authorize a public sale (auction) or a private sale under a specific contract. Tax and legal filings: the guardian is responsible for preparing and filing all federal and state income tax returns on behalf of the ward and ensuring all tax obligations are met in a timely and accurate manner. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 58,
+   "title": "Guardians of the Property: Court Reporting Requirements",
+   "text": "Court reporting requirements: guardians of the property are required to submit periodic financial reports, including an initial inventory (a detailed list of all known assets and liabilities at the time of appointment) and annual accountings (reports showing all receipts, disbursements, and the current value of the ward's estate). These reports are subject to court review and approval, and legal assistants often assist in gathering documentation and preparing filings in accordance with local court rules. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 59,
+   "title": "Guardians of the Property: Relocation and Contact Updates",
+   "text": "Relocation and contact updates: like guardians of the person, guardians of the property must keep the court informed of their current address and phone number, as well as that of the ward, and promptly report any changes in contact information to the court, typically through their attorney. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 60,
+   "title": "Emergency Temporary Guardianships: Urgent Court Action",
+   "text": "Urgent court action for protection of a person or property: in urgent situations where there is an immediate risk to a person (the ward) or the ward's property, a court may appoint an Emergency Temporary Guardian (ETG) to act without delay. This type of guardianship is a short-term, court-authorized arrangement used to prevent imminent harm while longer-term legal proceedings are initiated or resolved. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 61,
+   "title": "Emergency Temporary Guardianships: Purpose and Scope",
+   "text": "Purpose and scope: the role of an emergency temporary guardian is strictly limited to actions that are reasonably necessary to prevent immediate harm to the ward's physical health or safety, or to prevent loss, misappropriation, or dissipation of the ward's assets or income. Note: the emergency guardian's authority is clearly defined in the court's order and cannot exceed what is outlined. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 62,
+   "title": "Emergency Temporary Guardianships: Duration",
+   "text": "Duration: emergency guardianships are temporary and last 90 days unless the court specifies otherwise. They can be extended if ongoing risk is demonstrated. If a permanent guardianship is pursued, the emergency guardianship may continue until a decision is made. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 63,
+   "title": "Emergency Temporary Guardianships: Legal Assistant's Role",
+   "text": "Legal assistant's role in emergency guardianship matters: preparing petitions for emergency appointments based on affidavits; drafting proposed orders defining the guardian's authority; tracking crucial deadlines, like the 90-day limit and hearing schedules for permanent guardianship; coordinating with third parties (banks, medical providers, social services) to recognize the guardian's limited authority. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 64,
+   "title": "Emergency Temporary Guardianships: Summary",
+   "text": "Summary: emergency guardianship is a powerful but carefully limited tool. It exists to stabilize a crisis, not to serve as a long-term solution unless justified by ongoing legal proceedings and court approval. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 65,
+   "title": "Guardianship of Incapacitated Adults",
+   "text": "Courts may appoint a guardian for an adult who, due to illness or disability, lacks the capacity to make decisions or manage property. This person is called the alleged incapacitated person (AIP). (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 66,
+   "title": "Guardianship of Incapacitated Adults: Key Points",
+   "text": "Key points: a petition is filed, and legal counsel is appointed for the AIP; medical or psychological evaluations take place; following a hearing, the court may remove specific rights (e.g., to contract, manage finances, consent to medical care); guardianship can pertain to the person, property, or both. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 67,
+   "title": "Guardianship of the Property of Minors",
+   "text": "Key points: when a minor receives money or property (e.g., through inheritance or a settlement), a guardian may be appointed to manage it until the child turns 18. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 68,
+   "title": "Guardianship of the Property of Minors: Key Points",
+   "text": "Key points: court approval is needed to spend funds if parents remain responsible; guardians must manage assets wisely and cannot use funds for personal use; guardianship concludes at 18, when assets must be transferred and final reports submitted; if the ward is incapacitated at 18, an adult guardianship petition can be filed for ongoing protection. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 69,
+   "title": "Guardian Advocates: Alternative to Full Guardianship",
+   "text": "Alternative to full guardianship for individuals with developmental disabilities: some states allow the appointment of a guardian advocate as a less restrictive alternative to full guardianship for individuals with developmental disabilities. This process does not require a legal finding of incapacity. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 70,
+   "title": "Guardian Advocates: Key Features",
+   "text": "Key features: guardian advocacy can be assigned if a person lacks capacity for certain personal or financial tasks; individuals may voluntarily request a guardian advocate; courts may appoint guardians before the individual turns 18, often at 17.5 years, to ensure continuous care. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 71,
+   "title": "Guardian Advocates: Eligibility",
+   "text": "Eligibility: must be a legal adult, of sound mind, and not a convicted felon; non-residents may qualify if related to the individual by blood, law, or adoption; attorney representation may be required if the advocacy involves more than managing government benefits. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 72,
+   "title": "Guardian Advocates: Responsibilities",
+   "text": "Responsibilities: submit initial and annual plans for medical, mental health, and social care; notify the court of any changes in residence or contact details promptly; obtain court approval before relocating out of state or to specific counties; file inventories and annual accountings if financial rights are involved. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 73,
+   "title": "Guardian Screening and Qualifications: Background Checks",
+   "text": "Background checks: all guardians must undergo initial and annual criminal background and credit checks and fingerprinting through authorized vendors. Applications must include disclosure statements, an application for appointment, and payment of investigation fees. Professional guardians often require additional screening and forms. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 74,
+   "title": "Guardian Education Requirements",
+   "text": "Most states require court-appointed guardians to complete formal training. Table of minimum training required: general guardian (adults), 8 hours; guardian of minor's property, 4 hours; guardian advocate (developmental disability), varies by state/program. Training must be completed within a few months of appointment; costs may be paid from the ward's estate, subject to court approval. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 75,
+   "title": "Reporting Requirements: Initial and Annual Plans (Guardians of the Person)",
+   "text": "Initial and annual plans (guardians of the person). The report includes the ward's location, medical and care status, and living conditions and changes. Due: 60 days after appointment, then annually. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 76,
+   "title": "Reporting Requirements: Inventories and Annual Accountings",
+   "text": "Inventories (guardians of the property): detailed asset list and estimated values, due within 60 days of appointment. Annual accountings: itemized record of all receipts and expenditures, required each year, and must be maintained for at least 3 years. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 77,
+   "title": "Reporting Requirements: Inventories, Accountings and Final Reports",
+   "text": "Inventories (guardians of the property): detailed asset list and estimated values, due within 60 days of appointment. Annual accountings: itemized record of all receipts and expenditures, required each year, maintained for at least 3 years. Final reports: filed when the guardianship ends or a guardian is replaced. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 78,
+   "title": "Tax and Legal Filings",
+   "text": "Guardians of property are responsible for state and federal tax returns for the ward. Failure to file may result in personal liability or penalties. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 79,
+   "title": "Tax and Legal Filings: Guardian Fees",
+   "text": "Guardian fees: the guardian must petition the court for approval. Fees must be reasonable, well-documented, and related to guardianship duties only (not personal/familial roles). Out-of-pocket expenses (e.g., travel, postage) may be reimbursed. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 80,
+   "title": "Guardian Investigations",
+   "text": "All guardians must undergo background and credit checks (initial plus annual), fingerprinting through an approved vendor, and submit application forms and pay required fees. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 81,
+   "title": "Guardian Investigations: Taxes, Fees and Compensation",
+   "text": "Taxes: guardians of the property must file all tax returns on behalf of the ward; penalties for failure may apply. Fees and compensation: court approval is required for all payments to guardians or attorneys; only reasonable, necessary expenses are reimbursed; fee petitions must be itemized and submitted regularly; noncompliance can result in loss of fees or court sanctions. (Shown beside a photo of a young girl holding a teddy bear.)"
+  },
+  {
+   "n": 82,
+   "title": "Wills: Witnessing and Notarization",
+   "text": "In most states, the validity of a will requires the presence of two disinterested witnesses who attest to the testator's signature and capacity, ensuring the document was executed voluntarily and without undue influence. Note: witnesses should not be blood relatives; in some firms, licensed paralegals may serve as both witnesses and notaries. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 83,
+   "title": "Wills: Notarization and Holographic Wills",
+   "text": "Notarization isn't required for a will but is often used for a self-proving affidavit, simplifying probate by removing the need for witness appearances. Some states, like California, Texas, and Arizona, accept holographic wills, which are handwritten and signed by the testator without witnesses. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 84,
+   "title": "Wills: Electronic Wills",
+   "text": "Some states, such as Florida, Arizona, Indiana, Utah, and Colorado, have adopted electronic wills, permitting their execution under specific protocols to verify the testator's identity and intent. These changes show a shift in legal practices to merge traditional formalities with modern conveniences. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 85,
+   "title": "Trusts: Witnessing and Notarization",
+   "text": "Trusts offer more flexible witnessing and notarization requirements compared to wills. Most states don't require witnesses for a trust to be valid; the settlor's intent and signature are crucial. Since trusts are private agreements between the settlor and trustees, formalities like multiple witnesses are generally not legally required. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 86,
+   "title": "Trusts: Why Notarize the Settlor's Signature",
+   "text": "Notarization of the settlor's signature on trust documents is highly recommended and often required by financial institutions, title companies, and government agencies. It confirms the settlor's identity and voluntary signature, reducing the risk of future legal challenges to the trust's validity or the settlor's capacity. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 87,
+   "title": "Trusts: Notarization as Best Practice",
+   "text": "Notarization, while not mandatory for trusts in every state, is regarded as a best practice for irrevocable and real estate trusts with significant assets. The process involves the settlor signing the trust document before a notary public, who certifies the signature's authenticity with their seal. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 88,
+   "title": "Trusts: Additional Formalities",
+   "text": "In certain states or for specific trusts, additional formalities may be required, such as recording or certifications for trusts involving real property. However, notarization is typically enough to validate revocable living trusts. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 89,
+   "title": "Trusts: Summary on Witnessing and Notarization",
+   "text": "Trusts generally don't need multiple witnesses like wills, but notarization is crucial for their enforceability by third parties. This flexibility aligns with their nature as private contracts, although notarization is advised to reduce disputes and aid in asset management. (Shown beside a photo of an attorney meeting with an older couple.)"
+  },
+  {
+   "n": 90,
+   "title": "How to Draft: Legal VA Dos and Don'ts",
+   "text": "Dos: 1. use attorney-approved templates; 2. input factual client data into drafts; 3. flag inconsistencies or missing information. Don'ts: 1. give legal advice; 2. interpret laws or customize terms without attorney review. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 91,
+   "title": "How to Draft: General Drafting Step by Step (1-3)",
+   "text": "General drafting, step by step. 1. Select the appropriate document type: will vs. trust; powers of attorney; ancillary documents (HIPAA, living will, certification of trust). 2. Client intake summary review: confirm client goals, family structure, asset list, and state of domicile. 3. Attorney instructions: determine the type of plan (will-based vs. trust-based). (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 92,
+   "title": "How to Draft: General Drafting Step by Step (4-6)",
+   "text": "4. Attorney instructions: determine the type of plan (will-based vs. trust-based). 5. Template selection: choose the correct state/jurisdictional version. 6. Drafting and formatting: populate names, dates, and provisions accurately; maintain standard formatting (fonts, spacing, pagination). (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 93,
+   "title": "How to Draft: General Drafting Step by Step (7-9)",
+   "text": "7. Internal review: cross-check with the intake, attorney notes, and checklist. 8. Attorney review. 9. Finalization for signing. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 94,
+   "title": "How to Draft: Last Will and Testament (Multi-State Notes), Template Structure",
+   "text": "Template structure: 1. title, 'Last Will and Testament of [Name]'; 2. declaration; 3. family background; 4. executor nomination; 5. specific bequests; 6. residuary clause; 7. guardianship (if applicable); 8. self-proving affidavit (optional but required in FL, TX); 9. execution and witnesses. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 95,
+   "title": "How to Draft: Last Will and Testament (Multi-State Notes), Sample",
+   "text": "Sample: 'I, Sarah T. Miles, residing in Dallas County, Texas, declare this to be my Last Will and Testament. I revoke all prior wills and codicils.' State notes: CA, two witnesses present at the same time; FL/TX/IL/NY, may include a self-proving affidavit for probate simplification. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 96,
+   "title": "How to Draft: Revocable Living Trust, Template Structure",
+   "text": "Template structure: 1. declaration of trust; 2. trust name and date; 3. trustees and successors; 4. revocation clause; 5. dispositive provisions; 6. disability/death provisions; 7. administrative powers; 8. signature block and notarization. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 97,
+   "title": "How to Draft: Durable Power of Attorney, Template Structure",
+   "text": "Template structure: 1. principal and agent information; 2. powers granted (broad vs. limited); 3. durability statement; 4. effective date; 5. execution requirements; 6. acknowledgment/notarization (required in CA, NY, FL). Common powers: real estate, banking, insurance, tax matters. CA/NY/IL may require a statutory notice or specific execution format. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 98,
+   "title": "How to Draft: Advance Health Care Directive / Living Will, Template Structure",
+   "text": "Template structure (as listed on the slide): 1. principal and agent information; 2. powers granted (broad vs. limited); 3. durability statement; 4. effective date; 5. execution requirements; 6. acknowledgment/notarization (required in CA, NY, FL). (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 99,
+   "title": "How to Draft: Certification of Trust",
+   "text": "Key contents: 1. trust name and date; 2. grantor and trustee info; 3. powers of trustee; 4. revocability; 5. signatures and notarization. Used in lieu of the full trust for financial institutions and real estate transactions. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 100,
+   "title": "How to Draft: Review and Finalization",
+   "text": "Legal assistant checklist: all personal information correctly entered; cross-checked against the intake form; correct state law version used; witness and notary blocks included per jurisdiction; saved securely under the client file with the naming convention. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
+  },
+  {
+   "n": 101,
+   "title": "Thank You",
+   "text": "Closing slide: Legal Support Help logo and 'Thank you,' with the quote 'Curiosity is the wick in the candle of learning.' (William Arthur Ward)."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Abernathy File",
+  "role": "Estate planning legal assistant (VA) at Hollister Estate Planning Group",
+  "caseFile": {
+   "client": "Ruth M. Abernathy and Daniel J. Abernathy",
+   "matter": "Joint revocable living trust estate plan with pour-over wills, guardian nominations for minor children, powers of attorney, health care directives and trust funding",
+   "summary": "Ruth Abernathy (41), a pediatric nurse, and her husband Daniel (44), a civil engineer who travels often for work, live in Pasadena with their children Lily (9) and Owen (6). They came to Hollister Estate Planning Group on a referral from their financial advisor, Kevin Osei, after a friend's family spent two years in probate. At the design meeting on Friday, December 4, 2026, Atty. Eleanor Hollister recommended and the clients chose a joint revocable living trust (The Abernathy Family Trust), a pour-over will for each spouse nominating Ruth's sister Claire Whitfield as guardian of the children, a durable power of attorney and an advance health care directive for each spouse, and funding of their Pasadena home, a joint bank account, Daniel's brokerage account and a cabin in Flagstaff, Arizona that Ruth inherited from her father. Daniel leaves for a three-week project overseas on Saturday, December 12, so the signing is set for Friday, December 11 at 10:00 a.m. at the firm. Ruth's mother, Margaret Hale, was recently diagnosed with dementia. This week you prepare the drafts from the firm's California templates, proofread them, organize the signing and the funding paperwork, and keep the file current. You do not choose fiduciaries, beneficiaries or strategy, you do not answer legal questions, and you route every legal judgment to Atty. Hollister.",
+   "people": [
+    {
+     "name": "Ruth M. Abernathy",
+     "role": "Client",
+     "detail": "41, pediatric nurse. Main contact. 626-555-0142, ruth.abernathy@example.com. Owns the Flagstaff cabin in her sole name (inherited 2021)."
+    },
+    {
+     "name": "Daniel J. Abernathy",
+     "role": "Client (spouse)",
+     "detail": "44, civil engineer. 626-555-0143, daniel.abernathy@example.com. Travels overseas Saturday 12/12/2026 for three weeks."
+    },
+    {
+     "name": "Lily Abernathy and Owen Abernathy",
+     "role": "Minor children",
+     "detail": "Lily is 9 (spelled L-I-L-Y), Owen is 6. Beneficiaries of separate trusts held until age 25 under the design memo."
+    },
+    {
+     "name": "Claire Whitfield",
+     "role": "Ruth's sister; nominated guardian; alternate successor trustee; contingent beneficiary",
+     "detail": "38, lives in Sacramento. 916-555-0118, claire.whitfield@example.com. Driving down Friday to watch the children."
+    },
+    {
+     "name": "Neil Abernathy",
+     "role": "Daniel's brother; successor trustee; alternate executor and alternate guardian",
+     "detail": "47, CPA in Irvine. 949-555-0131. Also a contingent beneficiary."
+    },
+    {
+     "name": "Mateo Ruiz",
+     "role": "Daniel's godson; specific beneficiary",
+     "detail": "19, college student. Receives a $20,000 gift from the trust at the surviving spouse's death."
+    },
+    {
+     "name": "Margaret Hale",
+     "role": "Ruth's mother (not a client)",
+     "detail": "79, lives in Altadena. Diagnosed with dementia in the fall of 2026."
+    },
+    {
+     "name": "Kevin Osei",
+     "role": "Financial advisor, Arroyo Securities",
+     "detail": "Handles Daniel's brokerage account and Ruth's 401(k) rollover questions. 626-555-0177, kosei@example.com."
+    },
+    {
+     "name": "Tamara Reyes",
+     "role": "Branch operations, Foothill Community Bank",
+     "detail": "Handles retitling of the Abernathys' joint account. 626-555-0164, treyes@example.com."
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Residence, 1187 Rosemont Avenue, Pasadena, CA (Los Angeles County)",
+     "title": "Daniel J. Abernathy and Ruth M. Abernathy, husband and wife, as community property with right of survivorship",
+     "value": 1450000,
+     "passes": "Survivorship now; to the trust once the trust transfer deed is recorded"
+    },
+    {
+     "asset": "Joint checking and savings, Foothill Community Bank",
+     "title": "Daniel and Ruth Abernathy, joint tenants",
+     "value": 64000,
+     "passes": "Joint tenancy now; to the trust once retitled"
+    },
+    {
+     "asset": "Brokerage account, Arroyo Securities",
+     "title": "Daniel J. Abernathy, individual",
+     "value": 310000,
+     "passes": "Probate now; to the trust once retitled"
+    },
+    {
+     "asset": "Cabin, Flagstaff, Arizona (Coconino County)",
+     "title": "Ruth M. Abernathy, a married woman as her sole and separate property",
+     "value": 420000,
+     "passes": "Ancillary probate in Arizona now; to the trust once deeded (Arizona counsel prepares the deed)"
+    },
+    {
+     "asset": "401(k), Ruth's employer plan",
+     "title": "Ruth M. Abernathy; primary beneficiary Daniel, contingent 'my children'",
+     "value": 285000,
+     "passes": "Beneficiary designation (any change is Atty. Hollister's call)"
+    },
+    {
+     "asset": "Term life insurance policy on Daniel",
+     "title": "Owner and insured Daniel; primary beneficiary Ruth, contingent 'estate of the insured'",
+     "value": 1000000,
+     "passes": "Beneficiary designation (any change is Atty. Hollister's call)"
+    }
+   ],
+   "keyDates": [
+    {
+     "date": "12/04/2026",
+     "item": "Design meeting with Atty. Hollister; plan approved by the clients"
+    },
+    {
+     "date": "12/09/2026",
+     "item": "Attorney-reviewed drafts to the clients through the portal"
+    },
+    {
+     "date": "12/11/2026",
+     "item": "Signing ceremony, 10:00 a.m., Hollister Estate Planning Group, Conference Room B"
+    },
+    {
+     "date": "12/12/2026",
+     "item": "Daniel leaves for a three-week overseas project"
+    },
+    {
+     "date": "12/13/2027",
+     "item": "Annual estate plan review (to be calendared)"
+    }
+   ]
+  },
+  "activities": [
+   {
+    "id": "d4a1",
+    "title": "Monday Morning: Setting Up the Drafts",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     6,
+     8,
+     11,
+     12,
+     90,
+     91,
+     92,
+     93
+    ],
+    "clock": "Mon 12/07/2026 · 8:45 a.m.",
+    "brief": "Atty. Hollister's design memo for the Abernathy plan just landed, along with Marcus's intake summary. Set up the drafting work from the firm's California templates and get draft v1 ready for her review by the end of the day.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Design memo from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Estate Planning Legal Assistant\nCc: Marcus Bell\nDate: Mon 12/07/2026 8:31 a.m.\nSubject: Ruth Abernathy - Design Memo and Drafting Instructions\n\nThe Abernathys approved the design Friday. Please draft from our California templates:\n1. Joint revocable trust, 'The Abernathy Family Trust.' Ruth and Daniel are the initial co-trustees. Successor trustee: Neil Abernathy; alternate: Claire Whitfield.\n2. Pour-over will for each spouse. Executor: the surviving spouse, then Neil Abernathy. Guardian of the person of Lily and Owen: Claire Whitfield; alternate: Neil Abernathy.\n3. In the TRUST (not the wills): $20,000 to Mateo Ruiz at the surviving spouse's death.\n4. Residue: separate equal trusts for Lily and Owen, held until age 25. If neither child survives: Claire Whitfield and Neil Abernathy, equally.\n5. Durable power of attorney and advance health care directive for each spouse.\n6. Certification of trust; trust transfer deed for Rosemont. I am coordinating the Flagstaff deed with Arizona counsel; list the cabin on Schedule A.\n7. Signing Friday 12/11 at 10:00 a.m., here. Daniel flies out Saturday.\n\nNothing goes to the clients until I have reviewed it. Draft v1 to me by end of day.\n- EH"
+     },
+     {
+      "label": "Exhibit 2 - Client intake summary",
+      "kind": "intake",
+      "content": "CLIENT INTAKE SUMMARY - ABERNATHY (prepared by Marcus Bell, 12/02/2026)\nClients: Ruth Marie Abernathy (DOB 03/14/1985) and Daniel James Abernathy (DOB 08/22/1982), married 2014\nAddress: 1187 Rosemont Avenue, Pasadena, CA 91103. State of domicile: California\nChildren: Lily Rose Abernathy (DOB 05/02/2017); Owen James Abernathy (DOB 09/19/2020). No prior marriages, no other children.\nGoals (client's words): 'Avoid probate.' 'Make sure the kids are raised by family we trust.' 'Don't let the kids get everything at 18.'\nAssets: Rosemont residence; Foothill Community Bank joint accounts; Daniel's Arroyo Securities brokerage account; Ruth's Flagstaff, AZ cabin (inherited); Ruth's 401(k); term life policy on Daniel.\nExisting documents: none. Notes: Daniel travels for work; Ruth is the best contact (texts OK after 6 p.m.)."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Which list correctly describes the document package you set up in the Abernathy file?",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "8:31 a.m.",
+       "line": "Start with the package list so Marcus can track it. Everything on my memo, nothing extra."
+      },
+      "options": [
+       "One joint will for both spouses, a trust, and a power of attorney for Ruth only",
+       "A joint trust and one will each; the powers of attorney and health care directives can wait until after Daniel's trip",
+       "The Abernathy Family Trust, a pour-over will for each spouse, a durable power of attorney and an advance health care directive for each spouse, a certification of trust, and the Rosemont trust transfer deed (the Flagstaff deed is with Arizona counsel)",
+       "Separate trusts for Ruth and Daniel, pour-over wills, and a guardianship petition for Lily and Owen"
+      ],
+      "answer": 2,
+      "explanation": "The package follows memo items 1, 2, 5 and 6 exactly: the joint trust, a pour-over will for each spouse, a DPOA and AHCD for each, the certification of trust and the Rosemont deed. No guardianship petition is filed now: a will only nominates a guardian, and the court appoints one if both parents die. Never add or drop documents yourself; the attorney sets the package (slides 12, 91).",
+      "slideRef": 91
+     },
+     {
+      "type": "multi",
+      "prompt": "You open the firm's California pour-over will template for Ruth. Which sections must Ruth's draft contain under the memo and the template structure? Select ALL that apply.",
+      "options": [
+       "A revocation clause revoking prior wills and codicils",
+       "A guardianship provision nominating Claire Whitfield, with Neil Abernathy as alternate, as guardian of the person of Lily and Owen",
+       "A specific bequest of $20,000 to Mateo Ruiz",
+       "A residuary clause giving the rest of the estate to the trustee of The Abernathy Family Trust",
+       "A notarized self-proving affidavit",
+       "A testimonium and attestation clause with signature lines for two witnesses"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       5
+      ],
+      "explanation": "A valid will includes a revocation clause, guardianship provisions for minors, a residuary clause and a testimonium and attestation clause (slide 5). In a pour-over will, the residue goes to the trust (slide 8). The Mateo gift belongs in the trust, not the will, per memo item 3. California wills do not use a notarized self-proving affidavit: the witnesses' attestation, signed under penalty of perjury, does that job, so the slide 94 note about self-proving affidavits does not apply here.",
+      "slideRef": 5
+     },
+     {
+      "type": "order",
+      "prompt": "Put your drafting steps for the Abernathy documents in the right order.",
+      "items": [
+       "Confirm the document types from Atty. Hollister's design memo (trust-based plan)",
+       "Review the intake summary: goals, family, assets and state of domicile",
+       "Select the firm's California version of each template",
+       "Populate names, dates of birth, roles and provisions exactly as the intake and memo state them",
+       "Cross-check the drafts against the intake, the memo and the drafting checklist",
+       "Send draft v1 to Atty. Hollister for review"
+      ],
+      "explanation": "This follows the general drafting steps on slides 91-93: document type and attorney instructions, intake review, template selection, drafting and formatting, internal review, then attorney review. Finalization for signing only comes after the attorney approves.",
+      "slideRef": 91
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the first drafts using the firm's file-name rule (LASTNAME - Document Title - MM.DD.YYYY, with 'DRAFT v1'). Type the file name for the trust (title: Abernathy Family Trust) and for Ruth's will (title: Pour-Over Will of Ruth M. Abernathy), both dated today.",
+      "fields": [
+       {
+        "label": "Trust draft",
+        "re": "^abernathy - (the )?abernathy family trust,? draft v\\.?\\s?1 - 12\\.07\\.2026$",
+        "answer": "ABERNATHY - Abernathy Family Trust DRAFT v1 - 12.07.2026"
+       },
+       {
+        "label": "Ruth's will draft",
+        "re": "^abernathy - pour( - |-| )?over will (of )?ruth (m\\.? |marie )?abernathy,? draft v\\.?\\s?1 - 12\\.07\\.2026$",
+        "answer": "ABERNATHY - Pour-Over Will of Ruth M. Abernathy DRAFT v1 - 12.07.2026"
+       }
+      ],
+      "explanation": "House rule: client surname in capitals, the document title, 'DRAFT v1' for a first draft, and today's date with dots (12.07.2026). Consistent names let Marcus and Atty. Hollister find every version and avoid sending the wrong one (slide 100).",
+      "slideRef": 100
+     },
+     {
+      "type": "mc",
+      "prompt": "Ruth calls while you are drafting. What do you do?",
+      "from": {
+       "who": "Ruth Abernathy",
+       "via": "call",
+       "time": "11:20 a.m.",
+       "line": "Hi, Marcus said you're working on our papers. Daniel and I were up late second-guessing Claire as guardian because she's in Sacramento. What do most people do? Should we just switch to Neil? You must see this all the time."
+      },
+      "options": [
+       "Tell her most families pick the closest relative, so Neil makes more sense, and change the draft",
+       "Tell her the choice can't be changed now that the memo is written",
+       "Leave Claire in the draft and don't mention the call, since the signing is Friday",
+       "Tell her warmly that choosing a guardian is her and Daniel's decision with Atty. Hollister's advice, that you'll ask Atty. Hollister to call her today, and note the call and send Atty. Hollister a summary before continuing the guardianship clause"
+      ],
+      "answer": 3,
+      "explanation": "The legal assistant never picks fiduciaries or tells a client what 'most people' should do; that is advice. Changing a nomination is a client decision made with the attorney, so the question goes to Atty. Hollister right away, documented in the file, and you hold that clause until she confirms. Ignoring it risks a plan the clients no longer want (slide 90: don't give legal advice; flag inconsistencies).",
+      "slideRef": 90
+     }
+    ]
+   },
+   {
+    "id": "d4a2",
+    "title": "Tuesday: Proofing Draft v1 Before It Goes Anywhere",
+    "minutes": 10,
+    "slideRefs": [
+     14,
+     19,
+     25,
+     26,
+     93,
+     100
+    ],
+    "clock": "Tue 12/08/2026 · 9:30 a.m.",
+    "brief": "Atty. Hollister skimmed trust draft v1 last night and asked you to clean it up against her memo before she does a full review. Marcus left you an excerpt of the parts he is worried about. Find the problems, prepare draft v2, and keep the clients informed without sending anything unreviewed.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Trust draft v1 excerpt",
+      "kind": "document",
+      "content": "THE ABERNATHY FAMILY TRUST - DRAFT v1 (excerpt, with Marcus's proof marks removed)\nARTICLE 1 - DECLARATION. Daniel J. Abernathy and Ruth M. Abernathy ('Trustors') declare that they hold the property described on Schedule A in trust...\nARTICLE 3 - TRUSTEES. The Trustors are the initial co-trustees. On the death or incapacity of both Trustors, Neil Abernathy shall serve as successor trustee. If Neil Abernathy fails or ceases to serve, Neil Abernathy shall serve as successor trustee.\nARTICLE 6 - SPECIFIC GIFT. On the death of the surviving Trustor, the trustee shall distribute $20,000 to Mateo Ruiz, if he survives.\nARTICLE 7 - RESIDUE. The trustee shall divide the remaining trust estate into equal shares, one for Lilly Abernathy and one for Owen Abernathy, each held in a separate trust until the beneficiary reaches age 25.\nARTICLE 12 - SPENDTHRIFT. No beneficiary may assign or encumber any interest...\nSIGNATURE PAGE: lines for Daniel J. Abernathy and Ruth M. Abernathy as Trustors and Trustees, dated December ___, 2026. [end of document]\nSCHEDULE A: 'See attached.' [no Schedule A pages in the file]"
+     },
+     {
+      "label": "Exhibit 4 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nDate: Tue 12/08/2026 7:52 a.m.\nSubject: Ruth Abernathy - Trust Draft v1 Comments\n\nFirst pass: check names, fiduciaries and the execution pages against my memo and the intake. Redline your fixes in v2 and send it to me today. Do not send anything to the Abernathys yet.\n- EH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Compare Exhibit 3 with the design memo and intake. Which problems do you flag in the redline? Select ALL that apply.",
+      "options": [
+       "Article 3 names Neil Abernathy twice; the memo names Claire Whitfield as the alternate successor trustee",
+       "Article 6 gives Mateo Ruiz $20,000",
+       "Article 7 spells Lily's name 'Lilly'; the intake spells it Lily",
+       "Article 7 holds each child's share until age 25",
+       "The signature page has no notary acknowledgment block",
+       "Schedule A is referenced but not attached"
+      ],
+      "answer": [
+       0,
+       2,
+       4,
+       5
+      ],
+      "explanation": "These are the textbook mistakes on slide 26: a duplicated fiduciary appointment, a beneficiary name used inconsistently, a missing notarization block and a missing Schedule A. The $20,000 gift and the age-25 trusts match the memo, so they are not errors. A trust signature page needs an acknowledgment block because institutions and the recorder rely on notarized signatures (slides 21, 96).",
+      "slideRef": 26
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle the duplicate name in Article 3?",
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "9:41 a.m.",
+       "line": "That Article 3 thing is from the template's sample text. How are you fixing it?"
+      },
+      "options": [
+       "Delete the alternate sentence so only Neil is named",
+       "Call Ruth and ask who she wants as the alternate",
+       "Change the alternate to Claire Whitfield in the redline, exactly as the memo says, so Atty. Hollister sees the change when she reviews v2",
+       "Leave it; a duplicate is harmless because Neil can serve"
+      ],
+      "answer": 2,
+      "explanation": "The attorney's memo already records the clients' decision: Neil, then Claire. Making the draft match the memo, in redline so the attorney sees it, is drafting, not a legal decision (slide 25, step 5). Deleting the alternate or leaving the duplicate leaves the trust without a working backup trustee, and re-asking the client reopens a decision already made with the attorney.",
+      "slideRef": 25
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you reply?",
+      "from": {
+       "who": "Daniel Abernathy",
+       "via": "text",
+       "time": "10:05 a.m.",
+       "line": "Hey, it's Daniel. Can you just email us the trust draft tonight even if Eleanor hasn't looked at it? We want to read it before I'm slammed with trip prep. No big deal if it has typos."
+      },
+      "options": [
+       "Send draft v1 by email since he accepted the typos",
+       "Reply that drafts go to clients only after Atty. Hollister has reviewed them, that the reviewed drafts are planned for the portal on Wednesday, December 9, and that you'll tell her he'd like them as early as possible; then let her know",
+       "Send him just the pages that don't have errors",
+       "Don't reply until the drafts are ready"
+      ],
+      "answer": 1,
+      "explanation": "Sending unreviewed drafts to clients is one of the common mistakes on slide 26, and Atty. Hollister said nothing goes out before her review. A prompt, friendly reply with the real timeline keeps the client informed on logistics, and passing on his request lets the attorney decide whether to speed up her review. Silence is poor client service.",
+      "slideRef": 26
+     },
+     {
+      "type": "mc",
+      "prompt": "Schedule A has to be attached. What do you put on it?",
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "10:30 a.m.",
+       "line": "For Schedule A, just copy every asset from the intake, the 401(k) and the life policy too. Faster that way."
+      },
+      "options": [
+       "Every asset in the intake, as Marcus says",
+       "Nothing; Schedule A is filled in after the signing",
+       "Only the house, since it is the only asset needing a deed",
+       "Only the assets on Atty. Hollister's funding list (Rosemont, the Foothill joint account, the Arroyo brokerage account and the Flagstaff cabin), and you ask her to confirm, because the 401(k) and life policy pass by beneficiary designation and any change to them is her call"
+      ],
+      "answer": 3,
+      "explanation": "Schedule A lists the property being titled to the trust (slides 14, 19). Retirement accounts are not retitled into a living trust, and life insurance passes by beneficiary designation; whether to name the trust as a beneficiary is the attorney's decision (slide 14: 'list the trust if applicable'). Leaving Schedule A blank is the 'failing to attach exhibits' mistake on slide 26.",
+      "slideRef": 14
+     },
+     {
+      "type": "order",
+      "prompt": "Put the rest of today's v2 work in order.",
+      "items": [
+       "Make the fixes in redline against draft v1",
+       "Save the redline as DRAFT v2 under the naming convention",
+       "Send v2 to Atty. Hollister and note the file",
+       "After her approval, prepare the clean version",
+       "Upload the approved drafts to the client portal and email Ruth and Daniel that they are ready"
+      ],
+      "explanation": "Slide 25: redline changes for attorney review, then prepare the clean version only after approval. Saving under the naming convention keeps versions straight (slide 100), and the clients see drafts only after the attorney approves (slide 26).",
+      "slideRef": 25
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the v2 file name (title: Abernathy Family Trust, dated today) and today's client file note recording that you sent the redlined v2 to Atty. Hollister. File-note format: MM/DD/YYYY - what you did. (your initials)",
+      "fields": [
+       {
+        "label": "v2 file name",
+        "re": "^abernathy - (the )?abernathy family trust,? draft v\\.?\\s?2 - 12\\.08\\.2026$",
+        "answer": "ABERNATHY - Abernathy Family Trust DRAFT v2 - 12.08.2026"
+       },
+       {
+        "label": "File note",
+        "re": "^12/08/2026 - (?=.*(hollister|attorney|\\beh\\b))(?=.*(draft|redline|v2)).+\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/08/2026 - Sent redlined trust DRAFT v2 to Atty. Hollister for review. (va)"
+       }
+      ],
+      "explanation": "The file name follows LASTNAME - Document Title - MM.DD.YYYY with 'DRAFT v2'. The note uses the firm's format: date, what you did, and your initials in parentheses. A clear note shows who had the draft and when.",
+      "slideRef": 100
+     }
+    ]
+   },
+   {
+    "id": "d4a3",
+    "title": "Wednesday: Organizing the Signing Ceremony",
+    "minutes": 10,
+    "slideRefs": [
+     13,
+     20,
+     22,
+     23,
+     24,
+     27,
+     28,
+     31,
+     82,
+     83,
+     84
+    ],
+    "clock": "Wed 12/09/2026 · 10:15 a.m.",
+    "brief": "The clients approved the reviewed drafts, and Atty. Hollister sent her plan for Friday's 10:00 a.m. signing. Lock in the logistics, confirm with Ruth, and deal with the messages that are already coming in about who will be in the room and how Daniel will sign.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Signing plan from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nDate: Wed 12/09/2026 9:58 a.m.\nSubject: Ruth Abernathy - Signing Plan for Friday\n\nClients approved the drafts this morning. Friday plan:\n- Wills: witnesses Marcus Bell and Jordan Pak. No notary on the wills.\n- Trust, certification of trust, Rosemont deed, both DPOAs and both AHCDs: Dana notarizes. Clients bring current driver's licenses.\n- In the room: the clients, me, the witnesses, Dana and you (to run the pages). Family waits in the lobby.\n- Flag every signature and initial line. Two sets of originals, one per spouse where needed.\n- EH"
+     },
+     {
+      "label": "Exhibit 6 - Friday calendar",
+      "kind": "calendar",
+      "content": "FRIDAY 12/11/2026 - FIRM CALENDAR (excerpt)\nConference Room B ........ held 9:30 a.m.-12:30 p.m. (Abernathy signing)\nAtty. Eleanor Hollister .. 10:00 a.m.-12:00 p.m. Abernathy signing\nDana Ortiz (notary) ...... available 10:00 a.m.-12:30 p.m.\nMarcus Bell .............. available all morning\nJordan Pak (paralegal) ... available 10:00-11:30 a.m."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "What do you do with Claire's voicemail?",
+      "from": {
+       "who": "Claire Whitfield",
+       "via": "voicemail",
+       "time": "10:22 a.m.",
+       "line": "Hi, it's Claire, Ruth's sister. I'm driving down Friday to watch the kids, so I'll just sit in on the signing. And since I'll be there anyway, I can be one of the witnesses. Saves you a person! Call me back."
+      },
+      "options": [
+       "Call back, thank her, explain that Atty. Hollister has arranged the witnesses and who is in the room, without discussing the plan's contents, and tell Atty. Hollister about the request because Claire is a nominated guardian, an alternate trustee and a contingent beneficiary",
+       "Accept: any adult who understands the document can witness a California will",
+       "Accept her as a witness for the trust only, since trusts don't need witnesses anyway",
+       "Ignore the voicemail; she isn't the client"
+      ],
+      "answer": 0,
+      "explanation": "Claire is a contingent beneficiary of the plan, so using her as a witness invites a challenge: in California an interested witness does not void a will, but a gift to a subscribing witness can create a presumption of duress, fraud or undue influence unless two disinterested witnesses also sign (Prob. Code 6112). A beneficiary in the signing room is also an undue influence red flag. The attorney already chose disinterested staff witnesses and said family waits in the lobby. Return the call courteously, share no confidential terms, and tell Atty. Hollister (slides 22, 82).",
+      "slideRef": 22
+     },
+     {
+      "type": "multi",
+      "prompt": "Marcus asks you to brief Jordan, who has never witnessed a will. Which statements reflect California's requirements for the Abernathy wills? Select ALL that apply.",
+      "options": [
+       "Both witnesses must be present at the same time when each spouse signs the will or acknowledges the signature",
+       "Each witness must understand that the document is the testator's will",
+       "Dana must notarize each will for it to be valid",
+       "Under California law the witnesses may not be related to each other",
+       "Both witnesses sign the will as witnesses",
+       "A self-proving affidavit must be attached to each will"
+      ],
+      "answer": [
+       0,
+       1,
+       4
+      ],
+      "explanation": "Prob. Code 6110: the will is in writing and signed by the testator, and it is signed by at least two people who were present at the same time and witnessed the signing or the testator's acknowledgment, and who understand the document is the testator's will (slides 27, 95). California wills are not notarized and do not use a self-proving affidavit (that is a Texas and Florida practice, slides 23, 28, 94). The deck's 'not blood relatives' note is a best practice, not a California rule.",
+      "slideRef": 27
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to Daniel's email?",
+      "from": {
+       "who": "Daniel Abernathy",
+       "via": "email",
+       "time": "11:40 a.m.",
+       "line": "Bad news, I might be stuck at a site visit Friday morning. Can I sign on Zoom and have your people witness on screen? Or I can have two guys from my office witness it there and drop it in FedEx. Ruth can come in alone."
+      },
+      "options": [
+       "Agree to Zoom witnessing, since the training says remote execution is allowed under RON laws",
+       "Tell him two coworkers are fine as long as they sign the same day",
+       "Reply that you'll check with Atty. Hollister on how and when he can sign and get back to him today, then forward the email to her right away and offer her the open times on Friday's calendar",
+       "Tell him he can sign everything next month when he's back"
+      ],
+      "answer": 2,
+      "explanation": "How a will is executed is a legal judgment. California requires witnesses present at the signing and has not adopted electronic wills or remote witnessing for wills, and the notarized documents need a notary who can perform the acknowledgment in person; California's online notarization law is not yet operative, so California notaries cannot perform remote online notarizations (slides 20 and 24 overstate this). Unsupervised office witnesses are risky. Promise nothing, route it to Atty. Hollister and give her the facts (slides 28, 31).",
+      "slideRef": 24
+     },
+     {
+      "type": "order",
+      "prompt": "Atty. Hollister asks you to write the Friday run sheet. Put the ceremony in order.",
+      "items": [
+       "Confirm only the clients, Atty. Hollister, the two witnesses, Dana and you are in the room; family waits in the lobby",
+       "Atty. Hollister meets with the clients, confirms they have read the documents and that they reflect their wishes",
+       "Each spouse declares to the witnesses that the document is his or her will and signs it, with both witnesses present at the same time",
+       "Both witnesses sign the attestation clause of each will",
+       "The clients sign the trust, certification of trust, deed, DPOAs and AHCDs before Dana, who checks ID and completes the acknowledgments and her journal",
+       "You check every flagged line, then scan the originals before they leave the room"
+      ],
+      "explanation": "Clear the room first so no beneficiary is present. The attorney confirms understanding before anything is signed. The witnesses sign after watching the testator sign. The notarized documents follow with ID checks and journal entries, and a final page-by-page check catches any missed signature (slides 13, 22, 25).",
+      "slideRef": 13
+     },
+     {
+      "type": "fields",
+      "prompt": "Put the signing on the firm calendar. Format: MM/DD/YYYY - CLIENT SURNAME - event.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/11/2026 - abernathy - .*(sign|execut).*$",
+        "answer": "12/11/2026 - ABERNATHY - Signing ceremony 10:00 a.m. Conference Room B"
+       }
+      ],
+      "explanation": "House rule: date, client surname in capitals, then the event. Including the time and room helps the witnesses and Dana show up in the right place (slide 13: schedule the signing and confirm notary availability).",
+      "slideRef": 13
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the subject line of your confirmation email to Ruth. Format: Client Full Name - Topic (use Ruth's name).",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^ruth (m\\.? |marie )?abernathy - (signing|execution) (appointment|ceremony|meeting) confirmation\\.?$",
+        "answer": "Ruth Abernathy - Signing Appointment Confirmation"
+       }
+      ],
+      "explanation": "The firm's subject format is the client's full name, a dash, then the topic. The email itself covers logistics only: date, time, address, parking, IDs to bring, and that family members wait in the lobby.",
+      "slideRef": 13
+     },
+     {
+      "type": "mc",
+      "prompt": "Jordan Pak calls in sick for Friday. What do you do?",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "4:10 p.m.",
+       "line": "Jordan's out Friday. Options?"
+      },
+      "options": [
+       "Ask Claire, since she'll be in the building anyway",
+       "Go ahead with one witness and have a second witness sign on Monday",
+       "Sign as the second witness yourself without asking",
+       "Reply with who is free Friday morning on the calendar and is not involved in the plan (for example Dana, who is not notarizing the wills), and let her choose"
+      ],
+      "answer": 3,
+      "explanation": "The attorney chooses the witnesses. Both witnesses must be present at the same time, so a later signature does not work, and Claire is an interested party. A notary may serve as a will witness because the wills are not notarized, but the choice is the attorney's. You do not witness for a client you drafted for unless she says so.",
+      "slideRef": 22
+     }
+    ]
+   },
+   {
+    "id": "d4a4",
+    "title": "Thursday: Building the Funding Package",
+    "minutes": 10,
+    "slideRefs": [
+     7,
+     11,
+     14,
+     16,
+     21,
+     99
+    ],
+    "clock": "Thu 12/10/2026 · 1:30 p.m.",
+    "brief": "A trust only avoids probate if it is funded. Atty. Hollister wants the funding paperwork ready to sign tomorrow, and the bank and the financial advisor are already calling. Work from the funding worksheet, answer the institutions, and run the numbers she needs for her letter to the clients.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Funding worksheet",
+      "kind": "table",
+      "content": "ABERNATHY - FUNDING WORKSHEET (from Atty. Hollister's instructions, 12/10/2026)\nAsset | Current title | Value | Funding step\nRosemont residence, Pasadena | Daniel & Ruth, CP w/ right of survivorship | $1,450,000 | Trust transfer deed, sign 12/11, record with L.A. County Recorder\nFoothill Community Bank joint accts | Daniel & Ruth, joint tenants | $64,000 | Certification of trust + bank's retitling form\nArroyo Securities brokerage | Daniel, individual | $310,000 | Letter of instruction + certification of trust\nFlagstaff, AZ cabin | Ruth, sole and separate | $420,000 | Deed by Arizona counsel; record in Coconino County, AZ\nRuth's 401(k) | Ruth; bene: Daniel / 'my children' | $285,000 | DO NOT RETITLE. Beneficiary forms to EH for decision\nTerm life on Daniel | Daniel; bene: Ruth / 'estate of insured' | $1,000,000 | Beneficiary form to EH for decision"
+     },
+     {
+      "label": "Exhibit 8 - Email from Foothill Community Bank",
+      "kind": "email",
+      "content": "From: Tamara Reyes, Foothill Community Bank\nDate: Thu 12/10/2026 12:48 p.m.\nSubject: Abernathy - Retitling to Trust\n\nHello, to retitle the Abernathys' joint accounts into their trust, please send a complete copy of the trust agreement, all pages, by fax or email. Thank you, Tamara"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How do you answer Tamara's request (Exhibit 8)?",
+      "from": {
+       "who": "Tamara Reyes, Foothill Community Bank",
+       "via": "email",
+       "time": "12:48 p.m.",
+       "line": "Please send a complete copy of the trust agreement, all pages."
+      },
+      "options": [
+       "Email her the full trust agreement today so the account is ready",
+       "Tell her the trust is confidential and the bank can't retitle anything",
+       "Ask Ruth to bring the full trust to the branch after signing",
+       "Reply that the trustees will sign a certification of trust tomorrow, and that you will send it with the retitling form once Atty. Hollister approves; tell Atty. Hollister the bank asked for the full trust"
+      ],
+      "answer": 3,
+      "explanation": "A certification of trust is used in place of the full trust with financial institutions (slides 16, 99), and California lets trustees give one instead of the whole agreement (Prob. Code 18100.5). The trust isn't signed yet, so nothing goes out until it is executed and the attorney approves; she decides how to handle any bank demand for more.",
+      "slideRef": 99
+     },
+     {
+      "type": "multi",
+      "prompt": "Which funding actions match the worksheet and the training? Select ALL that apply.",
+      "options": [
+       "Prepare the Rosemont trust transfer deed with a notary acknowledgment, for recording with the Los Angeles County Recorder after signing",
+       "Draft the Arroyo Securities letter of instruction to retitle the brokerage account to Ruth and Daniel as trustees",
+       "Prepare a form retitling Ruth's 401(k) into the name of the trust",
+       "Send Ruth's 401(k) and Daniel's life insurance beneficiary forms to Atty. Hollister so she can decide whether any change is needed",
+       "Record the Flagstaff deed with the Los Angeles County Recorder along with the Rosemont deed",
+       "Add each asset to Schedule A, then update the funding status once each institution or recorder confirms"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       5
+      ],
+      "explanation": "Slide 14: prepare trust transfer deeds and coordinate with the recorder, give retitling instructions to banks and brokerages, make sure beneficiary designations list the trust 'if applicable' (the attorney decides), and keep Schedule A accurate. A 401(k) is never retitled to a living trust; that would be treated as a distribution. Arizona real estate is recorded in the Arizona county where it sits, and Arizona counsel is handling that deed.",
+      "slideRef": 14
+     },
+     {
+      "type": "number",
+      "prompt": "Atty. Hollister wants the total value of the assets going on Schedule A for her cover letter. Using Exhibit 7, what is the total value of the assets to be titled to the trust? (to the dollar)",
+      "answer": 2244000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Schedule A holds the four assets being retitled: Rosemont $1,450,000 + Foothill accounts $64,000 + Arroyo brokerage $310,000 + Flagstaff cabin $420,000 = $2,244,000. The 401(k) ($285,000) and life insurance ($1,000,000) pass by beneficiary designation and are not on Schedule A.",
+      "slideRef": 14
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you tell Kevin?",
+      "from": {
+       "who": "Kevin Osei, Arroyo Securities",
+       "via": "call",
+       "time": "2:05 p.m.",
+       "line": "Kevin here. While I've got you, should Ruth make the trust or Daniel the 401(k) beneficiary? Just tell me which box to check and I'll overnight the form for Friday."
+      },
+      "options": [
+       "Tell him to name the trust as primary beneficiary, because everything should go into the trust",
+       "Tell him beneficiary choices are for Ruth to make with Atty. Hollister's advice, that the forms are with Atty. Hollister now, and offer to set up a call between them; then let her know he called",
+       "Tell him to leave the form as is because changes are never needed",
+       "Tell him to name the children directly as primary beneficiaries"
+      ],
+      "answer": 1,
+      "explanation": "Who should be a retirement account beneficiary is a legal and tax judgment for the attorney and the client. The legal assistant does not pick a box, even for a professional. Route it, offer to connect him with the attorney, and keep a note. Naming minors directly is also something only the attorney should weigh, since minors cannot take the money outright.",
+      "slideRef": 14
+     },
+     {
+      "type": "number",
+      "prompt": "Atty. Hollister writes: 'Ruth asked what probate could cost if they never fund the trust. For my letter, compute the California statutory executor's fee (Prob. Code 10810) on a gross California probate estate of $1,760,000 (Rosemont plus the brokerage account). Leave out the Arizona cabin; it would need a separate ancillary probate in Arizona.' What is the fee? (to the dollar)",
+      "answer": 30600,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "4% of the first $100,000 = $4,000; 3% of the next $100,000 = $3,000; 2% of the next $800,000 = $16,000; 1% of the remaining $760,000 = $7,600. Total $30,600. The attorney's statutory fee is computed the same way, so total statutory fees would be about double. The Arizona cabin would add an ancillary probate in Arizona, which a funded trust avoids (slides 7, 11).",
+      "slideRef": 11
+     },
+     {
+      "type": "mc",
+      "prompt": "For your funding memo to the file, which statement about the Flagstaff cabin is accurate?",
+      "options": [
+       "Arizona property is never part of any probate because the clients live in California",
+       "If the cabin stays in Ruth's name, the pour-over will moves it to the trust without any probate",
+       "If the cabin is not deeded to the trust, it could need an ancillary probate in Arizona; deeding it to the trust avoids that",
+       "The cabin must be sold before the trust can be signed"
+      ],
+      "answer": 2,
+      "explanation": "Real property is administered where it sits, so an out-of-state property left outside the trust can need an ancillary probate (slide 7). A pour-over will does not avoid probate for assets outside the trust (slide 11), which is why the legal assistant checks titling so the plan relies on the pour-over as little as possible.",
+      "slideRef": 7
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the two funding drafts using the firm's file-name rule with 'DRAFT v1' and today's date. Titles: Trust Transfer Deed (Rosemont) and Certification of Trust.",
+      "fields": [
+       {
+        "label": "Deed draft",
+        "re": "^abernathy - trust transfer deed( \\(?rosemont\\)?)?,? draft v\\.?\\s?1 - 12\\.10\\.2026$",
+        "answer": "ABERNATHY - Trust Transfer Deed DRAFT v1 - 12.10.2026"
+       },
+       {
+        "label": "Certification draft",
+        "re": "^abernathy - certific(ation|ate) of trust,? draft v\\.?\\s?1 - 12\\.10\\.2026$",
+        "answer": "ABERNATHY - Certification of Trust DRAFT v1 - 12.10.2026"
+       }
+      ],
+      "explanation": "Same rule as every draft: SURNAME - Document Title DRAFT vN - MM.DD.YYYY. Once signed, the names change to EXECUTED with the signing date.",
+      "slideRef": 100
+     }
+    ]
+   },
+   {
+    "id": "d4a5",
+    "title": "Friday Afternoon: After the Signing",
+    "minutes": 10,
+    "slideRefs": [
+     15,
+     16,
+     17,
+     40,
+     52,
+     55,
+     56,
+     58,
+     65,
+     66,
+     100
+    ],
+    "clock": "Fri 12/11/2026 · 2:30 p.m.",
+    "brief": "The signing went smoothly and Daniel made it in person. Now the originals need to be finished and the funding started. Then Ruth calls about her mother, and Claire emails asking for a copy of the will. Handle the follow-up and keep the file accurate.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Execution checklist",
+      "kind": "note",
+      "content": "EXECUTION CHECKLIST - ABERNATHY - 12/11/2026 (Marcus Bell)\n[x] Pour-over wills (Ruth, Daniel) - signed; witnesses Marcus Bell and Dana Ortiz (EH approved Dana)\n[x] Abernathy Family Trust - signed; acknowledged by Dana Ortiz; Schedule A attached\n[x] Certification of trust - signed; acknowledged\n[x] Rosemont trust transfer deed - signed; acknowledged\n[x] DPOAs and AHCDs (both spouses) - signed; acknowledged\n[ ] Scan executed originals; save as EXECUTED\n[ ] Deliver deed for recording; send funding letters\nDaniel made it in at 9:50. Signing ended 11:35 a.m."
+     },
+     {
+      "label": "Exhibit 10 - Call note",
+      "kind": "call",
+      "content": "2:12 p.m. Ruth Abernathy, re her mother Margaret Hale (79, Altadena). Dementia diagnosis in the fall. Some days doesn't know the year. Ruth says her brother Paul is 'pressuring Mom to sign things' and Mom's bank called about two large withdrawals."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "What do you do?",
+      "from": {
+       "who": "Ruth Abernathy",
+       "via": "call",
+       "time": "2:12 p.m.",
+       "line": "Thank you for today. One more thing, and it's urgent. Can you print one of those power of attorney forms naming me and have Dana notarize it at Mom's house tomorrow morning? Before my brother gets her to sign something worse."
+      },
+      "options": [
+       "Tell her you can't arrange that, that Atty. Hollister needs to talk with her first because whether her mother can sign is a legal question, and get Atty. Hollister on it today, with your call note and the facts about the bank withdrawals",
+       "Print the firm's DPOA template and book Dana for Saturday",
+       "Tell her that with dementia her mother can't sign anything, so she should file for guardianship",
+       "Send her a blank statutory form and let her handle the notary"
+      ],
+      "answer": 0,
+      "explanation": "This is a capacity and undue influence red flag: a diagnosed dementia, a family member pushing documents and unusual withdrawals. Margaret isn't a client, and whether she has capacity, and what protects her, are legal judgments. Don't prepare documents or arrange a notary, and don't tell Ruth what her mother can or cannot sign. Escalate the same day so the attorney can act quickly if there is risk to Margaret's assets (slides 60, 61).",
+      "slideRef": 61
+     },
+     {
+      "type": "mc",
+      "prompt": "What matter type do you enter for the new consultation file?",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "3:05 p.m.",
+       "line": "I'll call Ruth at 4. Open a consult file for Margaret Hale's situation. If she can't sign a POA, the court route for an adult in California is the one to note as the likely matter type."
+      },
+      "options": [
+       "Guardianship of the person, as for a minor",
+       "Guardian advocacy",
+       "Emergency temporary guardianship, which lasts 90 days",
+       "Conservatorship (of the person and/or estate)"
+      ],
+      "answer": 3,
+      "explanation": "The slides describe adult 'guardianship' and an alleged incapacitated person in general U.S. terms (slides 65, 66). In California, guardianship is for minors; an adult who cannot manage personal or financial affairs is protected through a conservatorship (Prob. Code 1800 and following), and urgent cases can use a temporary conservatorship. Guardian advocacy and the 90-day emergency term are Florida concepts. The attorney decides what to file.",
+      "slideRef": 65
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to Claire?",
+      "from": {
+       "who": "Claire Whitfield",
+       "via": "email",
+       "time": "3:20 p.m.",
+       "line": "Congrats on getting it done! Since I'm the guardian, can you email me a copy of Ruth's will and tell me what's in the kids' trusts? I want to be prepared."
+      },
+      "options": [
+       "Send the will, since she's named in it",
+       "Send only the guardianship page",
+       "Reply kindly that the firm can share the clients' documents only with Ruth and Daniel's permission, and that they can share copies with her; let Atty. Hollister and Ruth know she asked",
+       "Tell her the guardian has no rights until the court appoints her, so there is nothing to send"
+      ],
+      "answer": 2,
+      "explanation": "The plan is confidential client information. Being named as a fiduciary does not give Claire a right to see it while the clients are alive, and the clients decide what to share. Answer politely without confirming any terms, and tell the attorney and the client. Explaining what a nomination legally means is the attorney's job (slides 37, 41).",
+      "slideRef": 41
+     },
+     {
+      "type": "multi",
+      "prompt": "Atty. Hollister is preparing for a client question about what would happen if the children inherited money outside the trust and a court appointed a guardian of the estate. Which duties does the training list for a guardian of the property? Select ALL that apply.",
+      "options": [
+       "Collect, preserve and protect all of the ward's assets",
+       "Use the ward's funds for the guardian's own household when money is tight",
+       "Title accounts in a fiduciary capacity, such as 'Claire Whitfield, as Guardian of the Estate of Lily Abernathy'",
+       "Sell the ward's real property without court approval if the price is fair",
+       "Get court approval, by petition with notice, before selling, mortgaging or transferring the ward's property",
+       "File an inventory and periodic accountings for court review"
+      ],
+      "answer": [
+       0,
+       2,
+       4,
+       5
+      ],
+      "explanation": "Slides 52-58: collect and protect the assets, use them only for the ward, title them in a fiduciary capacity without commingling, get court approval for sales and transfers, and file an inventory and accountings. In California the inventory and appraisal is generally due within 90 days of appointment (the slides' 60-day figure follows another state), and the attorney confirms deadlines. A funded trust for the children avoids this court-supervised process.",
+      "slideRef": 55
+     },
+     {
+      "type": "order",
+      "prompt": "Put the post-signing work in order.",
+      "items": [
+       "Check every flagged signature, initial and notary certificate against the checklist",
+       "Scan the executed originals and save them under the naming convention with 'EXECUTED'",
+       "Store the originals as Atty. Hollister directs and send the clients conformed copies",
+       "Deliver the Rosemont deed for recording and send the certification of trust and letters to Foothill and Arroyo",
+       "Update Schedule A's funding status as each recorder or institution confirms",
+       "Calendar the annual review"
+      ],
+      "explanation": "Confirm the originals are complete before anything leaves, then preserve them (slide 15: secure originals and provide copies). Funding follows the signing (slide 14), Schedule A is updated only when transfers are confirmed, and periodic reviews keep the plan current after births, marriages, divorces or new property (slide 15).",
+      "slideRef": 15
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the file name for the executed trust (title: Abernathy Family Trust, signed today) and the calendar entry for the annual review Atty. Hollister wants on Monday, December 13, 2027. Formats: LASTNAME - Document Title - MM.DD.YYYY (with EXECUTED); MM/DD/YYYY - CLIENT SURNAME - event.",
+      "fields": [
+       {
+        "label": "Executed file name",
+        "re": "^abernathy - (the )?abernathy family trust,? executed - 12\\.11\\.2026$",
+        "answer": "ABERNATHY - Abernathy Family Trust EXECUTED - 12.11.2026"
+       },
+       {
+        "label": "Calendar entry",
+        "re": "^12/13/2027 - abernathy - .*(review).*$",
+        "answer": "12/13/2027 - ABERNATHY - Annual estate plan review"
+       }
+      ],
+      "explanation": "Executed originals use 'EXECUTED' and the signing date. The review reminder follows the calendar format and supports the periodic review on slide 15.",
+      "slideRef": 15
+     },
+     {
+      "type": "number",
+      "prompt": "For Atty. Hollister's plan summary, use her illustration: both spouses have died, the Schedule A assets total $2,244,000, the $1,000,000 life insurance is paid to the trust (Daniel signed the contingent beneficiary change today on her advice), the trust pays the $20,000 gift to Mateo Ruiz, and the rest is split equally between Lily's and Owen's trusts. Ignore debts, expenses and the 401(k). How much funds each child's trust? (to the dollar)",
+      "answer": 1612000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "$2,244,000 + $1,000,000 = $3,244,000; less the $20,000 specific gift = $3,224,000 residue; divided equally = $1,612,000 for each child's trust, held until age 25 under Article 7. This is arithmetic on the attorney's own illustration, not advice.",
+      "slideRef": 19
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Proofreading a client's will draft at Hollister Estate Planning Group, you notice it makes three specific gifts but says nothing about who receives everything else. Which component is missing?",
+   "options": [
+    "The revocation clause",
+    "The declaration clause",
+    "The residuary clause",
+    "The testimonium clause"
+   ],
+   "answer": 2,
+   "explanation": "The residuary clause disposes of the remainder of the estate after specific bequests (slide 5). Without it, part of the estate could pass by intestacy. Flag the gap for Atty. Hollister; don't write the clause's terms yourself.",
+   "slideRef": 5
+  },
+  {
+   "q": "A client asks Marcus why her trust-based plan also includes a will. Which statement about a pour-over will is accurate?",
+   "options": [
+    "It sends assets left outside the trust into the trust at death, but those assets still go through probate",
+    "It avoids probate for every asset the client owns",
+    "It replaces the need to fund the trust",
+    "It takes effect as soon as it is signed"
+   ],
+   "answer": 0,
+   "explanation": "A pour-over will is a safety net: assets not titled in the trust pass to it through probate and are then distributed under the trust's terms (slides 8-11). It works best with full funding during life.",
+   "slideRef": 11
+  },
+  {
+   "q": "A Pasadena client owns a vacation home in Oregon. According to the training, which arrangement avoids an ancillary probate in Oregon?",
+   "options": [
+    "Naming an Oregon resident as executor",
+    "Mentioning the Oregon home in the pour-over will",
+    "Holding the home in joint tenancy with a cousin, regardless of advice",
+    "Deeding the home to the client's funded revocable trust, as the attorney directs"
+   ],
+   "answer": 3,
+   "explanation": "The will-vs-trust chart lists owning property in multiple states as a reason to use a trust, because a funded trust avoids ancillary probate (slide 7). A pour-over will still requires probate where the property sits. The attorney decides how to title the property.",
+   "slideRef": 7
+  },
+  {
+   "q": "In a will, who administers the estate through probate?",
+   "options": [
+    "The guardian",
+    "The executor (personal representative)",
+    "The residuary beneficiary",
+    "The attesting witnesses"
+   ],
+   "answer": 1,
+   "explanation": "Slide 6: the executor, also called the personal representative, administers the estate through probate. The guardian cares for minor children; witnesses attest to the signing.",
+   "slideRef": 6
+  },
+  {
+   "q": "Atty. Hollister asks you to fund a client's Pasadena home into the new trust. What do you prepare?",
+   "options": [
+    "A letter of instruction to the client's bank",
+    "A beneficiary designation form",
+    "A trust transfer deed, acknowledged before a notary and recorded with the Los Angeles County Recorder",
+    "An amendment to the pour-over will"
+   ],
+   "answer": 2,
+   "explanation": "Real property is funded by a deed into the trust, coordinated with the title company or recorder's office (slide 14). A deed must be notarized (acknowledged) to be recorded (slides 21, 23).",
+   "slideRef": 14
+  },
+  {
+   "q": "A successor trustee has stepped in after the trustor's stroke, and the bank wants proof of her authority without reading the whole trust. What do you prepare for the attorney's review?",
+   "options": [
+    "A new trust agreement",
+    "A certification of trust",
+    "A durable power of attorney",
+    "Letters of Guardianship"
+   ],
+   "answer": 1,
+   "explanation": "Slide 16: prepare a certification of trust for financial institutions to confirm trustee authority. It is used instead of the full trust (slide 99) and, in California, is authorized by Prob. Code 18100.5.",
+   "slideRef": 16
+  },
+  {
+   "q": "Which revocable trust clause defines how incapacity is determined and how the successor trustee steps in?",
+   "options": [
+    "The spendthrift provision",
+    "The revocability clause",
+    "The trust funding clause",
+    "The incapacity clause"
+   ],
+   "answer": 3,
+   "explanation": "Slide 19 lists the incapacity clause as the provision that defines how incapacity is determined and how the successor trustee steps in.",
+   "slideRef": 19
+  },
+  {
+   "q": "At a will signing, the client's son, who inherits half the estate, offers to act as a witness. Which statement is correct under California law, and what do you do?",
+   "options": [
+    "The will isn't automatically void, but a gift to a witness can raise a presumption of undue influence unless two disinterested witnesses also sign; tell Atty. Hollister and let her choose the witnesses",
+    "The will is automatically void, so tell the son he can't be in the building",
+    "There's no issue in California, so let him sign",
+    "Let him sign and add a notary block to fix any problem"
+   ],
+   "answer": 0,
+   "explanation": "The deck says witnesses 'must be disinterested' (slide 22). California's actual rule (Prob. Code 6112) is that an interested witness does not invalidate the will, but it can create a rebuttable presumption that the gift was obtained by duress, menace, fraud or undue influence. The attorney chooses witnesses, and firms use disinterested witnesses to avoid the issue.",
+   "slideRef": 22
+  },
+  {
+   "q": "Which statement about notarization at a California estate plan signing is correct?",
+   "options": [
+    "The will must be notarized to be valid",
+    "A California will needs a notarized self-proving affidavit",
+    "The will is valid without a notary, while the trust transfer deed must be acknowledged before a notary to be recorded",
+    "Trusts are invalid unless notarized"
+   ],
+   "answer": 2,
+   "explanation": "Notarization isn't required for a will (slides 23, 83). California wills use the witnesses' attestation, not a self-proving affidavit. Deeds need a notarial acknowledgment to be recorded, and notarizing trust signatures is standard practice because third parties rely on it (slides 86, 89).",
+   "slideRef": 23
+  },
+  {
+   "q": "A client's daughter calls: her late father left a handwritten, signed page leaving his coin collection to her, with no witnesses. What should you do?",
+   "options": [
+    "Tell her it is invalid because it has no witnesses",
+    "Tell her it is valid and she can take the coins",
+    "Tell her to get it notarized now",
+    "Ask her to keep the original safe, take her contact details, and route the question to Atty. Hollister"
+   ],
+   "answer": 3,
+   "explanation": "California recognizes holographic wills if the signature and material provisions are in the testator's handwriting (Prob. Code 6111; slides 27, 83). Whether this page qualifies is a legal question for the attorney. Protect the original and escalate; don't give an opinion either way.",
+   "slideRef": 83
+  },
+  {
+   "q": "Under the training's list of common drafting mistakes, which is a mistake?",
+   "options": [
+    "Attaching Schedule A to the trust",
+    "Emailing a client a draft before the attorney has reviewed it",
+    "Using the same spelling of each beneficiary's name throughout",
+    "Including a notarization block on the trust signature page"
+   ],
+   "answer": 1,
+   "explanation": "Slide 26: sending unreviewed drafts to clients is a common mistake, along with missing or duplicated fiduciaries, inconsistent names, missing notary blocks and missing exhibits.",
+   "slideRef": 26
+  },
+  {
+   "q": "A client wants to sign his will by DocuSign from home next week. What do you do?",
+   "options": [
+    "Tell him you'll pass the request to Atty. Hollister, and route it with the details; California has not adopted electronic wills",
+    "Send the DocuSign link, since many states accept e-wills",
+    "Book a remote online notary for the will",
+    "Tell him wills can't be signed outside the office"
+   ],
+   "answer": 0,
+   "explanation": "Slides 31 and 84 list states with electronic wills (such as Nevada, Florida, Arizona, Indiana, Utah, Colorado). California is not one of them; its wills need two witnesses present at the same time. How and where to execute is the attorney's decision.",
+   "slideRef": 84
+  },
+  {
+   "q": "A grandmother asks the firm to make her the guardian of her granddaughter, whose parents are alive, involved and opposed. According to the training, what is generally true?",
+   "options": [
+    "The court will appoint her if she files first",
+    "A guardian can be appointed by private agreement with the child",
+    "Courts generally do not appoint a guardian for a minor with living parents unless the parents consent or are unfit, unwilling or unavailable; the attorney will evaluate",
+    "Guardianship of the person is the same as custody, so family court handles it automatically"
+   ],
+   "answer": 2,
+   "explanation": "Slide 40: guardianship of a minor's person differs from custody, and courts typically cannot appoint a guardian over a minor with living parents unless they consent or are found unfit, unwilling or unavailable. Evaluating her case is the attorney's job.",
+   "slideRef": 40
+  },
+  {
+   "q": "The slides describe court-appointed 'guardians' for incapacitated adults. In California, what is the protective proceeding for an adult who can no longer manage personal or financial affairs?",
+   "options": [
+    "Guardianship of the person",
+    "Guardian advocacy",
+    "Emergency temporary guardianship",
+    "Conservatorship"
+   ],
+   "answer": 3,
+   "explanation": "California uses guardianship for minors (Prob. Code 1500 and following) and conservatorship for adults (Prob. Code 1800 and following). Slides 65-66 use the generic 'guardianship' and 'alleged incapacitated person' terms.",
+   "slideRef": 65
+  },
+  {
+   "q": "You are helping a guardian of the estate open an account for the minor ward. Which title follows the training?",
+   "options": [
+    "In the guardian's own name, to keep it simple",
+    "'Jane Doe, as Guardian of the Estate of John Smith'",
+    "Jointly in the guardian's and the ward's names",
+    "In the name of the guardian's household account, with a note in the file"
+   ],
+   "answer": 1,
+   "explanation": "Slide 55: property must be titled in a fiduciary capacity, kept separate from the guardian's property and reported under the ward's Social Security number. Commingling is never allowed.",
+   "slideRef": 55
+  },
+  {
+   "q": "A guardian of the estate wants to sell the ward's inherited condo. What is required?",
+   "options": [
+    "Court approval through a petition with notice to interested parties",
+    "Only the guardian's signature, since letters have issued",
+    "The ward's written consent",
+    "Approval from the ward's nearest relative"
+   ],
+   "answer": 0,
+   "explanation": "Slide 56: a guardian needs court approval to sell, transfer, mortgage or dispose of the ward's property, by petition with notice. If approved, the court may authorize a public or private sale (slide 57).",
+   "slideRef": 56
+  },
+  {
+   "q": "An emergency temporary guardian wants to move the ward's investments into a new long-term portfolio. What limits her authority?",
+   "options": [
+    "Nothing; temporary guardians have full powers",
+    "The ward's preferences only",
+    "The court's order, which limits her to actions reasonably necessary to prevent immediate harm or loss",
+    "The bank's internal rules"
+   ],
+   "answer": 2,
+   "explanation": "Slide 61: an emergency temporary guardian's role is limited to actions reasonably necessary to prevent immediate harm or loss of assets, and her authority cannot exceed the court's order. Long-term changes wait for the full proceeding.",
+   "slideRef": 61
+  },
+  {
+   "q": "Atty. Hollister was just appointed counsel for a new guardian of a minor's estate. What is your role with the inventory and accountings?",
+   "options": [
+    "Decide which assets the court needs to see",
+    "Sign the inventory for the guardian",
+    "File the accountings whenever the guardian has time",
+    "Gather documentation, draft the filings for attorney review, and calendar each deadline the attorney confirms under California rules"
+   ],
+   "answer": 3,
+   "explanation": "Slides 58 and 76-77 describe inventories and accountings that legal assistants help prepare. The deck's 60-day figure follows another state; in California the guardian's inventory and appraisal is generally due within 90 days of appointment, so you calendar the deadlines the attorney confirms.",
+   "slideRef": 58
+  },
+  {
+   "q": "Which is on the training's DON'T list for a legal VA drafting estate planning documents?",
+   "options": [
+    "Using attorney-approved templates",
+    "Customizing terms without attorney review",
+    "Flagging inconsistencies or missing information",
+    "Entering factual client data into drafts"
+   ],
+   "answer": 1,
+   "explanation": "Slide 90: don't give legal advice or interpret laws or customize terms without attorney review. The other three are on the DO list.",
+   "slideRef": 90
+  },
+  {
+   "q": "Before a signing, which item belongs on the legal assistant's final review checklist?",
+   "options": [
+    "Witness and notary blocks are included as the jurisdiction requires",
+    "The client has been told which fiduciary is best",
+    "The draft was emailed to the client before attorney review",
+    "The file was saved under the client's first name"
+   ],
+   "answer": 0,
+   "explanation": "Slide 100: check personal information, cross-check against the intake, use the correct state version, include witness and notary blocks per jurisdiction, and save under the naming convention.",
+   "slideRef": 100
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "On Wednesday, Claire Whitfield, Ruth's sister, nominated guardian and contingent beneficiary, left a voicemail saying she will sit in on Friday's signing and offering to be a witness. Write what you say when you call her back and what you send to Atty. Hollister, and explain why.",
+   "modelAnswer": "I would call Claire back, thank her for offering, and explain that Atty. Hollister arranges the witnesses for every signing and that, by firm practice, only the clients, the attorney, the witnesses and our notary are in the room, so family members wait in the lobby, where she is welcome to wait with the children. I would not discuss what the documents say. I would then send Atty. Hollister a short note: Claire asked to attend and to witness the wills; she is the nominated guardian, the alternate successor trustee and a contingent beneficiary. I would add that her presence or signature could raise an undue influence question, since in California a gift to a subscribing witness can create a presumption of undue influence unless two disinterested witnesses sign (Prob. Code 6112). I would log the voicemail and my call in the file. The attorney decides the witnesses; my job is to keep the room clear and flag the issue.",
+   "keys": [
+    [
+     "thank",
+     "appreciate"
+    ],
+    [
+     "attorney arranges",
+     "arranges the witnesses",
+     "hollister",
+     "attorney decides",
+     "attorney chooses"
+    ],
+    [
+     "lobby",
+     "wait",
+     "not in the room",
+     "only the clients"
+    ],
+    [
+     "beneficiary",
+     "guardian",
+     "interested"
+    ],
+    [
+     "undue influence",
+     "6112",
+     "presumption"
+    ],
+    [
+     "log",
+     "file note",
+     "note",
+     "record"
+    ],
+    [
+     "not discuss",
+     "won't discuss",
+     "will not discuss",
+     "confidential"
+    ]
+   ]
+  },
+  {
+   "prompt": "On Friday afternoon Ruth asks you to print a power of attorney naming her and have Dana notarize it at her mother's house the next morning. Her mother, Margaret Hale (79), was diagnosed with dementia, and Ruth says her brother is pressuring Margaret to sign things. Explain how you respond to Ruth and what you do next.",
+   "modelAnswer": "I would tell Ruth that I understand it feels urgent but that I can't prepare documents for her mother or arrange a notary, because Margaret isn't our client and whether she can sign a power of attorney is a legal question for Atty. Hollister. I would tell her I am bringing it to Atty. Hollister right now and that she will call Ruth today. I would not say whether Margaret can or can't sign, and I wouldn't suggest a guardianship or any other step. I would send Atty. Hollister my call note with the facts: Margaret's age and dementia diagnosis, her confusion about the date, the brother's pressure, and the bank's call about two large withdrawals. I would open a consult file with the matter type she gives me (in California, protection for an adult runs through a conservatorship, not a guardianship) and log the call. Anything about capacity, undue influence or emergency court action is her decision.",
+   "keys": [
+    [
+     "not our client",
+     "isn't our client",
+     "is not our client",
+     "not a client",
+     "not the client"
+    ],
+    [
+     "capacity",
+     "dementia"
+    ],
+    [
+     "legal question",
+     "legal advice",
+     "attorney's decision",
+     "hollister decides",
+     "for atty. hollister",
+     "for the attorney"
+    ],
+    [
+     "hollister",
+     "attorney"
+    ],
+    [
+     "notar",
+     "won't arrange",
+     "will not arrange",
+     "can't arrange",
+     "cannot arrange",
+     "can't prepare",
+     "cannot prepare"
+    ],
+    [
+     "conservatorship",
+     "undue influence",
+     "pressur"
+    ],
+    [
+     "log",
+     "note",
+     "record"
+    ]
+   ]
+  }
+ ]
+}

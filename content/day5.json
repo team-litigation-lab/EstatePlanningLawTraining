@@ -1,0 +1,1916 @@
+{
+ "day": 5,
+ "title": "Client Intake, Matter Management and Client Coordination",
+ "subtitle": "Estate planning client types and family circumstances, guided intake interviews and the new-matter workflow, the four core information categories, task tracking, file organization, follow-up, confidentiality and conflict checks, Clio Grow and matter conversion, call SOPs, the client care coordinator role, and calendar management.",
+ "objective": "Conduct comprehensive client intake interviews using guided forms, classify common estate planning client types and identify their goals, handle confidential information in compliance with legal ethics, and maintain task tracking, file organization and follow-up protocols using legal software tools.",
+ "learningOutcomes": [
+  "Explain how estate planning goals differ for families with children, families with special needs members, blended families, and single or unmarried clients",
+  "Conduct a guided intake interview that gathers family, property, debt and beneficiary information and flags urgent or complex issues for the attorney",
+  "Follow the new-matter workflow from the first call through creating the matter, conflict check, scheduling, payment and confirmation",
+  "Update matter status, convert a hired matter, and prepare an invoice that separates services from expenses",
+  "Organize client files with a standard folder hierarchy, naming convention and version control, and track tasks and deadlines in the CMS",
+  "Protect client confidentiality and route conflict-check matches and legal questions to the attorney",
+  "Handle scheduling, fee inquiry, transfer, follow-up and message calls according to the firm's SOPs",
+  "Schedule, reschedule and cancel appointments in Calendly and Clio Manage without losing the record"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 5,
+   "summary": "The day opens with its objectives, the training agenda, and the range of practice areas the legal assistant supports, from will and trust plans to probate, guardianship, Medicaid planning and deed changes.",
+   "keyPoints": [
+    "Day 5 objectives: guided intake interviews, classifying client types and goals, handling confidential information, and task, file and follow-up management in legal software",
+    "The agenda runs from the practice area through matter conversion, intake, task tracking, file organization, follow-up, confidentiality, the coordinator role, calendaring and call SOPs",
+    "Legal assistants support clients' legal, administrative and emotional needs during major life transitions",
+    "The firm's practice areas include will and trust plans, probate, estate litigation, guardianship, Medicaid and long-term care planning, special needs trusts and deed changes"
+   ]
+  },
+  {
+   "title": "The Estate Planning Practice Area",
+   "start": 6,
+   "end": 8,
+   "summary": "Estate planning arranges the transfer of assets in anticipation of death and plans for incapacity. A plan aims to preserve wealth for beneficiaries, and an invalid will leaves distribution to state law.",
+   "keyPoints": [
+    "Estate planning covers both the transfer of assets at death and the management of property and finances if the person becomes incapacitated",
+    "A plan aims to preserve as much wealth as possible for the intended beneficiaries while keeping flexibility during life",
+    "If a will is found invalid, the court distributes property under state law, which often surprises the family"
+   ]
+  },
+  {
+   "title": "Planning for Different Family Circumstances",
+   "start": 9,
+   "end": 20,
+   "summary": "The deck walks through the planning goals of families with children, families with special needs members, blended families, and single, unmarried and LGBTQ clients, and why state default rules often fail them.",
+   "keyPoints": [
+    "Families with children want to choose who cares for the children and how money supports them over time",
+    "An outright inheritance can disqualify a person with special needs from means-tested benefits; a first-party or third-party special needs trust can preserve eligibility",
+    "Blended families face questions about the spouse's share, stepchildren, and children of prior relationships; without a plan, state law and the courts decide",
+    "Unmarried partners generally inherit nothing under intestacy unless named in a valid estate planning document (in California, registered domestic partners are treated like spouses)"
+   ]
+  },
+  {
+   "title": "Intake Introduction and Guided Interviews",
+   "start": 21,
+   "end": 24,
+   "summary": "Intake is the cornerstone of estate planning. The legal assistant is often the first point of contact and gathers the information that shapes the plan, using a guided form and a five-step interview procedure.",
+   "keyPoints": [
+    "The legal assistant is often the first point of contact and sets the tone for the attorney-client relationship",
+    "Key responsibilities: guided intake interviews, identifying client types and goals, file management, task tracking in Clio, MyCase or Excel, follow-up, and confidentiality",
+    "The sample guardianship intake form shows conditional sections and the rule to submit only after the attorney's consultation",
+    "Interview procedure: schedule the interview, use a standardized form, ask follow-up questions, document responses in real time, flag urgent or complex issues"
+   ]
+  },
+  {
+   "title": "Intake for a New Matter Workflow",
+   "start": 25,
+   "end": 35,
+   "summary": "Two five-step procedures take a lead from first call to a hired matter: call, create matter, schedule, collect payment, confirm; then update status, update the hired matter, invoice, schedule the follow-up meeting, and confirm.",
+   "keyPoints": [
+    "Leads arrive by outbound call (website inquiry, attorney, client or CPA referral) or inbound call during office hours",
+    "Creating the matter in the CMS includes the intake form and the conflict check",
+    "Collect the consult or review fee by payment link or during the call; confirm two days ahead if unpaid, one day ahead if paid",
+    "Matter status follows the attorney's advice: Strategy Session Only, Hired, Post Consult, Engagement Agreement, or Did Not Hire",
+    "Invoices separate services (documents prepared by the firm) from expenses paid to third parties or the court, such as recording fees"
+   ]
+  },
+  {
+   "title": "Core Information Categories in Intake",
+   "start": 36,
+   "end": 42,
+   "summary": "Intake gathers four categories of information: family, property, debts and liabilities, and beneficiaries. The assistant clarifies ownership and recipients, flags issues, and leaves recommendations to the attorney.",
+   "keyPoints": [
+    "Family structure identifies heirs, fiduciaries, guardians and special planning needs",
+    "Property size, type and titling drive probate avoidance, tax planning, funding and beneficiary designations",
+    "Debts must be paid before heirs receive distributions and can shift planning toward asset preservation",
+    "Beneficiary information drives the structure of the will or trust; omissions lead to disputes",
+    "Flag joint title with a non-spouse, unequal treatment of children, and high-value estates without planning; legal recommendations are for the attorney consult"
+   ]
+  },
+  {
+   "title": "Client Types, Task Tracking, Files and Follow-Up",
+   "start": 43,
+   "end": 46,
+   "summary": "Common client profiles and their goals, then the procedures for entering tasks and deadlines, organizing digital files, and following up with clients at each stage.",
+   "keyPoints": [
+    "Profiles: young parents, elderly individuals, high net worth, blended families, and business owners, each with typical goals",
+    "Enter all tasks in the CMS right after intake, use templated deadlines, and run weekly reviews with color-coded priorities",
+    "Use a standard folder hierarchy and naming convention, PDF only final signed versions, and never overwrite files",
+    "Follow-up timeline runs from a thank-you email within 48 hours of intake to a trust-funding check 30 days after signing"
+   ]
+  },
+  {
+   "title": "Confidentiality and Conflict Checks",
+   "start": 47,
+   "end": 50,
+   "summary": "Confidentiality protocols and the rules behind them, then how the firm runs conflict checks for estate planning, prenuptial, litigation, guardianship and probate matters.",
+   "keyPoints": [
+    "Never share client details with third parties without consent; restrict access and encrypt or password-protect sensitive files",
+    "Duty of confidentiality: ABA Model Rule 1.6 and California Rule 1.6",
+    "Conflict checks compare new clients with current clients even if different attorneys handle the matters",
+    "Related clients in planning and prenuptial matters sign waivers; a new client adverse to a current client is declined or referred out with the head attorney's approval"
+   ]
+  },
+  {
+   "title": "Building the Lead and Matter in Clio Grow",
+   "start": 51,
+   "end": 57,
+   "summary": "Sample website inquiries show how a lead becomes a contact and then a matter in Clio Grow, including duplicate checks, lead source, matter type, description and the pasted inquiry note.",
+   "keyPoints": [
+    "Add each website inquiry as a new client contact, watching for possible duplicates",
+    "Record the lead source and tags for reporting",
+    "Create the matter with the right matter type, status and short description, and paste the inquiry into the matter note",
+    "Custom fields capture opposing parties for conflicts, the originating attorney, a second PNC and repeat-client status"
+   ]
+  },
+  {
+   "title": "Matter Conversion: Client Retains the Firm",
+   "start": 58,
+   "end": 62,
+   "summary": "When the client hires the firm, the matter is converted from Clio Grow to Clio Manage with the practice area, billing method, location and responsible attorney, and related contacts added.",
+   "keyPoints": [
+    "Conversion carries over contacts, notes, intake forms, attachments and signed documents",
+    "Choose the practice area from the firm's list",
+    "Billing method is hourly, contingency (percent) or flat rate (dollars)",
+    "Set the office location and responsible attorney, and add related contacts for matters with an additional name"
+   ]
+  },
+  {
+   "title": "Types of Calls and SOPs",
+   "start": 63,
+   "end": 70,
+   "summary": "Standard procedures for scheduling calls, fee inquiries, call transfers, case follow-up calls, messages for staff who are out of office, and document drop-offs.",
+   "keyPoints": [
+    "Appointments depend on the attorney's availability; outside regular hours needs approval",
+    "Calendly reschedules only within the same event type",
+    "Quote fees as 'it will start at'; the attorney sets the final amount",
+    "For follow-up and message calls, verify the matter, take full contact details, pass the message through all channels, and never promise a callback time",
+    "Schedule drop-offs and pick-ups on the calendar, notify the team and update the matter notes"
+   ]
+  },
+  {
+   "title": "The Client Care Coordinator Role",
+   "start": 71,
+   "end": 78,
+   "summary": "The duties, skills and general responsibilities of the client care coordinator who handles potential new clients, intake, payments and scheduling.",
+   "keyPoints": [
+    "Organize and track PNCs, pre-screen them and run conflict checks before booking",
+    "Collect intake, lead source and office information, and consultation fees, deposits and retainers",
+    "Customer service, organization, adaptability, communication and confidentiality are core skills",
+    "General duties include email monitoring, call handling, lead management, building case files and reporting issues"
+   ]
+  },
+  {
+   "title": "Calendar Management",
+   "start": 79,
+   "end": 88,
+   "summary": "How appointments are set up, the types of appointments and calendars, the key details every entry needs, and the steps to schedule in Calendly and Clio Manage.",
+   "keyPoints": [
+    "Appointments are in person, virtual or by phone; urgent bookings need the attorney's approval even if the calendar looks open",
+    "Appointment types range from discovery calls to signing meetings and probate reviews",
+    "Every entry needs date, time, client name, email, phone, place and meeting type, and accuracy is a must",
+    "Calendly and Clio Manage each have a step-by-step booking process; confirm the client received the notification"
+   ]
+  },
+  {
+   "title": "Rescheduling and Cancelling Appointments",
+   "start": 89,
+   "end": 98,
+   "summary": "Step-by-step rescheduling and cancellation in Calendly and Clio Manage, and the rule that cancelled events are moved, never deleted. The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Reschedule in Calendly or by editing the Manage event, then confirm the client has the update",
+    "Give a reason only when it will not create a negative impression",
+    "Cancelled meetings move to the Cancelled Events calendar; clients can cancel on their own, so monitor the calendar daily",
+    "Never delete a cancelled event; keep it for future reference"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Potential new client (PNC)",
+   "definition": "A person who has contacted the firm about a matter but has not yet hired it. The client care coordinator tracks, pre-screens and runs conflict checks on PNCs."
+  },
+  {
+   "term": "Guided intake form",
+   "definition": "A standardized questionnaire used during the intake interview so the same core information is collected from every client, with follow-up questions and real-time notes."
+  },
+  {
+   "term": "Conflict check",
+   "definition": "A search of the firm's records to confirm that representing a new client will not conflict with the interests of a current (or former) client, even if a different attorney handles the other matter. The attorney decides what a match means."
+  },
+  {
+   "term": "Conflict waiver (informed written consent)",
+   "definition": "A written consent signed by related clients, such as spouses planning together, after the attorney explains the risks of the representation. In California, Rule 1.7 governs it."
+  },
+  {
+   "term": "Case management system (CMS)",
+   "definition": "Software such as Clio or MyCase that holds contacts, matters, tasks, calendars, notes and documents."
+  },
+  {
+   "term": "Clio Grow",
+   "definition": "Clio's intake and lead-management tool, where leads become contacts and matters before the client hires the firm."
+  },
+  {
+   "term": "Matter conversion",
+   "definition": "Moving a matter from Clio Grow to Clio Manage once the client retains the firm, carrying over contacts, notes, forms and documents and adding practice area, billing method, location and responsible attorney."
+  },
+  {
+   "term": "Matter status",
+   "definition": "The stage of a matter, chosen on the attorney's advice: Strategy Session Only, Hired, Post Consult, Engagement Agreement, or Did Not Hire."
+  },
+  {
+   "term": "Lead source",
+   "definition": "How a PNC found the firm (website inquiry, attorney referral, client referral, CPA client), recorded for data and reporting."
+  },
+  {
+   "term": "Flat rate billing",
+   "definition": "A fixed fee for a defined service such as a will or trust plan, as opposed to hourly or contingency billing."
+  },
+  {
+   "term": "Intestacy",
+   "definition": "Dying without a valid will. State law then decides who inherits; in California, a surviving spouse or registered domestic partner may share separate property with the decedent's children or other relatives."
+  },
+  {
+   "term": "Blended family",
+   "definition": "A family that includes a spouse or partner and children from a prior relationship, where questions about the spouse's share and stepchildren make planning more complex."
+  },
+  {
+   "term": "First-party (self-settled) special needs trust",
+   "definition": "A trust funded with the disabled person's own assets, such as an inheritance or settlement, to preserve eligibility for means-tested benefits."
+  },
+  {
+   "term": "Third-party special needs trust",
+   "definition": "A trust created and funded by another person for someone with a disability; the creator can direct who receives what is left when the beneficiary dies."
+  },
+  {
+   "term": "Spendthrift concern",
+   "definition": "A worry that a beneficiary will waste an inheritance or lose it to creditors, often a reason to hold the inheritance in trust."
+  },
+  {
+   "term": "Beneficiary designation",
+   "definition": "A form naming who receives an account (retirement plan, life insurance, POD or TOD account) at death; it passes outside the will and outside probate."
+  },
+  {
+   "term": "Joint tenancy",
+   "definition": "Co-ownership with a right of survivorship; the surviving owner takes the asset without probate, even if the will says otherwise."
+  },
+  {
+   "term": "Version control",
+   "definition": "Saving each revision as a new numbered version (DRAFT v1, v2) instead of overwriting the earlier file."
+  },
+  {
+   "term": "Calendly event type",
+   "definition": "A bookable meeting category (for example, a 15-minute discovery call by phone or a 60-minute in-person consultation). A Calendly event can only be rescheduled within the same event type."
+  },
+  {
+   "term": "Cancelled Events calendar",
+   "definition": "The Clio Manage calendar where cancelled meetings are moved. Cancelled events are never deleted, so they stay available for future reference."
+  },
+  {
+   "term": "Warm and cold transfers",
+   "definition": "Transferring a call after first introducing the caller to the staff member (warm) or sending it straight through (cold), following firm protocol."
+  },
+  {
+   "term": "Duty of confidentiality",
+   "definition": "The lawyer's duty, shared by staff, to protect client information (California Rule of Professional Conduct 1.6 and Business and Professions Code section 6068(e)). Nothing is shared with third parties without client consent."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Estate Planning - Day 5",
+   "text": "Title slide: 'Estate Planning, Day 5' with the Legal Support Help logo, beside an orange and white geometric triangle design."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: Conduct comprehensive client intake interviews using guided forms. Classify common estate planning client types and identify goals. Safely handle confidential information in compliance with legal ethics. Maintain task tracking, file organization, and follow-up protocols using legal software tools. (Shown above a photo of a client and a professional reviewing a document on a clipboard.)"
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training agenda: Practice Area; Matter Conversion (Client Retains the Firm); Intake Procedures; Conduct Intake Interviews Using a Guided Form; Task and Deadline Tracking; File Organization (Digital); Client Follow-Up; Handle Confidential Information; Client Coordinator Role; Calendar Management; Calls & SOP (Inbound/Outbound)."
+  },
+  {
+   "n": 4,
+   "title": "Introduction",
+   "text": "As legal assistants, you play a vital role in supporting the legal, administrative, and emotional needs of clients navigating some of life's most significant transitions. At the heart of your firm's mission is a deep commitment to helping individuals and families protect what matters most: loved ones, legacies, and long-term peace of mind. (Shown beside a photo of a small wooden model house on a desk in front of a couple meeting with an advisor.)"
+  },
+  {
+   "n": 5,
+   "title": "Introduction",
+   "text": "The firm's practice areas: Estate Planning (Will Plan; Trust Plan); Probate and Estate Administration; Estate Litigation; Guardianship; Medicaid Planning; LTCP (Long Term Care Planning); Special Needs Trust; Personal Injury cases; Prenup & Postnup; Deed Changes; Name Changes; Miscellaneous (Homeowners Association contract issue). (Shown beside a photo of a wooden model house in front of a couple at a meeting.)"
+  },
+  {
+   "n": 6,
+   "title": "Practice Area: Estate Planning",
+   "text": "Estate Planning is the process by which an individual or family arranges the transfer of assets in anticipation of death. It considers the management of an individual's properties and financial obligations in the event that they become incapacitated. (Shown beside a photo of a hand holding a pen next to a model house on documents.)"
+  },
+  {
+   "n": 7,
+   "title": "Practice Area: Estate Planning",
+   "text": "Estate Planning is the process by which an individual or family arranges the transfer of assets in anticipation of death. An estate plan aims to preserve the maximum amount of wealth possible for the intended beneficiaries and flexibility for the individual prior to death. (Same model-house photo.)"
+  },
+  {
+   "n": 8,
+   "title": "Practice Area: Estate Planning",
+   "text": "Estate Planning is the process by which an individual or family arranges the transfer of assets in anticipation of death. When a Will is deemed not valid by a probate court, the court is forced to distribute property according to the laws of the state in which the deceased lived, which often leads to big surprises among the family left behind by the deceased person. (Same model-house photo.)"
+  },
+  {
+   "n": 9,
+   "title": "Families with Children",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Families with Children. Benefits: ensuring that their children are cared for by the person they choose; a well-thought-out plan will determine how finances can be used to support children's needs over the coming years, from small expenses like clothing and camp to larger expenses like college and weddings. (Same model-house photo.)"
+  },
+  {
+   "n": 10,
+   "title": "Families with Special Needs",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Families with Special Needs. When a family has substantial assets, or family members are planning on passing on a large inheritance, there are a variety of tax and other implications that need to be considered. Trusts are often used to pass wealth from one generation to the next. But, in order to be effective, these trusts must be properly funded and executed in accordance with law. (Same model-house photo.)"
+  },
+  {
+   "n": 11,
+   "title": "Families with Special Needs",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Families with Special Needs. Families who have children or family members with special needs must be extra careful not to disqualify a family member from receiving important government benefits such as Social Security or Medicaid. After all, these services are only available to those who have limited income. If you leave a large lump sum to a family member with special needs, they may no longer qualify and/or have trouble qualifying in the future for these benefits. (Same model-house photo.)"
+  },
+  {
+   "n": 12,
+   "title": "Types of Special Needs Trusts",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Families with Special Needs. Types of Special Needs Trusts (also referred to as 'Supplemental Needs Trusts'): 1. First Party or Self-Settled Special Needs Trust, which uses a disabled person's own funds, such as an inheritance or proceeds from a medical malpractice or car accident settlement. 2. Third-Party Special Needs Trust, where another person creates and funds the trust; with this type of trust, the creator can direct who gets the trust balance upon the disabled person's death. Note in italics: there are pros and cons to each type of trust, and our Special Needs Planning attorney can be an invaluable guide, helping you determine which type of trust would serve your unique needs. (Same model-house photo.)"
+  },
+  {
+   "n": 13,
+   "title": "Families with Special Needs",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Families with Special Needs. Often, a legal instrument like a trust is an ideal way to accomplish these goals. A trust owns the assets and ensures benefits are preserved for the family member. In this way, the inheritance can often be used to pay for ancillary services that may not be covered. (Same model-house photo.)"
+  },
+  {
+   "n": 14,
+   "title": "Blended Families",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Blended Families (the heading repeats the special needs trust content). Types of Special Needs Trusts (also referred to as 'Supplemental Needs Trusts'): 1. First Party or Self-Settled Special Needs Trust, which uses a disabled person's own funds, such as an inheritance or proceeds from a medical malpractice or car accident settlement. 2. Third-Party Special Needs Trust, where another person creates and funds the trust; with this type of trust, the creator can direct who gets the trust balance upon the disabled person's death. Note in italics: there are pros and cons to each type of trust, and our Special Needs Planning attorney can be an invaluable guide, helping you determine which type of trust would serve your unique needs. (Same model-house photo.)"
+  },
+  {
+   "n": 15,
+   "title": "Blended Families",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Blended Families. Blended families can face complex inheritance issues, such as determining the spouse's share after death, deciding if stepchildren should receive assets, and specifying if only biological children should inherit. Without a solid estate plan, these matters may be contested or resolved by courts. (Same model-house photo.)"
+  },
+  {
+   "n": 16,
+   "title": "Blended Families",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Blended Families. Families evolve over time with births, marriages, divorces, and changes in assets like bank accounts and real estate. Establishing an estate plan is crucial to protect family assets and ensure they are passed to chosen heirs, especially in blended families where complexities arise. State laws can influence inheritance, potentially conflicting with the deceased's intentions. (Same model-house photo.)"
+  },
+  {
+   "n": 17,
+   "title": "Blended Families",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Blended Families. Many people assume that a Will isn't necessary because assets will automatically pass to a surviving spouse, but this isn't always true, and the rules vary widely by state. In many jurisdictions, if someone dies without a will (intestate), the surviving spouse may have to share the estate with children, parents, or even siblings of the deceased. (Same model-house photo.)"
+  },
+  {
+   "n": 18,
+   "title": "Blended Families",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Blended Families. In some states: minor children may receive the majority of the estate, with the spouse getting a portion, managed by a guardian; adult children may allow the spouse a fixed amount plus a percentage of the estate, with the remainder divided among the children; children from a prior marriage may complicate inheritance, with separate entitlements for the surviving spouse and those children. If there are no children but surviving parents, they may also inherit, depending on marriage duration and other factors. (Same model-house photo.)"
+  },
+  {
+   "n": 19,
+   "title": "Blended Families",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Blended Families. Without a will, the court applies state law to determine how assets are divided, which may not reflect the deceased's wishes. In cases involving minor children from previous relationships, the child's inheritance could be controlled by a guardian, often the ex-spouse, which can create additional legal and emotional complexities. Creating a will ensures that your assets are distributed according to your wishes and helps avoid unnecessary court involvement, delays, or disputes. (Same model-house photo.)"
+  },
+  {
+   "n": 20,
+   "title": "Single People, Unmarried Families & LGBTQ",
+   "text": "Practice Area: Estate Planning - Different Circumstances. Single People, Unmarried Families & LGBTQ. More and more individuals today are in non-traditional or non-marital relationships, including long-term partnerships without legal marriage. However, the law hasn't always kept pace with these evolving family structures. If you or your partner pass away without a will, state intestacy laws will determine who inherits your assets. In nearly all states, unmarried partners are not legally entitled to any portion of the estate unless they are specifically named in a valid estate planning document. (Same model-house photo.)"
+  },
+  {
+   "n": 21,
+   "title": "Intake - Introduction",
+   "text": "Effective client intake is the cornerstone of successful estate planning. As a legal assistant, you are often the first point of contact for new clients and the first person responsible for gathering the critical information that will shape their estate plan. Your ability to guide clients through the intake process, identify their needs, maintain accurate records, and manage confidential information sets the tone for the entire attorney-client relationship. (Shown beside a photo of a wooden model house in front of a couple at a meeting.)"
+  },
+  {
+   "n": 22,
+   "title": "Intake - Key Responsibilities",
+   "text": "Key responsibilities: conduct comprehensive intake interviews using a guided form; identify common client types and their estate planning goals; manage digital files using standardized naming conventions and folder structures; track key tasks and deadlines using Clio, MyCase, and Excel; follow up with clients at each stage of the planning process; handle sensitive and confidential information with professionalism and discretion. (Same model-house photo.)"
+  },
+  {
+   "n": 23,
+   "title": "Intake - Sample Intake Form",
+   "text": "Sample intake form: screenshots of an online guardianship intake call form. Panel 1, 'Intake Call': Ward's full legal name; what is the PNC's relationship to the ward; is the ward a resident of the state of Maryland for more than 6 months; does each prospective or current guardian reside in Maryland (yes, all do / no, none do / some do, some don't); has a guardianship already been filed; why are you seeking services related to guardianship (child receiving inheritance or settlement over $5,000; special needs child turning 18 soon; aging parent or relative without competency; special needs adult; disputing existing or proposed guardianship; other). Panel 2: do you believe this guardianship matter is going to be contested; is guardianship being sought for an alleged disabled adult or a minor child; 'Adult Guardianship' section (skip if this is for a minor guardianship): are you seeking guardianship for medical decisions or property (medical decisions / property / both); has a doctor certified that the ward is incompetent. Panel 3, 'Minor Guardianship' (skip if this is for an adult guardianship): is the minor the child of the PNC; are you seeking guardianship for medical decisions, property or something else; any specific issues or concerns you want to discuss with your attorney during your meeting; general intake call notes (enter 'None' if there are no notes). Instructions: once intake is completed, Save Progress & Exit; submit only after the attorney's consultation is complete."
+  },
+  {
+   "n": 24,
+   "title": "Conduct Intake Interviews Using a Guided Form",
+   "text": "Section graphic: 'Conduct Intake Interviews Using a Guided Form' - Procedure: 1. Schedule the interview. 2. Use a standardized intake form. 3. Ask follow-up questions. 4. Document responses in real time. 5. Flag urgent or complex issues. (Each step is paired with a small circular photo.)"
+  },
+  {
+   "n": 25,
+   "title": "Intake for a New Matter - Procedure",
+   "text": "Section graphic: 'Intake for a New Matter' - Procedure: 1. Inbound/outbound call. 2. Create matter. 3. Schedule appointment. 4. Collect payment. 5. Confirm appointment. (Each step is paired with a small circular photo.)"
+  },
+  {
+   "n": 26,
+   "title": "Workflow: Inbound/Outbound Call",
+   "text": "Intake for a New Matter Workflow. Inbound/Outbound Call, via cloud-based phone app. Outbound: by lead source - website inquiry, attorney referral, client referral, CPA client. Inbound: client calls during office hours (9 a.m. to 5 p.m.). Note: Or depending on your firm's preferences. (Shown beside the model-house photo.)"
+  },
+  {
+   "n": 27,
+   "title": "Workflow: Create Matter",
+   "text": "Intake for a New Matter Workflow. Create Matter, via CMS: name of primary client and contact person; contact number; email address; select specific matter; description; fill out intake form; do the conflict check. (Same model-house photo.)"
+  },
+  {
+   "n": 28,
+   "title": "Workflow: Schedule Appointment",
+   "text": "Intake for a New Matter Workflow. Schedule Appointment, via calendar app / CMS calendar: schedule the appointment based on the client's preference; probate is always encouraged to be in person unless the client is far from the office(s). Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 29,
+   "title": "Workflow: Collect Payment",
+   "text": "Intake for a New Matter Workflow. Collect Payment based on the matter: consult fee; trust plan review; will plan review. If the client wants to settle on their own, send the payment link via email (credit card, e-check). We can process payment for the client during the call. Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 30,
+   "title": "Workflow: Confirm Appointment",
+   "text": "Intake for a New Matter Workflow. Confirm Appointment: call the client before the consultation. If unpaid, call 2 days before the consult day so there is enough time to collect and follow up. If paid, call 1 day before the consult day because payment has been secured. Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 31,
+   "title": "Intake for a New Matter - Hired Procedure",
+   "text": "Section graphic: 'Intake for a New Matter' - Procedure: 1. Update matter status. 2. Hired matter. 3. Invoice. 4. Schedule meeting. 5. Confirm appointment. (Each step is paired with a small circular photo.)"
+  },
+  {
+   "n": 32,
+   "title": "Workflow: Update Matter Status",
+   "text": "Intake for a New Matter Workflow. Update Matter Status: choose the appropriate matter status based on the attorney's advice: Strategy Session only; Hired; Post Consult; Engagement Agreement; Did Not Hire. Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 33,
+   "title": "Workflow: Hired Matter",
+   "text": "Intake for a New Matter Workflow. Hired Matter: update the CMS with the name of the assigned attorney, billing method, value of matter, and location (where signing will happen). Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 34,
+   "title": "Workflow: Invoice",
+   "text": "Intake for a New Matter Workflow. Invoice: create the invoice. Service (documents prepared by the firm), e.g., Individual Will Plan. Expenses: fees paid to a third party or the court (e.g., recording fee). Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 35,
+   "title": "Workflow: Schedule Meeting and Confirm Appointment",
+   "text": "Intake for a New Matter Workflow. Schedule Meeting: follow-up meeting for document review, document signing, and funding. Confirm Appointment: call to confirm 1 day before the consult. Note: Or depending on your firm's preferences. (Same model-house photo.)"
+  },
+  {
+   "n": 36,
+   "title": "Core Information Categories in Estate Planning Intake",
+   "text": "Core Information Categories in Estate Planning Intake: understanding what to collect and why it matters. During the intake process, legal assistants must gather accurate and detailed information in four key categories. This information forms the foundation for creating customized estate planning documents that align with the client's goals, protect assets, and prevent future disputes. (Same model-house photo.)"
+  },
+  {
+   "n": 37,
+   "title": "Core Category 1: Family",
+   "text": "Core Information Categories in Estate Planning Intake. 1. Family. Purpose: establishing the client's family structure helps determine potential heirs, fiduciaries, guardianship appointments, and special planning considerations. Key intake questions: Are you married? If yes, is this a first or subsequent marriage? Do you have children? From this marriage or prior relationships? Are any children minors or have special needs? Do you have grandchildren or other dependents? Why it matters: identifies default heirs under intestacy laws if no will exists; affects trust structuring, guardianship decisions, and inheritance planning; blended families require careful drafting to avoid unintentional disinheritance. (Model-house photo.)"
+  },
+  {
+   "n": 38,
+   "title": "Core Category 2: Property (Assets)",
+   "text": "Core Information Categories in Estate Planning Intake. 2. Property (Assets). Purpose: to understand the size, nature, and titling of the client's estate so appropriate documents and strategies can be used. Key intake questions: What real estate do you own? Is it jointly held or solely titled? Do you have bank accounts, investment accounts, or retirement plans? Are there any business interests, intellectual property, or valuable personal items? Are any assets held in trust or in another jurisdiction? Why it matters: determines whether a trust is advisable to avoid probate; influences tax exposure and planning options; asset type and titling affect funding, beneficiary designation, and document language. (Model-house photo.)"
+  },
+  {
+   "n": 39,
+   "title": "Core Category 3: Debt and Liabilities",
+   "text": "Core Information Categories in Estate Planning Intake. 3. Debt and Liabilities. Purpose: to get a full picture of the client's net worth and identify any creditors or obligations that may impact distributions or planning strategy. Key intake questions: Do you have any outstanding mortgages, credit cards, or loans? Are you a co-signer or guarantor on any debts? Have you had any recent bankruptcies or legal judgments? Why it matters: debts must be paid before heirs receive distributions; certain types of trusts can protect assets from creditors; high debt may shift planning focus toward asset preservation or Medicaid planning. (Model-house photo.)"
+  },
+  {
+   "n": 40,
+   "title": "Core Category 4: Beneficiaries",
+   "text": "Core Information Categories in Estate Planning Intake. 4. Beneficiaries. Purpose: to ensure the client's assets are distributed according to their wishes and in a legally enforceable way. Key intake questions: Who would you like to receive your assets? Would you like to give different amounts to different beneficiaries? Should any inheritances be held in trust? Do any beneficiaries have special needs or spendthrift concerns? Why it matters: drives the structure of the will or trust; ensures distributions are fair, intentional, and protected where necessary; misidentification or omissions can lead to disputes or litigation. (Model-house photo.)"
+  },
+  {
+   "n": 41,
+   "title": "Assistant Tip: Flag Issues for the Attorney",
+   "text": "Core Information Categories in Estate Planning Intake. Assistant Tip: Always clarify how property is owned and who the intended recipients are. Use your notes to flag potential issues for the attorney, such as assets titled jointly with a non-spouse, unequal treatment of children, and high-value estates without prior planning. (Model-house photo.)"
+  },
+  {
+   "n": 42,
+   "title": "Assistant Tip: Keep Intake Simple",
+   "text": "Core Information Categories in Estate Planning Intake. Assistant Tip: In some law firms, intake is kept simple to respect client time and avoid giving legal advice. Intake staff only gather basic info: 1. Client name (main signatory). 2. Email and phone number. 3. Preferred office location. 4. Estimated asset value (optional, as some clients are sensitive). 5. Confirm state residency (e.g., Maryland only unless the attorney has other licenses). 6. Ask if they have existing estate planning documents. 7. Main goal for creating EP docs. 8. Schedule consult. 9. Collect consult payment. Detailed information and legal recommendations are reserved for the attorney consult, where the lawyer builds trust, reviews goals, explains planning options, answers questions, and provides a quote. (Model-house photo.)"
+  },
+  {
+   "n": 43,
+   "title": "Identify Common Client Types and Goals",
+   "text": "Section 2: Identify Common Client Types and Goals. Common client profiles: Young parents - appoint guardians, establish minor's trusts, avoid court delays. Elderly individuals - avoid probate, manage incapacity, limit estate taxes. High net worth - tax mitigation, asset protection, legacy planning. Blended families - protect biological children, avoid disputes, equitable distribution. Business owners - succession planning, trust funding for business interests. Assistant guidelines: match client goals to appropriate tools (revocable trust, pour-over will, special needs trust, durable power of attorney, etc.); prep attorney summary sheets based on client type for faster review and consultation."
+  },
+  {
+   "n": 44,
+   "title": "Task and Deadline Tracking",
+   "text": "Section 3: Task and Deadline Tracking - Procedures. 1. Task entry: input all tasks related to the matter in the CMS immediately after intake. Example tasks: draft documents by [date]; schedule signing appointment; confirm asset information; follow up on medical directive witnesses. 2. Set deadlines: use templated timelines in your CMS. Example: document review within 5 business days; execution within 2 weeks; trust funding follow-up within 30 days. 3. Weekly reviews: use an Excel tracker or your CMS dashboard to run weekly status reports; mark overdue items, upcoming appointments, and follow-ups in team meetings. Best practices: use color-coded task priority (red = urgent, yellow = pending info, green = on track); use Clio's task dependencies to link related deadlines (e.g., funding follows execution)."
+  },
+  {
+   "n": 45,
+   "title": "File Organization",
+   "text": "Section 4: File Organization. Folder hierarchy: /Clients/ then /[LastName]_[FirstName]_YYYY/ with subfolders 01_Intake/, 02_Drafts/, 03_Signed_Documents/, 04_Correspondence/, 05_Internal_Notes/. File naming convention: [LastName]_[DocumentType]_[YYYY-MM-DD], example: Bennett_LivingWill_2025-05-27.pdf. Best practices: only PDF final versions of signed documents; never overwrite files, use version control (Trust_v2_Draft.docx); sync cloud folders with Clio or MyCase if using external storage."
+  },
+  {
+   "n": 46,
+   "title": "Client Follow-Up",
+   "text": "Section 5: Client Follow-Up. Follow-up timeline (stage: follow-up action): within 48 hours of intake - send 'Thank You + Next Steps' email; 5-7 days after draft sent - check if client reviewed, schedule attorney Q&A; 24 hours before signing - confirm date/time, attendees, notarization needs; 48 hours post-signing - email scanned copies, deliver originals if required; 30 days post-signing - follow up on trust funding or beneficiary changes. Tools: CMS messaging; use templates for consistent client communication; log all follow-up notes in matter history."
+  },
+  {
+   "n": 47,
+   "title": "Handle Confidential Information",
+   "text": "Section 6: Handle Confidential Information. Confidentiality protocols: do not share client details with third parties without consent; use CMS permission levels to restrict file access; use encrypted email when sharing sensitive files; password-protect PDFs with client medical or financial data. Legal compliance: ABA Model Rule 1.6 - duty of confidentiality; state-specific bar rules - follow jurisdictional guidelines (e.g., California Confidentiality Rule 1.6); HIPAA - if client's healthcare directives contain protected health info."
+  },
+  {
+   "n": 48,
+   "title": "Conflict Check",
+   "text": "Conflict Check: this process is observed to ensure that there's no conflict of interest between a current client and a new client, regardless of whether their matters are handled by different attorneys in the firm. If a new client challenges or tries to contest a current client, the new client will be referred out or declined with the approval of the head attorney."
+  },
+  {
+   "n": 49,
+   "title": "Conflict Check: Estate Planning and Prenuptial Agreements",
+   "text": "Conflict Check - for estate planning and prenuptial agreements: a waiver is required for both parties to sign. This is to protect the client's confidentiality of documents should a problem arise with the other client they are involved with. Example: Max and Lisa are engaged. Max is a client of Atty. A for his Last Will & Testament, and Lisa is a client of Atty. B for her prenuptial agreement and Last Will & Testament."
+  },
+  {
+   "n": 50,
+   "title": "Conflict Check: Estate Litigation, Guardianship and Probate",
+   "text": "Conflict Check - for estate litigation, guardianship and probate: these matters are sometimes contested (rivalry between siblings, blended family issues, or close friends and relatives). If there is a conflict of interest with a current client, the new client will automatically be declined for representation and referred out."
+  },
+  {
+   "n": 51,
+   "title": "Sample of a Website Inquiry",
+   "text": "Sample of a website inquiry (add as new client contact): screenshot of an email, 'New submission from Guide Book - Long Term Care & Medicaid Planning', from a WordPress site form. Fields: Full name - Verna Raynor; phone number; email address; How did you hear about this guide? - Online; What services are you interested in? - Estate Planning."
+  },
+  {
+   "n": 52,
+   "title": "Creating a New Contact via Clio Grow",
+   "text": "Creating a new contact via Clio Grow: screenshots of the Clio Grow 'Create new contact' form (new person: prefix, first, middle and last name, date of birth, contact type 'Lead', lead source 'Google Online Search', referred by, tags such as the Long Term Planning guide and 'Contact Us', email, phone, street address), with a 'Possible duplicate' warning offering 'Ignore duplicates' or 'Select contact', and the saved contact record for Verna Raynor showing contact details, tasks, timeline and associated matters."
+  },
+  {
+   "n": 53,
+   "title": "Sample of a Website Inquiry (for Intake)",
+   "text": "Sample of a website inquiry (for intake): screenshot of a website form email. Name: Morgan Brown; email; phone; which services are you interested in? Estate Planning; how did you hear about us? Family member; how can we help you? 'My fiance and I are expecting our first child in late April. We are looking to get married in January 2025 and wanted to set up wills and a prenuptial agreement.'"
+  },
+  {
+   "n": 54,
+   "title": "Creating a New Matter via Clio Grow",
+   "text": "Creating a new matter via Clio Grow: screenshots of the 'Quick Intake' window (new person; person details: first name Morgan, last name Brown, contact type Lead, lead source 'Referral - Other (use sparingly)', tag 'Contact Us', email, phone, with a 'Possible duplicate' warning) and the 'Matter details' section (matter type 'Estate Planning - Wills & POAs', matter status 'Newly Added', description 'EP couple - PreNup Agreement', estimated value, assigned staff member, location, and a matter note into which the website inquiry email has been pasted)."
+  },
+  {
+   "n": 55,
+   "title": "Creating a New Matter via Clio Grow",
+   "text": "Creating a new matter via Clio Grow: screenshots of the matter form's custom fields (Non-PNC caller name and contact info; opposing party(s) (conflict); originating attorney (intake); PNC #2 name and contact info; PNC location; repeat client?) with Back and 'Create matter' buttons, and the created matter page 'Estate Planning - Wills & POAs (Morgan Brown)' with matter details (status Newly Added, created on February 2, 2024, description 'EP couple - PreNup Agreement') and the intake process panel. The matter name and Matter Details are highlighted."
+  },
+  {
+   "n": 56,
+   "title": "Creating a New Matter via Clio Grow",
+   "text": "Creating a new matter via Clio Grow: enlarged screenshot of the matter page 'Estate Planning - Wills & POAs (Morgan Brown)' showing matter details (status Newly Added, assigned to, created on February 2, 2024, description 'EP couple - PreNup Agreement', location N/A, value N/A, non-PNC caller, opposing party(s) (conflict), originating attorney (intake), PNC #2), with the Matters icon in the left navigation highlighted, and the intake process, notes, communications and files tabs."
+  },
+  {
+   "n": 57,
+   "title": "Creating a New Matter via Clio Grow",
+   "text": "Creating a new matter via Clio Grow: screenshot of the matter page's lower half: custom fields (PNC #2 name and contact info, PNC location, repeat client), the Contacts panel showing Morgan Brown (primary) as a Lead with source 'Referral - Other' and tag 'Contact Us', and the timeline showing the pasted website inquiry email saved as a note."
+  },
+  {
+   "n": 58,
+   "title": "Matter Conversion - Practice Area",
+   "text": "Matter Conversion - Client Retains the Firm: screenshots of Clio Grow's 'Convert to Clio Manage' window (it will open a new matter, create new contacts, convert matter information, notes, intake forms, file attachments and signed documents; client; matter description; matter status; practice area; responsible and originating attorney; location; billing method) and the practice area dropdown options: Probate; Family - Other; Personal Injury; Estate Planning - Wills & POAs; Estate Planning - Trusts; Workers' Compensation; Guardianship; Medicaid Planning; Miscellaneous; Real Estate - Deed Preparation; Real Estate (Litigation); Fiduciary - Trustee or Guardian; Family - Adoptions; Estate Litigation; Medical Malpractice; Firm Administration; Trust Administration; Strategy Session; Litigation; EP - Strategy Session Only; Probate - Strategy Session Only."
+  },
+  {
+   "n": 59,
+   "title": "Matter Conversion - Billing Method",
+   "text": "Matter Conversion - Client Retains the Firm: screenshot of the 'Convert to Clio Manage' window with the billing method options enlarged: Hourly, Contingency, or Flat Rate. Selecting Flat Rate asks for a rate in dollars; selecting Contingency asks for a rate in percent."
+  },
+  {
+   "n": 60,
+   "title": "Matter Conversion - Location",
+   "text": "Matter Conversion - Client Retains the Firm: screenshot of the 'Convert to Clio Manage' window with the Location dropdown enlarged: Kent Island Office, Pasadena Office, Annapolis Office, Frederick Office, White Marsh Office."
+  },
+  {
+   "n": 61,
+   "title": "Matter Conversion - Responsible Attorney",
+   "text": "Matter Conversion - Client Retains the Firm: screenshot of the 'Convert to Clio Manage' window with the Responsible Attorney dropdown enlarged, listing the firm's attorneys (Tara Frame, Erica Redmond, Veronica Zoberbier, Katie DiFerdinando, Sharon Ritter Beall)."
+  },
+  {
+   "n": 62,
+   "title": "Matter Conversion - Matter with Additional Name",
+   "text": "Matter Conversion - Client Retains the Firm: Matter with additional name: screenshot of the 'Convert to Clio Manage' window for a matter with a primary client and a 'Related Contacts' entry for a second person, with the relationship field filled in, plus matter description, status, practice area, responsible and originating attorney, location (Kent Island Office) and billing method (Hourly)."
+  },
+  {
+   "n": 63,
+   "title": "Calls: Scheduling, Rescheduling, Cancellation",
+   "text": "Types of Calls & SOP - Inbound/Outbound: Scheduling / Rescheduling / Cancellation of Appointment. Can be both an inbound and outbound call. Changes are due to a conflict of schedule (attorney's or client's side). Clients always check their calendars (manually or with an app). Appointments are based on the availability of the attorney; if it's beyond the attorney's regular time, it needs prior approval (case-to-case basis)."
+  },
+  {
+   "n": 64,
+   "title": "Calls: Rescheduling via Calendly",
+   "text": "Types of Calls & SOP - Inbound/Outbound: Scheduling / Rescheduling / Cancellation of Appointment. If cancellation is done via Calendly, leave the 'Reason' tab blank; put the reason on the Manage calendar for internal reference. It's recommended to confirm with the client receipt of the calendar notification. We can only reschedule an event via Calendly using the same event type/category, e.g., Zoom to Zoom, in person to in person, phone call to phone call."
+  },
+  {
+   "n": 65,
+   "title": "Calls: Ballpark Inquiry / Quote",
+   "text": "Types of Calls & SOP - Ballpark Inquiry/Quote. Some clients are shopping, so they ask about fees or the rate of the attorney and paralegal per hour. Example in Maryland: $400 initial consultation (EP, Guardianship, Estate Litigation); $400 will document review; $600 trust document review (the document has more pages and complex language); no consult fee for Probate, Prenuptial Agreement and Personal Injury. Disclaimer: depending on your firm's protocol, always use the phrase 'it will start at.' The attorney will determine the final amount during the consultation, based on the services or documents required by the client."
+  },
+  {
+   "n": 66,
+   "title": "Calls: Transfer of Calls",
+   "text": "Types of Calls & SOP - Transfer of Calls, external to internal. When current clients request to speak with the attorney or the paralegal, transfer the call. When time permits, inform the paralegal about the transferred call (on a busy day they tend to forget to check their voicemails). When the call is not answered, it should automatically go to their voicemail. Once the client hires the firm, they will get a notification of the email and extension number of the paralegal for direct contact. Note: follow the firm's protocol for cold or warm transfers."
+  },
+  {
+   "n": 67,
+   "title": "Calls: Case Follow-Up",
+   "text": "Types of Calls & SOP - Case Follow-Up: client calls for a case update from the paralegal or attorney. Verify the name and check the matter in Clio. If the paralegal is available, transfer the call; if not, offer to get their message and assure the client that the information will be passed along accordingly. Do not promise a specific time for the callback. Immediately notify the concerned party via email (cc paralegal/assistant) or message the attorney. Wait for instructions. Task to monitor whether the client was assisted."
+  },
+  {
+   "n": 68,
+   "title": "Calls: Message Receiver / Coordinator",
+   "text": "Types of Calls & SOP - Message Receiver/Coordinator: the concerned party is out of office (OOO). Inform the client that the concerned party is out of the office. Get the full name, phone number, email address and the best time to call them back. Pass the message to the concerned attorney, paralegal or team member through all channels of communication. If possible, set a task or calendar a callback."
+  },
+  {
+   "n": 69,
+   "title": "Calls: Dropping or Picking Up Documents",
+   "text": "Types of Calls & SOP - Dropping or Picking Up Documents - Calendar Scheduling. Clients planning to drop off a check or pick up or drop off their documents need to be scheduled on the calendar with the paralegal or office manager. Notify the assigned attorney/paralegal. Follow the firm's protocol on handling physical documents. Update the matter's Notes tab about the status, for reference."
+  },
+  {
+   "n": 70,
+   "title": "Calls: Document Drop-Off Calendar Example",
+   "text": "Types of Calls & SOP - Dropping or Picking Up Documents: screenshot of the firm's shared day-view calendar in Clio with columns for each staff member, and a highlighted event 'Drop off Check payment O'Brien' on Thursday, January 25, 2024, 2:30-3:00 p.m., at the Pasadena location, attendees listed, a link to the matter, with Edit event, Add time and Delete buttons."
+  },
+  {
+   "n": 71,
+   "title": "Client Care Coordinator: Introduction",
+   "text": "Client Care Coordinator - Duties and Responsibilities - Introduction. The Client Care Coordinator will engage clients and potential new clients (PNC) in a positive and professional manner through the client support process, and provide top-notch service to incoming callers and new leads. (Model-house photo.)"
+  },
+  {
+   "n": 72,
+   "title": "Client Care Coordinator: Client Intake & Scheduling",
+   "text": "Client Care Coordinator - Duties and Responsibilities - Client Intake & Scheduling: organize and track potential new clients (PNC); answer incoming calls, respond to emails, etc., and gather pertinent information (name, contact info); encode PNCs and professional contacts (including organizations and firms) in the CMS and check relevant case files; pre-screen PNCs before booking an initial consultation, collecting enough information to determine whether a PNC is a fit for the firm; run conflict checks to be sure there's no reason the firm can't work for a PNC. (Model-house photo.)"
+  },
+  {
+   "n": 73,
+   "title": "Client Care Coordinator: Client Intake & Scheduling (cont.)",
+   "text": "Client Care Coordinator - Duties and Responsibilities - Client Intake & Scheduling: collect PNC key information via an intake questionnaire; collect lead source information and office location information for data/reporting; collect consultation fees, deposits and retainers; diligently follow up on open tasks; assist the paralegal or attorney with current client scheduling, follow-up and other tasks as requested; using Calendly. (Model-house photo.)"
+  },
+  {
+   "n": 74,
+   "title": "Client Care Coordinator: Customer Service Skills",
+   "text": "Client Care Coordinator - Knowledge, Skills & Abilities - Customer Service Skills: conscientious; problem solver; positive attitude; empathy; patience; politeness; active listening skills in client interactions. (Model-house photo.)"
+  },
+  {
+   "n": 75,
+   "title": "Client Care Coordinator: Organizational Skills and Adaptability",
+   "text": "Client Care Coordinator - Knowledge, Skills & Abilities - Organizational Skills: excellent organizational skills are needed to manage potential clients' contact and case information; ability to perform and prioritize multiple tasks across several case files simultaneously. Adaptability: stay focused on tasks while being adaptable to changes, ensuring a consistent client experience and maintaining firm standards. (Model-house photo.)"
+  },
+  {
+   "n": 76,
+   "title": "Client Care Coordinator: Communication Skills and Confidentiality",
+   "text": "Client Care Coordinator - Knowledge, Skills & Abilities - Communication Skills: develop interviewing skills to ask effective questions for information gathering; demonstrate strong written and communication skills for explaining next steps and creating client profiles for attorneys; manage communications efficiently and effectively. Confidentiality: maintain client and firm confidentiality; exercise discretion and good judgment. (Model-house photo.)"
+  },
+  {
+   "n": 77,
+   "title": "Client Care Coordinator: Language and Math Skills",
+   "text": "Client Care Coordinator - Knowledge, Skills & Abilities - Language Skills: capable of reading and interpreting safety rules, operating instructions, and procedure manuals; able to write routine reports and correspondence; effective in speaking before groups of customers or employees. Math Skills: efficiency in calculation and computation (rate, ratio and percentage). (Model-house photo.)"
+  },
+  {
+   "n": 78,
+   "title": "Client Care Coordinator: General Duties",
+   "text": "Client Care Coordinator - General Duties: email monitoring (payments, client, client's client, tasks from CMS); task management; call handling (outbound and inbound); lead management; build and create case files; intake; payment collection; update case files; concern/issue reporting and handling. (Model-house photo.)"
+  },
+  {
+   "n": 79,
+   "title": "Calendar Management: Setting Up Appointments",
+   "text": "Calendar Management - Setting Up Appointments: in person (set up in the physical office); virtual (video calling platforms such as Zoom and Google Meet); phone call. Notes: all meetings are scheduled by appointment or depending on firm protocols. For urgent concerns, verify with the attorney and obtain approval to schedule, even if you see an open time in the attorney's calendar. (Model-house photo.)"
+  },
+  {
+   "n": 80,
+   "title": "Calendar Management: Types of Appointments",
+   "text": "Calendar Management - Types of Appointments: initial consultation; new client call; discovery call (intake call with client coordinators); current client call (phone call, virtual or in person); initial trust plan review; initial will plan review; signing meeting; estate/probate review. (Model-house photo.)"
+  },
+  {
+   "n": 81,
+   "title": "Calendar Management: Types of Calendars and Key Details",
+   "text": "Calendar Management - Types of Calendars: CMS calendar, a unified calendaring system integrated with the case management system; calendar application, a standalone calendaring system that can be integrated with the firm's case files. Key details to include: date, time, name of client, email address, telephone number, place, type of meeting. Accuracy is a must. (Model-house photo.)"
+  },
+  {
+   "n": 82,
+   "title": "Calendar Management: Sample Calendars (Calendly Event)",
+   "text": "Calendar Management - Sample Calendars: screenshot of a Calendly event detail for Monday, January 29, 2024, 10:00-11:00 a.m., a client with an attorney, event type 'Initial Consultation (60 Min, Zoom)', showing Reschedule and Cancel buttons, the invitee's email, location (Zoom web conference), text reminder number, invitee time zone (Eastern Time - US & Canada), an option to add meeting notes, and the date created."
+  },
+  {
+   "n": 83,
+   "title": "Calendar Management: Sample Calendars (Calendly List)",
+   "text": "Calendar Management - Sample Calendars: screenshot of Calendly's 'Scheduled events' list for Monday, January 29, 2024, showing upcoming events by time with the client, host and event type, such as Initial Consultation (60 Min, Zoom), Signing Meeting (Pasadena), Discovery Call (15 min), Current Client Call (30 min), New Client Call (15 min), and Signing Meeting (60 min)."
+  },
+  {
+   "n": 84,
+   "title": "Calendar Management: Clio Calendar Day View",
+   "text": "Calendar Management - Sample Calendars: Clio Calendar day view. Screenshot of Clio Manage's calendar for Monday, January 29, 2024, with a color-coded column for each attorney and staff member showing meetings, reviews, signings and filing blocks."
+  },
+  {
+   "n": 85,
+   "title": "Calendar Management: Clio Calendar Weekly View",
+   "text": "Calendar Management - Sample Calendars: Clio Calendar weekly view. Screenshot of Clio Manage's calendar for the week of March 24-30, 2024, with all-day items (such as creditor deadlines, work-from-home notes and 'No new appointments') and densely stacked color-coded appointments."
+  },
+  {
+   "n": 86,
+   "title": "Calendaring Steps: Calendly",
+   "text": "Calendar Management - Calendaring Steps - Calendly. To schedule a consultation/event: search for the attorney/paralegal/team member under Event Type; choose the meeting type and click 'view booking page'; select a suitable day and time for the client; enter the required information - first and last name, email, and phone number (multiple emails can be added); click 'Schedule Event' to finalize; confirm with the client that they received the appointment notification, for reference and to ensure the correct email was used."
+  },
+  {
+   "n": 87,
+   "title": "Calendaring Steps: Calendly Visual Illustration",
+   "text": "Calendar Management - Calendaring Steps - Calendly, visual illustration: screenshots with arrows showing the flow from Calendly's Event Types page (an attorney's 'Discovery Call (15 Min)' event highlighted) to the booking page, selecting a date and time, and entering details (first name, last name, email, phone number) before clicking 'Schedule Event'."
+  },
+  {
+   "n": 88,
+   "title": "Calendaring Steps: Clio Manage",
+   "text": "Calendar Management - Calendaring Steps - Clio Manage. To schedule a new event: 1. Select 'New Event.' 2. Complete the necessary fields: client name, date, additional notes. 3. Choose the day, time, and duration. 4. Select the meeting host and add assisting team members (the default is your calendar). 5. Email/text the client for reference if needed. 6. Send a calendar screenshot to the attorney for verification if instructed. Note: use manual plotting via Manage for clients without an email or phone number, or if specific times are unavailable on Calendly. A buffer is included for attorneys' preparation."
+  },
+  {
+   "n": 89,
+   "title": "Calendaring Steps: Rescheduling via Calendly",
+   "text": "Calendar Management - Calendaring Steps - Rescheduling via Calendly: 1. Locate the current calendar event. 2. Select the option to reschedule. 3. Choose the new date and time for the event. 4. A notification will be sent to the invitees (provide a reason only if it won't create a negative impression on the client), for example: 'Rescheduled by PNC - work conflict.' 5. Confirm that the client received the calendar notification, to ensure they have a reference and to prevent any issues regarding non-receipt."
+  },
+  {
+   "n": 90,
+   "title": "Calendaring Steps: Rescheduling via Calendly (Screenshot)",
+   "text": "Calendar Management - Calendaring Steps - Rescheduling via Calendly: screenshot of Calendly's 'Reschedule Event - Select a Date & Time' page for a 'Discovery Call (15 min)' phone call, showing the former time, a January 2024 calendar with the 31st selected, the time zone, and a column of available time slots, beside the host's schedule for that day."
+  },
+  {
+   "n": 91,
+   "title": "Calendaring Steps: Rescheduling via Manage",
+   "text": "Calendar Management - Calendaring Steps - Rescheduling via Manage: 1. Find the existing event. 2. Select Edit. 3. Update the day or time. 4. Click Notify attendees (optional) if you wish attendees to receive an update: a. new clients - no option to notify because they are not yet on Manage; b. current clients may be notified via text or email if they have subscribed to the app on their phone. 5. Send an email/text message to the client for their reference."
+  },
+  {
+   "n": 92,
+   "title": "Calendaring Steps: Rescheduling via Manage (Screenshot)",
+   "text": "Calendar Management - Calendaring Steps (labeled 'Rescheduling via Calendly'): screenshot of the Clio Manage day calendar for Tuesday, February 6, 2024, with an event circled and its pop-up enlarged: 'Review Attorney Consult Form - Christopher Sim', 4:30-5:00 p.m., a link to the probate matter, the staff member, and the 'Edit event' button highlighted."
+  },
+  {
+   "n": 93,
+   "title": "Calendaring Steps: Editing the Event (Screenshot)",
+   "text": "Calendar Management - Calendaring Steps (labeled 'Rescheduling via Calendly'): two screenshots of the Clio Manage 'Event details' editing window (title, start and end date and time, location, matter, reminders, save-to-calendar, event type, description with the matter link, and invite attendees), the second with the date/time fields, attendee, calendar and description highlighted, and Save event / Delete event buttons."
+  },
+  {
+   "n": 94,
+   "title": "Calendaring Steps: Schedule Cancellation via Calendly",
+   "text": "Calendar Management - Calendaring Steps - Schedule Cancellation via Calendly: 1. Find the existing event. 2. Click Cancel. 3. A notification will be sent to the invitee(s) (provide a reason only if it won't imply a negative impression to the client), e.g., switching from in person to a Zoom meeting or vice versa. 4. Update the Manage calendar to move the cancelled meeting to 'Cancelled Events.' Note: the client doesn't need to be on the phone while cancelling the event. Cancellation also happens when switching the meeting type. Clients have the option to cancel on their own, so the Manage calendar needs to be monitored daily for discrepancies."
+  },
+  {
+   "n": 95,
+   "title": "Calendaring Steps: Cancellation via Calendly (Screenshot)",
+   "text": "Calendar Management - Calendaring Steps - Schedule Cancellation via Calendly: screenshot of a Calendly event (Initial Consultation, 60 Min, Pasadena, 3:00-4:00 p.m., 'Rescheduled by [staff]: No reason provided') with Reschedule and Cancel buttons, and the 'Cancel Event' dialog asking to confirm the cancellation, with an optional message box and 'No, don't cancel' / 'Yes, cancel' buttons; a cancellation email will also go out to the invitee."
+  },
+  {
+   "n": 96,
+   "title": "Calendaring Steps: Moving to Cancelled Events (Screenshot)",
+   "text": "Calendar Management - Calendaring Steps - Schedule Cancellation via Calendly: screenshots showing the struck-through cancelled Calendly event ('Canceled by [staff]: No reason provided'), the matching event on the Clio Manage calendar for Wednesday, February 7, 2024 (circled, labeled 'Canceled'), and the event's 'Save to this calendar' dropdown with 'Cancelled Events' highlighted."
+  },
+  {
+   "n": 97,
+   "title": "Calendaring Steps: Schedule Cancellation via Manage",
+   "text": "Calendar Management - Calendaring Steps - Schedule Cancellation via Manage: 1. Find the existing event. 2. Click Edit Event. 3. Choose the category 'Cancelled' calendar to move the cancelled event. 4. The notification alert will no longer prompt to update. 5. Note: ALL cancelled events SHOULD NOT BE DELETED; they will only be moved under Cancelled Events, for future reference. (Shown beside a Clio calendar screenshot with the 'Cancelled Events' column highlighted.)"
+  },
+  {
+   "n": 98,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You' spelled in colorful letter blocks, with the Legal Support Help logo and the quote: 'The beautiful thing about learning is that no one can take it away from you.' - B.B. King."
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Montoya File",
+  "role": "Estate planning legal assistant (VA) at Hollister Estate Planning Group",
+  "caseFile": {
+   "client": "Rafael A. Montoya and Teresa L. Montoya",
+   "matter": "Joint estate plan for a blended family (revocable trust plan with planning for a son who receives SSI and Medi-Cal) - new matter, intake through hiring",
+   "summary": "Rafael Montoya, 61, a retired civil engineer, and his wife Teresa, 58, a school librarian, live in South Pasadena. They married in 2020; it is a second marriage for both. Rafael has two children with his former wife, Lorena Quintero: Isabel, 30, a nurse in San Diego, and Gabriel, 27, who has Down syndrome, lives with Rafael and Teresa, and receives SSI and Medi-Cal. Teresa has one son from her first marriage, Daniel Reyes, 32. Rafael has no estate plan at all; his only paperwork is a 2004 beneficiary form on his 401(k) that still names Lorena. His financial advisor, Kevin Oyelaran, sent him to the firm, and Rafael filled out the website inquiry form on Sunday night. Rafael is having hip replacement surgery on January 12, 2027 and wants everything signed before then. His assets include the South Pasadena house (in his sole name, bought in 2011 before the marriage), a Big Bear cabin he owns with his brother Tomas as joint tenants, a brokerage account, a 401(k), a term life policy and bank accounts. Your job this week is the intake side of the file: the intake call, creating the matter, the conflict check, booking and confirming the consultation, the guided intake questionnaire, converting the matter once they hire the firm, setting up the folders, tasks and invoice, and handling the calls that follow. You do not advise anyone on trusts, Gabriel's benefits, beneficiary forms or who should inherit. Those questions go to Atty. Hollister, and nothing about the file is shared with anyone the clients have not authorized.",
+   "people": [
+    {
+     "name": "Rafael A. Montoya",
+     "role": "Client (PNC until hired)",
+     "detail": "61, retired civil engineer; (626) 555-0142, rafael.montoya@example.com; prefers phone calls; hip surgery 01/12/2027; wants documents signed before surgery"
+    },
+    {
+     "name": "Teresa L. Montoya",
+     "role": "Client / Spouse",
+     "detail": "58, school librarian; (626) 555-0147, teresa.montoya@example.com; married Rafael in 2020; prefers email; wants her son Daniel included in the plan"
+    },
+    {
+     "name": "Gabriel Montoya",
+     "role": "Rafael's son",
+     "detail": "27, has Down syndrome, lives with Rafael and Teresa; receives SSI and Medi-Cal; named POD beneficiary on Rafael's savings account"
+    },
+    {
+     "name": "Isabel Montoya",
+     "role": "Rafael's daughter",
+     "detail": "30, nurse in San Diego; (619) 555-0163; not a client and not authorized to receive information about the plan"
+    },
+    {
+     "name": "Daniel Reyes",
+     "role": "Teresa's son (Rafael's stepson)",
+     "detail": "32; Rafael co-signed his auto loan in 2024"
+    },
+    {
+     "name": "Lorena Quintero (formerly Montoya)",
+     "role": "Rafael's former wife",
+     "detail": "Divorced from Rafael in 2016; still the named beneficiary on Rafael's 401(k) form from 2004; appears in the firm's conflict database"
+    },
+    {
+     "name": "Tomas Montoya",
+     "role": "Rafael's brother",
+     "detail": "Co-owns the Big Bear cabin with Rafael as joint tenants; a former firm client (2019 will, closed)"
+    },
+    {
+     "name": "Kevin Oyelaran, CFP",
+     "role": "Financial advisor / referral source",
+     "detail": "Foothill Securities; (626) 555-0188, k.oyelaran@example.com; manages Rafael's brokerage account"
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Residence, 2217 Marengo Place, South Pasadena",
+     "title": "Rafael A. Montoya, a single man (deed recorded 2011); mortgage balance about $310,000",
+     "value": 1250000,
+     "passes": "Probate (no trust yet)"
+    },
+    {
+     "asset": "Cabin, Big Bear Lake (full value)",
+     "title": "Rafael Montoya and Tomas Montoya, as joint tenants",
+     "value": 520000,
+     "passes": "Joint tenancy (to Tomas)"
+    },
+    {
+     "asset": "Foothill Securities brokerage account",
+     "title": "Rafael A. Montoya, individual account, no TOD",
+     "value": 385000,
+     "passes": "Probate"
+    },
+    {
+     "asset": "Kessler Engineering 401(k)",
+     "title": "Rafael A. Montoya; 2004 beneficiary form names Lorena Montoya (now Quintero)",
+     "value": 640000,
+     "passes": "Beneficiary designation"
+    },
+    {
+     "asset": "Term life insurance, Golden Coast Life",
+     "title": "Owner and insured Rafael; beneficiary Teresa Montoya",
+     "value": 500000,
+     "passes": "Beneficiary designation"
+    },
+    {
+     "asset": "Arroyo Federal Credit Union joint checking",
+     "title": "Rafael and Teresa Montoya, joint with right of survivorship",
+     "value": 42000,
+     "passes": "Joint tenancy (to Teresa)"
+    },
+    {
+     "asset": "Arroyo Federal Credit Union savings",
+     "title": "Rafael A. Montoya, POD Gabriel Montoya",
+     "value": 28000,
+     "passes": "Beneficiary designation (POD)"
+    },
+    {
+     "asset": "2021 Toyota Tacoma, tools and household items",
+     "title": "Rafael A. Montoya",
+     "value": 38000,
+     "passes": "Probate"
+    }
+   ],
+   "keyDates": [
+    {
+     "date": "12/06/2026",
+     "item": "Website inquiry submitted (Sunday, 9:52 p.m.)"
+    },
+    {
+     "date": "12/10/2026",
+     "item": "Initial consultation with Atty. Hollister, 10:00 a.m., in person, Pasadena office"
+    },
+    {
+     "date": "12/17/2026",
+     "item": "Document review meeting with Rafael and Teresa (originally booked on Zoom)"
+    },
+    {
+     "date": "01/06/2027",
+     "item": "Target signing meeting, Pasadena office"
+    },
+    {
+     "date": "01/12/2027",
+     "item": "Rafael's hip replacement surgery"
+    }
+   ]
+  },
+  "activities": [
+   {
+    "id": "d5a1",
+    "title": "The Website Inquiry and the Intake Call",
+    "minutes": 10,
+    "slideRefs": [
+     12,
+     24,
+     25,
+     26,
+     27,
+     42,
+     51,
+     65
+    ],
+    "clock": "Mon 12/07/2026 · 8:40 a.m.",
+    "brief": "A website inquiry came in over the weekend, and Rafael Montoya picked up when you called him back at 8:40. Complete the intake call, keep his legal questions for Atty. Hollister, and log the call. You are gathering facts, not answering legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Website inquiry",
+      "kind": "email",
+      "content": "From: website@hollisterestateplanning.example.com\nTo: intake@hollisterestateplanning.example.com\nSent: Sun 12/06/2026 9:52 p.m.\nSubject: New submission - Contact Us\n\nFull name: Rafael Montoya\nPhone: (626) 555-0142\nEmail: rafael.montoya@example.com\nWhich services are you interested in? Estate Planning\nHow did you hear about us? My financial advisor (Kevin Oyelaran, Foothill Securities)\nHow can we help you?\n\"My wife and I need wills or a trust. We each have kids from before. My son Gabriel has Down syndrome and gets SSI. I'm having hip surgery January 12 and want this done before then. Is a special needs trust what we need?\""
+     },
+     {
+      "label": "Exhibit 2 - Firm intake SOP and fee schedule (excerpt)",
+      "kind": "document",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - NEW LEAD SOP\n1. Return website inquiries the next business morning (outbound call).\n2. Intake call: client name (main signatory), email and phone, preferred office, confirm California residency, existing estate planning documents, main goal.\n3. Create the matter in Clio Grow; run the conflict check BEFORE offering any time.\n4. Schedule the consultation, send the payment link, confirm the appointment.\n\nFee guidance for callers (always say 'it will start at'):\n- Initial estate planning consultation: $450 (credited to the flat fee if the client hires the firm)\n- Joint revocable trust plan: starts at $4,800\nThe attorney sets the final fee at the consultation."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the firm's new-matter steps for the Montoya inquiry in the order the training gives them.",
+      "items": [
+       "Outbound call: return Rafael's website inquiry",
+       "Create the matter in the CMS, fill out the intake form and run the conflict check",
+       "Schedule the consultation based on the client's preference and the attorney's availability",
+       "Collect the consult payment (payment link or during the call)",
+       "Confirm the appointment by phone before the consultation"
+      ],
+      "explanation": "The intake-for-a-new-matter procedure is: inbound/outbound call, create matter (which includes the intake form and conflict check), schedule appointment, collect payment, and confirm appointment. The conflict check sits inside 'create matter', so it happens before any time is offered.",
+      "slideRef": 25
+     },
+     {
+      "type": "multi",
+      "prompt": "The firm keeps the intake call short to respect the client's time and avoid giving legal advice. Which items do you collect on this call? Select ALL that apply.",
+      "options": [
+       "Rafael's full name as the main signatory, plus his email and phone number",
+       "Whether he and Teresa have any existing estate planning documents",
+       "Which type of trust would best protect Gabriel's SSI",
+       "Confirmation that they live in California and which office they prefer",
+       "Their main goal for creating estate planning documents",
+       "Gabriel's full medical records"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4
+      ],
+      "explanation": "In the simple intake model, staff gather basic information: client name (main signatory), email and phone, preferred office, state residency, existing documents, main goal, then schedule and collect the consult fee. Choosing a trust is a legal recommendation reserved for the attorney, and medical records are not part of an intake call.",
+      "slideRef": 42
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you say?",
+      "from": {
+       "who": "Rafael Montoya",
+       "via": "call",
+       "time": "8:47 a.m.",
+       "line": "Kevin said you folks do special needs trusts. So that's what I need for Gabriel, right? Or should I just leave his share to Isabel and trust her to take care of him?"
+      },
+      "options": [
+       "\"Leaving it to Isabel is simplest, so most families do that.\"",
+       "\"Yes, a third-party special needs trust is the right choice for Gabriel.\"",
+       "\"Those are important questions for Atty. Hollister. I'm noting both of them so she can go over your options with you at the consultation.\"",
+       "\"You don't need anything special, because SSI isn't affected by inheritances.\""
+      ],
+      "answer": 2,
+      "explanation": "Which trust (if any) fits Gabriel, and whether to rely on Isabel, are legal judgments. The legal assistant records the question and routes it to the attorney. The last option is also wrong on the law: SSI is means-tested, and an outright inheritance can cost Gabriel his eligibility.",
+      "slideRef": 12
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you answer the fee question?",
+      "from": {
+       "who": "Rafael Montoya",
+       "via": "call",
+       "time": "8:53 a.m.",
+       "line": "Ballpark, what's this going to cost us? Kevin said another firm quoted his client three grand."
+      },
+      "options": [
+       "\"It will be exactly $4,800 for both of you.\"",
+       "\"The consultation is $450, and a joint trust plan will start at $4,800. Atty. Hollister will give you the final fee at the consultation once she knows what documents you need.\"",
+       "\"We'll match the other firm's quote of $3,000.\"",
+       "\"I can't discuss fees at all until you hire us.\""
+      ],
+      "answer": 1,
+      "explanation": "For ballpark inquiries, the SOP is to use the phrase 'it will start at' and explain that the attorney sets the final amount at the consultation, based on the services and documents needed. Quoting an exact figure or matching another firm's price commits the attorney to something only she can decide.",
+      "slideRef": 65
+     },
+     {
+      "type": "mc",
+      "prompt": "Which item from the call do you flag as urgent in your intake notes for Atty. Hollister?",
+      "options": [
+       "Rafael's hip surgery on 01/12/2027 and his wish to have everything signed before then",
+       "Rafael prefers phone calls to email",
+       "Kevin Oyelaran referred the clients",
+       "The clients live in South Pasadena"
+      ],
+      "answer": 0,
+      "explanation": "The guided interview procedure ends with 'flag urgent or complex issues'. A firm deadline set by surgery affects scheduling, drafting and the signing date, so the attorney needs to see it right away. The other facts are recorded but are not urgent.",
+      "slideRef": 24
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the client file note for this call, using the house format MM/DD/YYYY - what you did. (your initials)",
+      "fields": [
+       {
+        "label": "Client file note",
+        "re": "^12/07/2026 - .*(intake|call|spoke|returned).*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Returned website inquiry and completed intake call with Rafael Montoya; logged his special needs trust question for Atty. Hollister; conflict check next. (ab)"
+       }
+      ],
+      "explanation": "House rule: MM/DD/YYYY - what you did. (initials). The note records the intake call and that the legal question was routed to the attorney, so anyone reading the file knows nothing was advised.",
+      "slideRef": 46
+     }
+    ]
+   },
+   {
+    "id": "d5a2",
+    "title": "Conflict Check and Booking the Consultation",
+    "minutes": 10,
+    "slideRefs": [
+     27,
+     28,
+     29,
+     30,
+     48,
+     49,
+     50,
+     72,
+     81
+    ],
+    "clock": "Mon 12/07/2026 · 11:15 a.m.",
+    "brief": "Marcus Bell ran the conflict search you requested, and there is a match. Report it, wait for Atty. Hollister's decision, then book the consultation, send the confirmation and payment link, and set the confirmation call.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Conflict search results (Clio)",
+      "kind": "table",
+      "content": "CONFLICT SEARCH - requested 12/07/2026 9:20 a.m. - run by M. Bell\n\nName searched                    | Result\nRafael A. Montoya                | No match\nTeresa L. Montoya                | No match\nLorena Quintero (fka Montoya)    | MATCH - CURRENT CLIENT: 'Quintero - Trust Amendment', opened 09/14/2026, Atty. Hollister\nTomas Montoya                    | MATCH - FORMER CLIENT: 'Montoya, T. - Will', closed 2019\nIsabel Montoya                   | No match\nGabriel Montoya                  | No match\nDaniel Reyes                     | No match"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nSent: Mon 12/07/2026 1:05 p.m.\nRe: Montoya conflict\n\nThanks for flagging Lorena and Tomas before booking. I've reviewed both. Neither stops us from meeting with Rafael and Teresa, but say nothing to them about Lorena's or Tomas's matters. I'll cover joint representation and the written consent with Rafael and Teresa at the consult.\n\nBook them Thursday 12/10 at 10:00 a.m., in person here in Pasadena (90 min). Send the confirmation and the $450 payment link.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Before the conflict search, which names should go into it? Select ALL that apply.",
+      "options": [
+       "Rafael and Teresa Montoya",
+       "Lorena Quintero, Rafael's former wife",
+       "Tomas Montoya, the co-owner of the cabin",
+       "Isabel, Gabriel and Daniel, the children who may be beneficiaries",
+       "Only Rafael, since he submitted the inquiry",
+       "No one until after the consultation"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Conflict checks make sure there is no conflict between a current client and a new one. Run both prospective clients and the people whose interests may be affected: the former spouse, the co-owner of property, and likely beneficiaries. The check is part of creating the matter, so it happens before the consultation is booked.",
+      "slideRef": 27
+     },
+     {
+      "type": "mc",
+      "prompt": "The search shows Lorena Quintero is a current client of the firm. What do you do?",
+      "options": [
+       "Call Rafael and tell him the firm already represents his ex-wife",
+       "Book the consultation anyway, since conflicts only matter in litigation",
+       "Delete Lorena's name from the search so the result is clean",
+       "Hold the booking and report both matches to Atty. Hollister, then wait for her decision"
+      ],
+      "answer": 3,
+      "explanation": "Whether a match is a conflict, and what to do about it, is the attorney's call. The new client is declined or referred out only with the head attorney's approval. Telling Rafael about Lorena's matter would breach Lorena's confidentiality, and editing the search hides the problem.",
+      "slideRef": 48
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you reply to Teresa?",
+      "from": {
+       "who": "Teresa Montoya",
+       "via": "email",
+       "time": "1:20 p.m.",
+       "line": "Quick question before Thursday - can Rafael and I both use Atty. Hollister, or do I need my own lawyer since we each have kids from before?"
+      },
+      "options": [
+       "\"Couples always share a lawyer, so it's no problem.\"",
+       "\"Atty. Hollister will go over joint representation with you both at the consultation, including the written consent spouses sign when they plan together. I've noted your question for her.\"",
+       "\"You'll definitely need your own lawyer because of Daniel.\"",
+       "\"I'll email you the waiver form now so you can sign it before the meeting.\""
+      ],
+      "answer": 1,
+      "explanation": "When related clients plan together, the firm requires both to sign a waiver (in California, informed written consent under Rule 1.7) after the attorney explains it. Whether joint representation works for this couple is the attorney's judgment, and the consent is explained and presented by her, not mailed out by staff ahead of time.",
+      "slideRef": 49
+     },
+     {
+      "type": "fields",
+      "prompt": "Atty. Hollister approved the booking. Type the calendar entry using the house format MM/DD/YYYY - CLIENT SURNAME - event.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/10/2026 - montoya - (in(\\s*-\\s*|\\s)person )?(initial )?consult(ation)?\\b.*$",
+        "answer": "12/10/2026 - MONTOYA - Initial Consultation (In Person, Pasadena, 10:00 a.m.)"
+       }
+      ],
+      "explanation": "House rule: MM/DD/YYYY - CLIENT SURNAME - event, with the surname in capitals. The entry should also hold the key details: time, place and type of meeting.",
+      "slideRef": 81
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the subject line of your confirmation email to Rafael, using the house format Client Full Name - Topic.",
+      "fields": [
+       {
+        "label": "Email subject",
+        "re": "^rafael (a\\. )?montoya - (initial )?consult(ation)?( appointment)? confirm(ation|ed)\\.?$",
+        "answer": "Rafael Montoya - Initial Consultation Confirmation"
+       }
+      ],
+      "explanation": "House rule for email subjects: Client Full Name - Topic. Rafael is the main signatory, so his name leads.",
+      "slideRef": 30
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you do?",
+      "from": {
+       "who": "Rafael Montoya",
+       "via": "text",
+       "time": "2:02 p.m.",
+       "line": "Got your email. I'd rather pay the $450 myself tonight, if that works, instead of reading my card over the phone."
+      },
+      "options": [
+       "Send the payment link by email so he can pay by credit card or e-check",
+       "Tell him payment can only be taken in person at the consultation",
+       "Ask him to text you his card number instead",
+       "Waive the fee because Kevin referred him"
+      ],
+      "answer": 0,
+      "explanation": "If the client wants to pay on their own, the SOP is to send the payment link by email (credit card or e-check). Card numbers are never collected by text, and only the attorney can waive a fee.",
+      "slideRef": 29
+     },
+     {
+      "type": "mc",
+      "prompt": "It is Monday afternoon and the $450 is still unpaid. Under the SOP, when do you make the confirmation call for Thursday's consultation?",
+      "options": [
+       "Wednesday 12/09, one day before",
+       "Thursday 12/10, one hour before",
+       "No call is needed, because the email is enough",
+       "Tuesday 12/08, two days before"
+      ],
+      "answer": 3,
+      "explanation": "Call two days before the consultation if the fee is unpaid, so there is time to collect it and follow up, or one day before if it is already paid. With the fee unpaid, the call goes on Tuesday 12/08. If Rafael pays tonight, the call can move to Wednesday.",
+      "slideRef": 30
+     }
+    ]
+   },
+   {
+    "id": "d5a3",
+    "title": "The Guided Intake Interview",
+    "minutes": 10,
+    "slideRefs": [
+     24,
+     37,
+     38,
+     39,
+     40,
+     41,
+     45
+    ],
+    "clock": "Tue 12/08/2026 · 10:00 a.m.",
+    "brief": "Because this is a blended family with a son on benefits, Atty. Hollister wants the full guided questionnaire done before Thursday. You interviewed Rafael and Teresa by phone this morning. Organize what they told you, work out the figures she asked for, and flag what she needs to see.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Guided intake questionnaire (your notes)",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - ESTATE PLANNING INTAKE QUESTIONNAIRE\nClients: Rafael A. Montoya (61) and Teresa L. Montoya (58), South Pasadena, CA\n\n1. FAMILY: Married 2020; second marriage for both.\n   Rafael's children (with Lorena Quintero, divorced 2016): Isabel (30); Gabriel (27, Down syndrome, receives SSI and Medi-Cal, lives at home).\n   Teresa's child: Daniel Reyes (32).\n2. PROPERTY: see the asset schedule. Rafael: 'The house and brokerage are mine from before the marriage.' Teresa's accounts: list to follow by email.\n3. DEBTS: Mortgage on the house, about $310,000. Rafael co-signed Daniel's auto loan in 2024 (about $18,500 left). No bankruptcies or judgments.\n4. BENEFICIARIES: Rafael wants Isabel and Gabriel to share his estate after Teresa. Teresa wants Daniel treated 'the same as Rafael's kids'; Rafael said, 'We'll talk about that.'\n   Rafael: 'The 401(k) - I told Kessler years ago it goes to Teresa now.' Form on file at Kessler is dated 2004 and names Lorena.\nExisting documents: none.\nUrgent: hip surgery 01/12/2027."
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nSent: Tue 12/08/2026 9:15 a.m.\nRe: Montoya - numbers for Thursday\n\nFrom the asset schedule, give me (1) the total of everything marked 'Probate' (gross value, do not subtract the mortgage) and (2) the statutory attorney's fee under Probate Code 10810 on that total, so I can show them what probate would cost without a trust. Flag anything else I need to see.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the guided intake interview procedure in the order the training teaches.",
+      "items": [
+       "Schedule the interview",
+       "Use the standardized intake form",
+       "Ask follow-up questions",
+       "Document responses in real time",
+       "Flag urgent or complex issues"
+      ],
+      "explanation": "The five-step procedure for conducting intake interviews with a guided form is: schedule the interview, use a standardized intake form, ask follow-up questions, document responses in real time, and flag urgent or complex issues.",
+      "slideRef": 24
+     },
+     {
+      "type": "number",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "9:15 a.m.",
+       "line": "From the asset schedule, give me the total of everything marked Probate - gross value, don't subtract the mortgage. Then the 10810 fee on it."
+      },
+      "prompt": "Using the case file's asset schedule, what is the gross value of the assets marked 'Probate'? (to the dollar)",
+      "answer": 1673000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Probate assets: residence $1,250,000 + brokerage account $385,000 + truck, tools and household items $38,000 = $1,673,000. The cabin (joint tenancy), the joint checking (survivorship), the 401(k), the life policy and the POD savings all pass outside probate. Following Atty. Hollister's instruction, the mortgage is not subtracted, because California statutory fees are figured on the gross estate.",
+      "slideRef": 38
+     },
+     {
+      "type": "number",
+      "prompt": "What is the statutory attorney's fee under Probate Code section 10810 on that probate estate? (to the dollar)",
+      "answer": 29730,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "4% of the first $100,000 = $4,000; 3% of the next $100,000 = $3,000; 2% of the next $800,000 = $16,000; 1% of the remaining $673,000 = $6,730. Total $29,730. The personal representative's statutory commission uses the same schedule. This is the figure Atty. Hollister asked for; she explains to the clients what it means.",
+      "slideRef": 38
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items do you flag for Atty. Hollister in your intake summary? Select ALL that apply.",
+      "options": [
+       "The Big Bear cabin is held in joint tenancy with Rafael's brother, a non-spouse",
+       "The 401(k) beneficiary form on file still names Rafael's former wife",
+       "Gabriel, who receives SSI and Medi-Cal, is the POD beneficiary on the $28,000 savings account",
+       "Rafael and Teresa disagree about whether Daniel should be treated the same as Rafael's children",
+       "Rafael prefers phone calls",
+       "The mortgage is paid by autopay"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The assistant tip is to clarify how property is owned and who the intended recipients are, and to flag issues such as joint title with a non-spouse and unequal treatment of children. An outdated beneficiary form and a direct POD gift to someone on means-tested benefits are exactly the issues the attorney must review. Communication preferences and autopay are routine.",
+      "slideRef": 41
+     },
+     {
+      "type": "mc",
+      "prompt": "Rafael's co-signature on Daniel's auto loan belongs in which intake category?",
+      "options": [
+       "Family",
+       "Beneficiaries",
+       "Debt and liabilities",
+       "Property (assets)"
+      ],
+      "answer": 2,
+      "explanation": "The debt and liabilities category asks about mortgages, credit cards and loans, and whether the client is a co-signer or guarantor on any debts, because debts must be paid before heirs receive distributions.",
+      "slideRef": 39
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you do?",
+      "from": {
+       "who": "Rafael Montoya",
+       "via": "call",
+       "time": "10:34 a.m.",
+       "line": "Just write down that the 401(k) goes to Teresa. I told Kessler years ago. That counts, doesn't it?"
+      },
+      "options": [
+       "Record what he told you and that the form on file names Lorena, and flag it for Atty. Hollister without saying whether his call to Kessler counts",
+       "Tell him a phone call to the plan is legally enough",
+       "Tell him California law automatically cancels a gift to an ex-spouse, so it doesn't matter",
+       "Change the asset schedule to show Teresa as the beneficiary"
+      ],
+      "answer": 0,
+      "explanation": "Whether a beneficiary change was effective, and how divorce affects a 401(k) beneficiary, are legal questions for the attorney (employer retirement plans raise federal ERISA issues). The assistant documents the facts accurately and flags the conflict between what the client believes and what the form shows. Changing the schedule would bury the problem.",
+      "slideRef": 40
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the completed questionnaire. Type the file name using the house format LASTNAME - Document Title - MM.DD.YYYY (title: Estate Planning Intake Questionnaire; today's date).",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^montoya - (estate planning )?intake questionnaire - 12\\.08\\.2026$",
+        "answer": "MONTOYA - Estate Planning Intake Questionnaire - 12.08.2026"
+       }
+      ],
+      "explanation": "House rule: LASTNAME - Document Title - MM.DD.YYYY, with the surname in capitals. It goes in the 01_Intake folder of the client's file.",
+      "slideRef": 45
+     }
+    ]
+   },
+   {
+    "id": "d5a4",
+    "title": "They Hired the Firm: Conversion, Files and the Invoice",
+    "minutes": 10,
+    "slideRefs": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     44,
+     45,
+     46,
+     59,
+     60
+    ],
+    "clock": "Thu 12/10/2026 · 2:30 p.m.",
+    "brief": "The consultation went well, and Rafael and Teresa signed the engagement agreement before they left. Convert the matter, set up the folders and tasks, prepare the invoice, and plan the follow-up.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant; Marcus Bell\nSent: Thu 12/10/2026 12:05 p.m.\nRe: Montoya - HIRED\n\nThey signed the engagement agreement (joint representation consent included). Mark the matter Hired and convert it.\n- Practice area: Estate Planning - Trusts\n- Responsible attorney: me. Billing: flat rate, $5,600 (joint revocable trust plan with a supplemental needs trust for Gabriel, pour-over wills, POAs, health care directives, trust transfer deed).\n- Location: Pasadena office (signing here).\n- Credit the $450 consult fee. Add the estimated recording fee for the trust transfer deed as an expense ($120, Marcus's estimate).\nDrafts go out Tuesday 12/15; review meeting 12/17; signing target 01/06/2027 (before his 01/12 surgery).\n\nEH"
+     },
+     {
+      "label": "Exhibit 2 - Teresa's email",
+      "kind": "email",
+      "content": "From: Teresa Montoya\nSent: Thu 12/10/2026 1:48 p.m.\nSubject: My accounts (corrected)\n\nHi - attached is my account list again. I fixed the IRA balance and added my CalSTRS pension. Sorry about the first one!\nAttachment: Teresa accounts.docx"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Which matter status do you select in the CMS?",
+      "options": [
+       "Post Consult",
+       "Strategy Session Only",
+       "Did Not Hire",
+       "Hired"
+      ],
+      "answer": 3,
+      "explanation": "The matter status is chosen on the attorney's advice. Atty. Hollister says the clients signed the engagement agreement and tells you to mark it Hired.",
+      "slideRef": 32
+     },
+     {
+      "type": "multi",
+      "prompt": "When you update the CMS for the hired matter, which details do you enter? Select ALL that apply.",
+      "options": [
+       "Name of the assigned attorney (Atty. Hollister)",
+       "Billing method (flat rate, $5,600)",
+       "Value of the matter",
+       "Location where the signing will happen (Pasadena office)",
+       "Gabriel's diagnosis and benefit amounts in the matter title",
+       "A note about Lorena's trust matter"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "For a hired matter, update the CMS with the assigned attorney, billing method, value of the matter, and location where signing will happen. Medical details do not belong in a matter title, and Lorena's matter is another client's confidential information.",
+      "slideRef": 33
+     },
+     {
+      "type": "number",
+      "prompt": "Prepare the invoice. What is the total due after the consult credit, including the expense? (to the dollar)",
+      "answer": 5270,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Service (documents prepared by the firm): flat fee $5,600, less the $450 consult credit = $5,150. Expense (fee paid to a third party, the county recorder): $120. Total $5,150 + $120 = $5,270. The invoice keeps services and expenses on separate lines.",
+      "slideRef": 34
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the signed engagement agreement. Type the client folder (the training's folder format [LastName]_[FirstName]_YYYY), the subfolder, and the file name in the house format LASTNAME - Document Title - MM.DD.YYYY, marked as signed.",
+      "fields": [
+       {
+        "label": "Client folder",
+        "re": "^/?(clients/)?montoya_rafael_2026/?$",
+        "answer": "Montoya_Rafael_2026"
+       },
+       {
+        "label": "Subfolder",
+        "re": "^/?03_signed_documents/?$",
+        "answer": "03_Signed_Documents"
+       },
+       {
+        "label": "File name",
+        "re": "^montoya - (the )?(engagement (agreement|letter) executed|executed engagement (agreement|letter)) - 12\\.10\\.2026$",
+        "answer": "MONTOYA - Engagement Agreement EXECUTED - 12.10.2026"
+       }
+      ],
+      "explanation": "The folder hierarchy is /Clients/[LastName]_[FirstName]_YYYY/ with numbered subfolders; signed documents go in 03_Signed_Documents as PDFs. The house file-name rule uses EXECUTED for signed originals.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "Teresa's corrected account list arrives. The file already holds 'MONTOYA - Teresa Account List DRAFT v1 - 12.09.2026'. What do you do?",
+      "from": {
+       "who": "Teresa Montoya",
+       "via": "email",
+       "time": "1:48 p.m.",
+       "line": "Hi - attached is my account list again. I fixed the IRA balance and added my CalSTRS pension. Sorry about the first one!"
+      },
+      "options": [
+       "Overwrite v1 with the new file so there is only one version",
+       "Delete v1 and email Teresa to confirm",
+       "Save it as a new version (DRAFT v2) and keep v1",
+       "Paste the new figures into v1 and keep the old file name"
+      ],
+      "answer": 2,
+      "explanation": "Never overwrite files; use version control. Saving the correction as v2 keeps a record of what changed and when.",
+      "slideRef": 45
+     },
+     {
+      "type": "order",
+      "prompt": "Marcus asks you to set the Montoya follow-up reminders. Put the follow-up actions in the order they happen.",
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "2:41 p.m.",
+       "line": "Can you load the standard follow-ups for Montoya into Clio? Hollister wants nothing slipping with his surgery date."
+      },
+      "items": [
+       "Send the 'Thank You + Next Steps' email (within 48 hours of intake)",
+       "Check whether the clients reviewed the drafts and schedule attorney Q&A (5-7 days after drafts are sent)",
+       "Confirm date, time, attendees and notarization needs (24 hours before signing)",
+       "Email scanned copies and deliver originals if required (48 hours after signing)",
+       "Follow up on trust funding and beneficiary changes (30 days after signing)"
+      ],
+      "explanation": "The client follow-up timeline runs: within 48 hours of intake, 5-7 days after the draft is sent, 24 hours before signing, 48 hours after signing, and 30 days after signing. For this file the 30-day check covers the deed into the trust and beneficiary forms such as the 401(k).",
+      "slideRef": 46
+     }
+    ]
+   },
+   {
+    "id": "d5a5",
+    "title": "Friday Calls: Privacy, Messages and a Rescheduled Meeting",
+    "minutes": 10,
+    "slideRefs": [
+     47,
+     64,
+     68,
+     89,
+     94,
+     97
+    ],
+    "clock": "Fri 12/11/2026 · 9:05 a.m.",
+    "brief": "Marcus is out of the office today, and the Montoya file is busy. Handle the calls in your queue, move the review meeting from Zoom to in person, and keep the calendar and file notes accurate.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Call and message queue",
+      "kind": "note",
+      "content": "FRI 12/11/2026 - FRONT DESK QUEUE\n8:58 a.m. Isabel Montoya (619) 555-0163 - says she is Rafael's daughter; wants to talk about 'Dad's will'.\n9:20 a.m. Teresa Montoya - asking for Marcus about when drafts will be ready. Marcus OOO today (back Mon 12/14).\n9:40 a.m. Voicemail - Kevin Oyelaran, Foothill Securities.\n10:15 a.m. Rafael Montoya - wants to change the 12/17 review meeting from Zoom to in person.\n\nAuthorization on file (engagement agreement): clients authorize the firm to communicate with each other's spouse. No authorization for children, other relatives, or the financial advisor."
+     },
+     {
+      "label": "Exhibit 2 - Calendar (Calendly / Clio Manage)",
+      "kind": "calendar",
+      "content": "Thu 12/17/2026 2:00-3:00 p.m. - Calendly event type: 'Document Review Meeting (60 min, Zoom)' - Rafael and Teresa Montoya with Atty. Hollister\nAtty. Hollister in-office availability Thu 12/17: 2:00-3:00 p.m. open (in-person 'Document Review Meeting (60 min, Pasadena)' event type)\nWed 01/06/2027 10:00 a.m. - Signing meeting (Pasadena) - HOLD"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How do you handle the call?",
+      "from": {
+       "who": "Isabel Montoya",
+       "via": "call",
+       "time": "8:58 a.m.",
+       "line": "I'm Rafael's daughter. I just want to know what's in Dad's will - is my stepmom getting the house? I'm not trying to cause trouble, I just need to know Gabriel's okay."
+      },
+      "options": [
+       "Tell her the general plan, since she is family and is worried about her brother",
+       "Confirm only that Teresa is not getting the house",
+       "Politely explain you can't discuss any client matter, take her name and number, and let Atty. Hollister know she called",
+       "Transfer her to Teresa's cell phone"
+      ],
+      "answer": 2,
+      "explanation": "Client details are never shared with third parties without the client's consent, and the authorization on file does not cover Isabel. Even confirming that Rafael is a client discloses information. Take a message and tell the attorney, who decides how to respond.",
+      "slideRef": 47
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you tell Teresa?",
+      "from": {
+       "who": "Teresa Montoya",
+       "via": "call",
+       "time": "9:20 a.m.",
+       "line": "Is Marcus there? I wanted to ask when we'll see the drafts. Will he call me back this morning?"
+      },
+      "options": [
+       "\"Marcus is out of the office today. Let me take your best number and a good time to reach you, and I'll pass your message to him and Atty. Hollister right away.\"",
+       "\"He'll call you back by 11:00 for sure.\"",
+       "\"The drafts will be done Tuesday, guaranteed.\"",
+       "\"Please call back Monday when he's in.\""
+      ],
+      "answer": 0,
+      "explanation": "When the person is out, tell the client so, get full name, phone, email and the best callback time, and pass the message through all channels. Do not promise a specific callback time, and do not promise drafting dates on the attorney's behalf.",
+      "slideRef": 68
+     },
+     {
+      "type": "multi",
+      "from": {
+       "who": "Kevin Oyelaran, CFP",
+       "via": "voicemail",
+       "time": "9:40 a.m.",
+       "line": "Hi, it's Kevin Oyelaran. Can you email me the Montoyas' asset list and the trust draft so I can start retitling the brokerage account? Thanks."
+      },
+      "prompt": "Which steps are right for Kevin's request? Select ALL that apply.",
+      "options": [
+       "Log the voicemail in the matter notes",
+       "Hold the documents, because the clients have not authorized sharing with Kevin, and tell Atty. Hollister about the request",
+       "Email him the asset list now, since he referred the clients",
+       "Return his call to say you have passed his request to the attorney, without discussing the file",
+       "Send the documents later only as Atty. Hollister directs, by encrypted email with password-protected PDFs",
+       "Text him photos of the draft trust"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4
+      ],
+      "explanation": "Do not share client details with third parties without consent, even a referral source. Log the request, route it to the attorney, and if the clients authorize sharing, use encrypted email and password-protected PDFs for financial data. Retitling advice and timing are the attorney's call.",
+      "slideRef": 47
+     },
+     {
+      "type": "mc",
+      "prompt": "Rafael wants the 12/17 review meeting moved from Zoom to in person at the same time. How do you handle it in Calendly?",
+      "from": {
+       "who": "Rafael Montoya",
+       "via": "call",
+       "time": "10:15 a.m.",
+       "line": "Teresa wants to do the review in person so she can see the documents. Same time Thursday, just at your office instead of Zoom - can you switch it?"
+      },
+      "options": [
+       "Use Calendly's Reschedule button on the Zoom event and type the office address in the notes",
+       "Cancel the Zoom event in Calendly, book the in-person event type for 12/17 at 2:00, and move the cancelled event to Cancelled Events in Manage",
+       "Delete the Zoom event from both calendars and tell Atty. Hollister later",
+       "Leave the Zoom event and just tell Atty. Hollister to expect them in person"
+      ],
+      "answer": 1,
+      "explanation": "Calendly reschedules only within the same event type (Zoom to Zoom, in person to in person). Changing the meeting type means cancelling and booking a new event, and the cancelled event is moved to the Cancelled Events calendar in Manage, never deleted. The attorney's in-person slot is open, so no special approval is needed.",
+      "slideRef": 64
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for cancelling the Zoom event via Calendly in order.",
+      "items": [
+       "Find the existing event",
+       "Click Cancel",
+       "Let Calendly send the notification to the invitees, adding a reason only if it won't create a negative impression (e.g., switching from Zoom to in person)",
+       "Update the Manage calendar to move the cancelled meeting to 'Cancelled Events'"
+      ],
+      "explanation": "Schedule cancellation via Calendly: find the existing event, click Cancel, the notification goes to the invitees (with a reason only if it won't imply a negative impression), and update the Manage calendar to move the meeting to Cancelled Events.",
+      "slideRef": 94
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the new calendar entry (house format MM/DD/YYYY - CLIENT SURNAME - event) and the client file note for the change (MM/DD/YYYY - what you did. (your initials)).",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/17/2026 - montoya - (in(\\s*-\\s*|\\s)person )?(draft |document |trust )?(plan )?review( meeting)?\\b.*$",
+        "answer": "12/17/2026 - MONTOYA - Document Review Meeting (In Person, Pasadena, 2:00 p.m.)"
+       },
+       {
+        "label": "Client file note",
+        "re": "^12/11/2026 - .*(cancel|resched|rebook|moved|switch|changed).*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/11/2026 - At Rafael's request, cancelled the 12/17 Zoom review in Calendly and rebooked it in person at the Pasadena office, 2:00 p.m.; moved the Zoom event to Cancelled Events and confirmed the clients received the notice. (ab)"
+       }
+      ],
+      "explanation": "Both entries follow the house formats. The note records what changed, why, and that the clients confirmed receipt of the calendar notification, which the SOP recommends so there are no issues about non-receipt.",
+      "slideRef": 89
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Which description of estate planning matches the training?",
+   "options": [
+    "Only the preparation of a will",
+    "Planning used only by families with estate tax exposure",
+    "Arranging the transfer of assets in anticipation of death, including managing property and finances if the person becomes incapacitated",
+    "The court process that follows a death"
+   ],
+   "answer": 2,
+   "explanation": "Estate planning is the process by which an individual or family arranges the transfer of assets in anticipation of death, and it also considers managing the person's property and financial obligations if they become incapacitated. Probate is the court process after death.",
+   "slideRef": 6
+  },
+  {
+   "q": "A caller tells you her adult son with autism receives SSI and Medi-Cal, and she plans to leave him $200,000 outright in her will. Why does Atty. Hollister want to see this at the consultation?",
+   "options": [
+    "An outright inheritance can push him over the limits for means-tested benefits like SSI and Medi-Cal, so the attorney needs to review how the gift is structured",
+    "California taxes inheritances received by disabled heirs",
+    "A will cannot leave money to an adult child",
+    "Gifts over $19,000 must be reported to Medi-Cal"
+   ],
+   "answer": 0,
+   "explanation": "Means-tested programs such as SSI and Medicaid (Medi-Cal) are only available to people with limited income and resources, and a large lump sum can disqualify the beneficiary. Whether to use a special needs trust is the attorney's recommendation. California has no inheritance tax, and the $19,000 figure is the federal annual gift tax exclusion, which has nothing to do with this.",
+   "slideRef": 11
+  },
+  {
+   "q": "A grandmother wants to set aside part of her own estate for her disabled grandson and decide who receives what is left when he dies. Which type of special needs trust does the training describe for this?",
+   "options": [
+    "A first-party (self-settled) special needs trust",
+    "A pour-over will",
+    "A joint tenancy account",
+    "A third-party special needs trust"
+   ],
+   "answer": 3,
+   "explanation": "A third-party special needs trust is created and funded by another person, and the creator can direct who gets the balance at the disabled person's death. A first-party trust holds the disabled person's own funds, such as an inheritance or settlement. The attorney chooses the vehicle; the assistant only records the goal.",
+   "slideRef": 12
+  },
+  {
+   "q": "Under current California law, which statement about partners and intestacy is accurate?",
+   "options": [
+    "Any partner who lived with the decedent for seven years inherits like a spouse",
+    "A registered domestic partner has the same intestate rights as a spouse, but an unregistered partner inherits nothing unless named in a will, trust or beneficiary designation",
+    "Unmarried partners always inherit half of the estate",
+    "Only married different-sex couples can inherit by intestacy"
+   ],
+   "answer": 1,
+   "explanation": "The slide notes that in nearly all states unmarried partners take nothing unless named in a valid estate planning document. California treats registered domestic partners like spouses for intestate succession, while an unregistered partner has no intestate share. California has no common-law marriage.",
+   "slideRef": 20
+  },
+  {
+   "q": "A client tells you, 'I'm sure I don't need a will, everything goes to my wife anyway.' He has two children from his first marriage and separate property in his own name. What is accurate, and what do you do?",
+   "options": [
+    "He is right, because a spouse always inherits everything in California",
+    "Tell him his children get everything",
+    "Under California intestacy his wife may have to share his separate property with his children, so you note his assumption for Atty. Hollister rather than advise him",
+    "Tell him a will is unnecessary if the house is in his name"
+   ],
+   "answer": 2,
+   "explanation": "The training warns that assets do not always pass automatically to the surviving spouse. In California, a spouse takes the decedent's community property, but separate property is shared with the children when there is no will. The assistant notes the assumption for the attorney and does not advise.",
+   "slideRef": 17
+  },
+  {
+   "q": "In the guided intake interview procedure, what comes right after 'Use a standardized intake form'?",
+   "options": [
+    "Flag urgent or complex issues",
+    "Schedule the interview",
+    "Document responses in real time",
+    "Ask follow-up questions"
+   ],
+   "answer": 3,
+   "explanation": "The order is: schedule the interview, use a standardized intake form, ask follow-up questions, document responses in real time, flag urgent or complex issues.",
+   "slideRef": 24
+  },
+  {
+   "q": "You are creating a new matter in the CMS for a walk-in prospect. Which of these is part of the 'Create Matter' step, before an appointment is scheduled?",
+   "options": [
+    "Do the conflict check",
+    "Send the signed documents to the client",
+    "Create the invoice",
+    "Move the matter to Hired"
+   ],
+   "answer": 0,
+   "explanation": "Creating the matter in the CMS covers the client's name and contact details, the specific matter, a description, the intake form and the conflict check. Scheduling comes next; invoicing and Hired status come only after the client retains the firm.",
+   "slideRef": 27
+  },
+  {
+   "q": "A client paid her consult fee last week. Her consultation with Atty. Hollister is Friday at 1:00 p.m. When does the SOP have you call to confirm?",
+   "options": [
+    "Wednesday, two days before",
+    "Thursday, one day before",
+    "Friday morning",
+    "No call; paid clients are not called"
+   ],
+   "answer": 1,
+   "explanation": "Call before every consultation: two days before if unpaid (to allow time to collect), one day before if payment is secured.",
+   "slideRef": 30
+  },
+  {
+   "q": "According to the client care coordinator duties, what must happen before you book an initial consultation for a PNC?",
+   "options": [
+    "Collect the full retainer",
+    "Prepare the draft trust",
+    "Pre-screen the PNC to see if the matter fits the firm, and run a conflict check",
+    "Have the PNC sign the engagement agreement"
+   ],
+   "answer": 2,
+   "explanation": "The coordinator pre-screens PNCs before booking, collecting enough information to decide whether the PNC is a fit for the firm, and runs conflict checks to be sure there is no reason the firm can't work for them.",
+   "slideRef": 72
+  },
+  {
+   "q": "After a one-time consultation, Atty. Hollister tells you the client only wanted a strategy session and will not need documents. Which matter status do you select?",
+   "options": [
+    "Hired",
+    "Engagement Agreement",
+    "Post Consult",
+    "Strategy Session Only"
+   ],
+   "answer": 3,
+   "explanation": "Matter status follows the attorney's advice. A client who only wanted a strategy session is marked Strategy Session Only; Hired and Engagement Agreement are for clients retaining the firm for the work.",
+   "slideRef": 32
+  },
+  {
+   "q": "On a trust plan invoice, where does the county recording fee for the trust transfer deed go?",
+   "options": [
+    "Under Expenses, as a fee paid to a third party",
+    "Under Service, as part of the flat fee",
+    "It is never billed",
+    "Under the consult fee credit"
+   ],
+   "answer": 0,
+   "explanation": "Invoices separate services (documents prepared by the firm, such as the trust plan) from expenses (fees paid to a third party or the court, such as a recording fee).",
+   "slideRef": 34
+  },
+  {
+   "q": "During intake, a client mentions his rental duplex is titled in his name and his sister's as joint tenants. What does the training tell you to do?",
+   "options": [
+    "Nothing; joint title is routine",
+    "Note it and flag it for the attorney as an asset titled jointly with a non-spouse",
+    "Tell him to take his sister off title",
+    "Leave the duplex off the asset list because it won't go through probate"
+   ],
+   "answer": 1,
+   "explanation": "Always clarify how property is owned and flag potential issues for the attorney, such as assets titled jointly with a non-spouse. Whether to change title is legal advice, and the asset still belongs on the inventory.",
+   "slideRef": 41
+  },
+  {
+   "q": "A client says she co-signed her nephew's student loans. In which intake category do you record it?",
+   "options": [
+    "Family",
+    "Beneficiaries",
+    "Debt and liabilities",
+    "Property (assets)"
+   ],
+   "answer": 2,
+   "explanation": "Co-signer and guarantor obligations belong under debt and liabilities, which identifies creditors or obligations that may affect distributions or planning strategy.",
+   "slideRef": 39
+  },
+  {
+   "q": "In a firm that keeps intake simple, a caller asks during the intake call, 'Should I do a trust or just a will?' What is the right response?",
+   "options": [
+    "Recommend a trust because it avoids probate",
+    "Recommend a will because it is cheaper",
+    "Tell her it doesn't matter",
+    "Explain that Atty. Hollister will review her goals and explain the options at the consultation, and note the question"
+   ],
+   "answer": 3,
+   "explanation": "In the simple intake model, detailed information and legal recommendations are reserved for the attorney consult, where the lawyer reviews goals, explains planning options, answers questions and provides a quote.",
+   "slideRef": 42
+  },
+  {
+   "q": "In the Montoya tasks, one item is waiting on Teresa's corrected account statements. Using the training's color-coded priority, how should it be marked?",
+   "options": [
+    "Yellow - pending info",
+    "Red - urgent",
+    "Green - on track",
+    "No color until it is overdue"
+   ],
+   "answer": 0,
+   "explanation": "Best practice uses color-coded task priority: red for urgent, yellow for pending info, green for on track. An item waiting on client information is yellow.",
+   "slideRef": 44
+  },
+  {
+   "q": "You need to revise a trust draft that is already saved as 'ABERNATHY - Revocable Living Trust DRAFT v1 - 12.08.2026'. What do you do?",
+   "options": [
+    "Overwrite v1 so the file list stays clean",
+    "Save the revision as a new version (DRAFT v2) and keep v1",
+    "Rename v1 as FINAL",
+    "Delete v1 after saving the revision"
+   ],
+   "answer": 1,
+   "explanation": "Never overwrite files; use version control. The new draft gets the next version number and v1 stays in the file.",
+   "slideRef": 45
+  },
+  {
+   "q": "A client's financial advisor emails asking you to send the client's asset inventory 'to save time.' The client has not authorized it. What do you do?",
+   "options": [
+    "Send it, since the advisor is a trusted professional",
+    "Send only the first page",
+    "Do not send it; tell Atty. Hollister about the request and send it only with the client's consent and the attorney's direction, using encrypted email",
+    "Ignore the email"
+   ],
+   "answer": 2,
+   "explanation": "Do not share client details with third parties without consent. If the client authorizes sharing, use encrypted email and password-protect PDFs that contain financial data.",
+   "slideRef": 47
+  },
+  {
+   "q": "A conflict search shows that a new caller wants the firm to contest the trust of a woman whose estate plan Atty. Hollister is handling now. What happens under the firm's conflict policy?",
+   "options": [
+    "Book the caller, since a different attorney could handle it",
+    "Tell the caller the firm represents the woman",
+    "Ask the current client for permission yourself",
+    "Report it to Atty. Hollister; a new client adverse to a current client is declined or referred out with the head attorney's approval"
+   ],
+   "answer": 3,
+   "explanation": "Conflict checks compare new and current clients even if different attorneys handle the matters. A new client who challenges a current client is referred out or declined with the head attorney's approval. Revealing the current client's matter would breach confidentiality.",
+   "slideRef": 50
+  },
+  {
+   "q": "A shopping caller asks what a will plan costs. The firm's fee sheet says will plans start at $2,400. What is the right way to answer?",
+   "options": [
+    "\"It will start at $2,400; Atty. Hollister will give you the final fee at your consultation based on what you need.\"",
+    "\"It's $2,400, flat.\"",
+    "\"I can't tell you anything about fees.\"",
+    "\"Probably around $1,500 if you keep it simple.\""
+   ],
+   "answer": 0,
+   "explanation": "Use the phrase 'it will start at.' The attorney determines the final amount during the consultation, based on the services or documents the client needs.",
+   "slideRef": 65
+  },
+  {
+   "q": "A client cancels his signing meeting. What do you do with the event in Clio Manage?",
+   "options": [
+    "Delete it so the calendar stays clean",
+    "Move it to the Cancelled Events calendar and keep it for future reference",
+    "Leave it on the attorney's calendar unchanged",
+    "Change the title to 'free time'"
+   ],
+   "answer": 1,
+   "explanation": "Cancelled events are moved to the Cancelled Events calendar and are never deleted, so they remain for future reference. Clients can also cancel on their own in Calendly, so the Manage calendar is checked daily for discrepancies.",
+   "slideRef": 97
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "On Friday afternoon Isabel Montoya calls back, upset: 'My dad has a new wife and her son, and my brother Gabriel can't speak up for himself. I have a right to know if Gabriel is protected. Just tell me if there's a special needs trust.' Write what you say to Isabel and the note you send Atty. Hollister.",
+   "modelAnswer": "I would stay calm and kind: 'I can hear how much you care about your brother. I'm not able to discuss any client matter, or even confirm whether someone is a client, without that person's permission. I'll make sure the attorney knows you called and why.' I would not say whether there is a trust, a will, or anything about Rafael, Teresa or Gabriel, and I would not argue with her or promise a callback time. I would take her full name, phone number, email and the best time to reach her. Then I would email Atty. Hollister (cc Marcus): 'Isabel Montoya, Rafael's daughter, called at 8:58 a.m. and again this afternoon asking whether Gabriel is protected and whether there is a special needs trust. I did not confirm or share anything; the engagement agreement authorizes communication only between Rafael and Teresa. Her number is (619) 555-0163. She sounded worried about Teresa and Daniel's role, which may matter given the blended family. Please let me know how you'd like to respond.' I would log both calls in the matter notes using the house format and set a task to follow up on the attorney's instructions.",
+   "keys": [
+    [
+     "calm",
+     "kind",
+     "understand",
+     "hear how",
+     "care about"
+    ],
+    [
+     "cannot discuss",
+     "can't discuss",
+     "not able to discuss",
+     "unable to discuss",
+     "confidential",
+     "confirm whether"
+    ],
+    [
+     "permission",
+     "consent",
+     "authoriz"
+    ],
+    [
+     "name",
+     "phone",
+     "number",
+     "contact"
+    ],
+    [
+     "hollister",
+     "attorney"
+    ],
+    [
+     "did not confirm",
+     "didn't confirm",
+     "not confirm",
+     "nothing shared",
+     "shared nothing",
+     "did not share",
+     "didn't share"
+    ],
+    [
+     "log",
+     "note",
+     "record",
+     "marcus"
+    ]
+   ]
+  },
+  {
+   "prompt": "Write the intake summary email you send Atty. Hollister on Tuesday, 12/08/2026, before the Montoya consultation. Use the house subject format, give her the numbers she asked for, and list what she needs to see, without giving any legal conclusions.",
+   "modelAnswer": "Subject: Rafael Montoya - Intake Summary for 12/10 Consultation. Clients: Rafael (61) and Teresa (58) Montoya, South Pasadena; married 2020, second marriage for both; no existing documents. Rafael's children: Isabel (30) and Gabriel (27, Down syndrome, SSI and Medi-Cal, lives at home). Teresa's son: Daniel Reyes (32). Referred by Kevin Oyelaran, Foothill Securities. Urgent: Rafael's hip surgery is 01/12/2027 and he wants everything signed before then. Figures you asked for: the assets marked Probate (house $1,250,000, brokerage $385,000, truck and household $38,000) total $1,673,000 gross; the section 10810 statutory attorney's fee on that is $29,730 (4,000 + 3,000 + 16,000 + 6,730). Flags: (1) the 401(k) ($640,000) beneficiary form on file is dated 2004 and names Lorena Quintero; Rafael believes he told Kessler it goes to Teresa; (2) the $28,000 savings account is POD to Gabriel, who receives SSI and Medi-Cal; (3) the Big Bear cabin is held in joint tenancy with his brother Tomas; (4) Rafael co-signed Daniel's auto loan (about $18,500 left); (5) Teresa wants Daniel treated the same as Rafael's children, and Rafael has not agreed; (6) Rafael says the house and brokerage are from before the marriage, and Teresa's account list is still to come. Rafael asked whether he needs a special needs trust or should leave Gabriel's share to Isabel; Teresa asked about joint representation. I did not answer either and told them you would cover both. The conflict matches (Lorena, Tomas) were cleared by you on 12/07. The consult fee is unpaid; I am calling today to confirm.",
+   "keys": [
+    [
+     "rafael montoya - intake summary",
+     "intake summary"
+    ],
+    [
+     "01/12/2027",
+     "surgery",
+     "hip"
+    ],
+    [
+     "1,673,000",
+     "1673000"
+    ],
+    [
+     "29,730",
+     "29730",
+     "10810"
+    ],
+    [
+     "401(k)",
+     "401k",
+     "lorena",
+     "ex-wife",
+     "beneficiary form"
+    ],
+    [
+     "gabriel",
+     "ssi",
+     "medi-cal",
+     "special needs"
+    ],
+    [
+     "conflict"
+    ],
+    [
+     "cabin",
+     "joint tenancy",
+     "brother"
+    ]
+   ]
+  }
+ ]
+}

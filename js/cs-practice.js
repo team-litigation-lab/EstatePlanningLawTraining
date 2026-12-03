@@ -456,11 +456,18 @@ window.CS_PRACTICE = {
         <div class="dk-doc" tabindex="0">${doc}</div>
       </aside>
       <section class="dk-work" aria-label="Your task">
-        <div class="dk-status"><span>🕘 ${E(st.from && st.from.time && sc.clock ? sc.clock.replace(/·.*$/, "· " + st.from.time) : (sc.clock || ""))}</span><span>Activity ${cur.si + 1} of ${sim.scenarios.length} · Task ${inSc} of ${sc.steps.length}</span><span>Score ${scoreOf(r)}</span></div>
-        <div class="dk-act"><b>${E(sc.title)}</b></div>
-        ${st.from ? msgHtml(st.from) : st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
-        <div class="px-step dk-step"><p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div>
+        <div class="dk-work-head"><div class="dk-status"><span>🕘 ${E(clockAt(sc, all, r.at))}</span><span>Activity ${cur.si + 1} of ${sim.scenarios.length} · Task ${inSc} of ${sc.steps.length}</span><span>Score ${scoreOf(r)}</span></div>
+        <div class="dk-act"><b>${E(sc.title)}</b></div></div>
+        <div class="dk-work-body">${st.from ? msgHtml(st.from) : st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
+        <div class="px-step dk-step"><p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>
       </section></div>`;
+  }
+  // The sim clock: the activity's start time, moved on by each message that has arrived since (an earlier message waited in the inbox).
+  const minsOf = (t) => { const m = /(\d{1,2}):(\d{2})\s*([ap])\.?m/i.exec(t || ""); return m ? (+m[1] % 12 + (/p/i.test(m[3]) ? 12 : 0)) * 60 + +m[2] : null; };
+  function clockAt(sc, all, at){
+    let best = minsOf(sc.clock), shown = sc.clock || "";
+    all.forEach((x, i) => { if(i <= at && x.st.from && sc.steps[x.k] === x.st){ const t = minsOf(x.st.from.time); if(t != null && best != null && t > best){ best = t; shown = sc.clock.replace(/·.*$/, "· " + x.st.from.time); } } });
+    return shown;
   }
   function byActivity(sim, r){
     const all = steps(sim);
@@ -482,6 +489,8 @@ window.CS_PRACTICE = {
   function redraw(id){
     const el = document.getElementById("px-" + id), m = window.moduleById(id); if(!el || !m) return;
     el.innerHTML = html(m);
+    const wb = el.querySelector(".dk-work-body");
+    if(wb && !el.querySelector(".px-next")){ wb.scrollTop = 0; const fi = el.querySelector("input:not([disabled])"); if(fi) fi.focus({ preventScroll: true }); return; }   // the desk: a new task opens at its message
     const after = el.querySelector(".px-next, .px-done"), f = el.querySelector("input:not([disabled])");
     if(after && after.scrollIntoView) after.scrollIntoView({ block: "nearest" });
     else if(f) f.focus({ preventScroll: false });
@@ -494,7 +503,17 @@ window.CS_PRACTICE = {
     if(st.isAdmin || !st.progress) return;
     st.progress.practice = st.progress.practice || {};
     const p = st.progress.practice[id] || { best: 0, runs: 0 };
-    st.progress.practice[id] = { best: Math.max(p.best || 0, s), last: s, runs: (p.runs || 0) + 1, at: new Date().toISOString(), sim: m.sim };
+    const rec = { best: Math.max(p.best || 0, s), last: s, runs: (p.runs || 0) + 1, at: new Date().toISOString(), sim: m.sim };
+    // 🏅 the desk's automated grader keeps the run's detail: each activity's score and each task that lost points, for the Scorecard
+    const sim = simOf(m);
+    if(sim && sim.desk){
+      const all = steps(sim);
+      rec.parts = byActivity(sim, r).map((a) => ({ label: a.title, score: a.s }));
+      rec.missed = all.map((x, i) => ({ x, g: r.got[i] })).filter((o) => o.g && o.g[0] < o.g[1])
+        .map((o) => ({ a: o.x.si + 1, t: o.x.k + 1, q: String(o.x.st.q).slice(0, 140), got: o.g[0], of: o.g[1] })).slice(0, 40);
+      if(s >= (p.best || 0) || !p.bestParts){ rec.bestParts = rec.parts; rec.bestMissed = rec.missed; } else { rec.bestParts = p.bestParts; rec.bestMissed = p.bestMissed; }
+    }
+    st.progress.practice[id] = rec;
     window.saveProgress();
   }
 
