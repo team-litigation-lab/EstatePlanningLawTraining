@@ -1,0 +1,67 @@
+/* ============================================================
+   🔠 BIG AND BOLD: the LSH type standard ("bigger, bolder, prominent fonts in every skill-building activity"),
+   as EA / PA's Practice Lab type (js/eapa-lab-type.js) and the Objectives page every linear course uses.
+   Loaded last, so it sits over the elite stylesheets. Sizes use clamp() so a laptop still fits each step on one
+   screen (.github/scripts/fit.cjs checks it).
+   ============================================================ */
+
+/* the top bar: the course name and the nav, heavier */
+.topbar .brand-text b{font-weight:900 !important;letter-spacing:.06em;}
+.topbar nav button,.topbar nav a,.topbar .nav button,.topbar .nav a{font-weight:800 !important;font-size:15px !important;}
+
+/* 📚 the dashboard: the hero, the stats and the Day cards */
+.dash-top h1,.dash-hero h1{font-weight:900 !important;letter-spacing:-.01em;}
+.dash-hero p,.dash-top p{font-weight:600 !important;}
+.db-stat b{font-weight:900 !important;}
+.db-stat span,.db-stat small{font-weight:700 !important;}
+.day-card h3,.dc-title,.day-card .dc-h{font-size:clamp(19px, 1.25vw + 4px, 24px) !important;font-weight:900 !important;line-height:1.2;}
+.day-card p,.day-card li,.dc-theme,.dc-line{font-weight:700 !important;font-size:clamp(14.5px, .5vw + 9px, 17px) !important;}
+
+/* 🎯 the day's Objectives: the card fills the page, everything centered, bigger and bolder type */
+.obj-wrap > .obj-box > :first-child{margin-top:auto !important;} .obj-wrap > .obj-box > :last-child{margin-bottom:auto !important;}
+.obj-wrap > .obj-box{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;padding:22px 28px !important;}
+.obj-box h2{font-size:clamp(24px, calc(2vw + 8px), 40px) !important;font-weight:900 !important;text-align:center;margin:0 0 18px !important;letter-spacing:.01em;}
+.obj-box .obj-list{width:100%;max-width:1600px;margin:0 auto;column-gap:48px;columns:2 420px;}
+.obj-box .obj-list li{font-size:clamp(17px, calc(1.1vw + 6px), 26px) !important;font-weight:800 !important;line-height:1.45 !important;padding:6px 0 6px 30px !important;color:#1E2340;}
+.obj-box .obj-list li::before{width:13px;height:13px;top:15px;}
+.di-card h1,.di-card h2{font-weight:900 !important;}
+.di-card li,.di-card p{font-weight:700 !important;}
+@media (max-width:860px){ .obj-box h2{font-size:23px !important;} .obj-box .obj-list li{font-size:17px !important;} .obj-box .obj-list li::before{top:13px;} }
+
+/* 📽 a lesson step's title */
+.stage .stage-title{font-weight:900 !important;}
+
+/* 🛠 Practice Lab and ✅ Knowledge Check: every brief, question, option and feedback bold and larger */
+.px-head{font-size:14.5px !important;font-weight:700 !important;}
+.px-card h3,.px-card h2{font-size:clamp(21px, 1vw + 12px, 27px) !important;font-weight:900 !important;line-height:1.25;}
+.px-card p,.px-card li{font-size:clamp(15.5px, .35vw + 11.5px, 17.5px) !important;font-weight:600 !important;line-height:1.55 !important;color:#1E2340;}
+.px-card p b,.px-card li b,.px-card strong{font-weight:800 !important;}
+.px-meta{font-size:clamp(14.5px, .3vw + 11px, 16px) !important;font-weight:700 !important;}
+.px-who{font-size:13.5px !important;font-weight:900 !important;}
+.px-say{font-size:clamp(15.5px, .35vw + 11.5px, 17.5px) !important;font-weight:600 !important;}
+.px-q{font-size:clamp(17px, .45vw + 12px, 20px) !important;font-weight:800 !important;line-height:1.4;color:#1E2340;}
+.px-opt{font-size:clamp(15.5px, .35vw + 11.5px, 17.5px) !important;font-weight:700 !important;line-height:1.4;}
+.px-fb{font-size:clamp(15px, .3vw + 11.5px, 16.5px) !important;font-weight:700 !important;line-height:1.5;}
+.px-order{font-size:clamp(15.5px, .35vw + 11.5px, 17.5px) !important;font-weight:700 !important;}
+.px-should{font-size:14.5px !important;font-weight:700 !important;}
+.px-card .btn,.px-next .btn{font-size:16px !important;font-weight:800 !important;}
+
+/* 🧰 Know Your Tools, guides and handouts */
+.tool-card b,.tool-card h3{font-weight:900 !important;}
+.tool-card p,.tool-card li,.guide p,.guide li{font-weight:600 !important;}
+
+/* 🏅 the Scorecard (js/lsh-scorecard.js): the trainee's name, pills and tables a step heavier */
+.lsc-pt-name{font-weight:900 !important;}
+.lsc-pt-t,.lsc-parts{font-weight:700 !important;}
+
+/* 📱 a phone: "ESTATE PLANNING LAW TRACK" gives way so the ☰ Menu button stays on screen (the brand ellipsizes instead) */
+@media (max-width: 480px){
+  html body .topbar .brand{max-width:calc(100vw - 130px) !important;gap:12px !important;overflow:hidden !important;}
+  html body .topbar .brand-text{flex:1 1 0 !important;}
+  html body .topbar .brand-text b{letter-spacing:.04em !important;}
+}
+
+/* 🌳 the page background: a light, washed-out "legacy oak" (img/legacy-tree-light.webp, drawn by tools/make_bg.py)
+   in place of the standard blurred office photo. The cards and bars keep the Elite navy over it. */
+html body{background: #F7F6F2 !important;}
+html body::before{background: url("/img/legacy-tree-light.webp") center / cover no-repeat !important; opacity: 1 !important; filter: none !important;}

@@ -1,0 +1,69 @@
+/* ============================================================
+   🗂 THE DESK: the Practice Lab played as the estate planning legal assistant's real workstation (js/cs-practice.js, sim.desk).
+   Left: the desk (the assignment, each exhibit, the client file) in tabs, scrolling inside itself like a document viewer.
+   Right: the work (the sim clock, the incoming email / call / text, the task and its feedback).
+   One screen, no page scrolling: the desk fills the stage between its title and the Previous / Next bar
+   (.github/scripts/fit.cjs checks it at 1280×720, 1366×768 and 1920×1080). Big and bold type, as the LSH standard.
+   ============================================================ */
+@media (min-width: 900px){
+  .stage-module:has(.dk-desk) .stage-body{overflow:hidden !important;display:flex;flex-direction:column;}
+  .stage-module:has(.dk-desk) .stage-chiprow{display:none;}
+  .px-box:has(> .dk-desk){flex:1;min-height:0;}
+  .dk-desk{flex:1;min-height:0;display:grid;grid-template-columns:minmax(360px, 44%) 1fr;gap:14px;}
+  .dk-pane,.dk-work{min-height:0;}
+  .dk-work{overflow-y:auto;scrollbar-gutter:stable;padding-right:4px;}
+}
+.dk-desk{color:var(--ink, #1E2340);}
+
+/* the desk */
+.dk-pane{display:flex;flex-direction:column;background:#FBF9F6;border-radius:14px;overflow:hidden;box-shadow:inset 3px 0 0 var(--dk-gold, #E0A43A),0 14px 28px -20px rgba(0,0,0,.6);}
+.dk-tabs{display:flex;flex-wrap:wrap;gap:4px;padding:8px 8px 0;background:#1E2340;}
+.dk-tab{border:0;border-radius:10px 10px 0 0;padding:8px 12px;background:#2E355E;color:#E3E6F2;font:inherit;font-size:clamp(13.5px, .3vw + 10px, 15.5px);font-weight:800;cursor:pointer;white-space:nowrap;}
+.dk-tab:hover{background:#3A4272;color:#fff;}
+.dk-tab.on{background:#FBF9F6;color:#1E2340;}
+.dk-tab:focus-visible{outline:3px solid var(--dk-gold, #E0A43A);outline-offset:-3px;}
+.dk-doc{flex:1;min-height:0;overflow-y:auto;padding:12px 16px 16px;font-size:clamp(14.5px, .3vw + 11px, 16.5px);font-weight:600;line-height:1.5;color:#1E2340;}
+.dk-doc h4{margin:0 0 8px;font-size:clamp(16.5px, .4vw + 12px, 19px);font-weight:900;color:#1E2340;}
+.dk-doc h5{margin:12px 0 4px;font-size:15px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;color:#7A4A1D;}
+.dk-doc p{margin:0 0 8px;}
+.dk-when{font-family:var(--dk-mono, 'IBM Plex Mono', monospace);font-weight:700;color:#7A4A1D;}
+.dk-hint{background:#F1EEE8;border-radius:10px;padding:8px 10px;font-weight:700;}
+.dk-paper{white-space:pre-wrap;background:#fff;border:1px solid rgba(30,35,64,.14);border-radius:10px;padding:12px 14px;box-shadow:0 6px 14px -12px rgba(30,35,64,.6);
+  font-family:'IBM Plex Mono', ui-monospace, monospace;font-size:clamp(13.5px, .25vw + 10.5px, 15px);font-weight:600;line-height:1.5;color:#1E2340;}
+.dk-k-email{border-top:4px solid #2E5EAA;} .dk-k-intake,.dk-k-form{border-top:4px solid #E0A43A;} .dk-k-document{border-top:4px solid #1E2340;}
+.dk-k-note,.dk-k-call{border-top:4px solid #7A4A1D;background:#FFFDF6;} .dk-k-calendar,.dk-k-table{border-top:4px solid #11734b;}
+.dk-t{width:100%;border-collapse:collapse;font-size:clamp(13.5px, .25vw + 10.5px, 15px);margin:2px 0 6px;}
+.dk-t th{text-align:left;font-weight:900;background:#1E2340;color:#fff;padding:5px 8px;}
+.dk-t td{padding:5px 8px;border-bottom:1px solid rgba(30,35,64,.12);vertical-align:top;font-weight:600;}
+.dk-t .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.dk-t .dk-tot td{font-weight:900;border-top:2px solid #1E2340;}
+.dk-dates{margin:0;padding-left:18px;} .dk-dates li{margin:2px 0;}
+.dk-matter{font-weight:700;}
+
+/* the work */
+.dk-work{display:flex;flex-direction:column;gap:10px;}
+.dk-status{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:var(--dk-mono, 'IBM Plex Mono', monospace);font-size:clamp(13px, .25vw + 10px, 14.5px);font-weight:700;letter-spacing:.06em;color:var(--dk-gold-soft, #F5D08A);}
+.dk-act b{font-size:clamp(17px, .5vw + 12px, 22px);font-weight:900;color:#fff;}
+.dk-msg{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 14px 28px -20px rgba(0,0,0,.6);}
+.dk-msg-h{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#EEF2FA;border-bottom:1px solid rgba(30,35,64,.1);color:#1E2340;}
+.dk-msg-h b{font-size:clamp(15px, .3vw + 11.5px, 17px);font-weight:900;}
+.dk-msg-meta{margin-left:auto;font-size:13.5px;font-weight:800;color:#4A5160;white-space:nowrap;}
+.dk-ico{font-size:20px;}
+.dk-msg-b{padding:10px 14px;font-size:clamp(15.5px, .35vw + 11.5px, 17.5px);font-weight:600;line-height:1.5;color:#1E2340;white-space:pre-wrap;}
+.dk-via-call .dk-msg-h,.dk-via-voicemail .dk-msg-h{background:#E6F4EC;} .dk-via-call .dk-msg-b,.dk-via-voicemail .dk-msg-b{font-style:italic;}
+.dk-via-teams .dk-msg-h{background:#ECEBFA;} .dk-via-text .dk-msg-h{background:#E8F3FB;}
+.dk-via-walk-in .dk-msg-h,.dk-via-meeting .dk-msg-h{background:#FBF1E1;} .dk-via-portal .dk-msg-h{background:#F3EEF8;}
+.dk-step{background:var(--el-card, #FBF9F6);border-radius:14px;padding:12px 16px;box-shadow:0 14px 28px -20px rgba(0,0,0,.6);}
+.dk-step .px-q{margin-top:0;}
+
+/* the shift's start and its debrief */
+.dk-intro .dk-role{font-weight:800 !important;color:#7A4A1D !important;}
+.dk-plan{text-align:left;margin:0 auto;padding-left:24px;display:flex;flex-direction:column;gap:4px;font-size:clamp(15px, .5vw + 10px, 18px);font-weight:700;}
+.dk-plan span{font-family:var(--dk-mono, 'IBM Plex Mono', monospace);font-size:.82em;color:#7A4A1D;margin-left:6px;}
+.dk-score{max-width:620px;margin:6px auto 12px;} .dk-score b.ok{color:#11734b;} .dk-score b.bad{color:#b10202;}
+
+@media (max-width: 899px){
+  .dk-desk{display:flex;flex-direction:column;gap:12px;}
+  .dk-doc{max-height:46vh;}
+}
+@media (prefers-reduced-motion: reduce){ .dk-tab{transition:none;} }
