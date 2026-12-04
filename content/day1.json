@@ -753,7 +753,34 @@
      "date": "01/14/2027",
      "item": "Tentative signing ceremony, 2:00 p.m., Conference Room A (to be confirmed by Atty. Hollister)"
     }
-   ]
+   ],
+   "profile": {
+    "emblem": "🏠",
+    "epithet": "New Matter · Blended Family · Out-of-State Property",
+    "complexity": [
+     "Blended family: Élodie (15) is a minor child of both clients, and Luc (34) is Andre's son from his first marriage, so the plan must treat both children deliberately.",
+     "Andre's SEP-IRA still names his former wife, Colette Rousseau, and the Sedona condo is in Andre's name alone, which raises ancillary probate in Arizona.",
+     "Andre's sister Marguerite is a current firm client and the referral source, so the conflict check and confidentiality need care.",
+     "The bakery (Delacroix Boulangerie LLC) carries an SBA loan, and Luc runs its kitchen, so succession questions are business questions too."
+    ],
+    "rules": [
+     "Joint representation: both spouses sign the engagement letter and the joint-representation consent before the design meeting.",
+     "Nothing about Andre and Simone's matter is shared with Marguerite, Luc or the financial advisor without both clients' written authorization.",
+     "The 12/11/2026 design meeting with Atty. Hollister is fixed. The asset and beneficiary inventory must be in the file the day before."
+    ],
+    "dos": [
+     "Run the conflict check on every name (Marguerite, Colette, Luc, the bakery) before anything is booked.",
+     "Record exactly how each asset is titled and who each beneficiary designation names.",
+     "Log every call, email and portal message in the client file the same day.",
+     "Route every question about wills, trusts, guardians or the IRA to Atty. Hollister."
+    ],
+    "donts": [
+     "Don't tell the clients whether they need a will or a trust.",
+     "Don't let Luc fill in or edit his father's intake questionnaire.",
+     "Don't send the intake to the financial advisor without both clients' authorization.",
+     "Don't witness a handwritten will or any document you helped prepare."
+    ]
+   }
   },
   "activities": [
    {

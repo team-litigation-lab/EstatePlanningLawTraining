@@ -445,7 +445,7 @@ window.CS_PRACTICE = {
     const tab = r.tab || "brief";
     const tabs = [["brief", "📋 Assignment", "The assignment"]].concat(ex.map((x, i) => ["x" + i, (KIND[x.kind] || "📎") + " " + (String(x.label).split(/\s+[-–—:]\s+/)[0] || "Exhibit " + (i + 1)), x.label]), [["file", "🗂 Client File", "The client file"]]);
     let doc;
-    if(tab === "file") doc = fileHtml(D.file || {});
+    if(tab === "file"){ const dn = Number((String(m.sim).match(/(\d+)/) || [])[1]); doc = fileHtml(D.file || {}) + (window.EPProfile && dn ? `<p class="dk-hint"><button class="btn btn-sm btn-ghost" type="button" onclick="EPProfile.open(${dn})">🗂 Open the full Case Profile ↗</button></p>` : ""); }
     else if(tab[0] === "x" && ex[+tab.slice(1)]){ const x = ex[+tab.slice(1)]; doc = `<h4>${KIND[x.kind] || "📎"} ${E(x.label)}</h4><div class="dk-paper dk-k-${E(x.kind || "document")}">${E(x.content)}</div>`; }
     else doc = `<h4>📋 ${E(sc.title)}</h4>${sc.clock ? `<p class="dk-when">🕘 ${E(sc.clock)}</p>` : ""}${(sc.brief || []).map((b) => `<p>${E(b)}</p>`).join("")}
       ${ex.length ? `<p class="dk-hint">📎 Read ${ex.length === 1 ? "the exhibit" : `the ${ex.length} exhibits`} in the tabs above, and check the 🗂 Client File whenever you need a name, an asset or a date.</p>` : ""}`;

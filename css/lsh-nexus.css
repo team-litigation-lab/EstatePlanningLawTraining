@@ -1,0 +1,186 @@
+/* ============================================================
+   🎨 LSH NEXUS DESIGN STANDARD (visual layer only; loaded last).
+   Brand tokens, type, the persistent shell, the dashboard, the lesson player and its dock, the Practice Lab desk,
+   the Knowledge Check and Written Response sheets, the Scorecard header and the Case Profile dossier.
+   Nothing here changes a route, key, handler or score: it restyles what the page already draws, plus the additive
+   pieces drawn for it (the NEXT UP dock pill, the PAGE X OF Y pager from js/lsh-fit.js, the Case Profile view).
+   One screen, no scrolling: every course view is sized to the window; long content is paged (js/lsh-fit.js).
+   ============================================================ */
+:root{
+  --nx-navy:#1A2238; --nx-navy-2:#1E2742; --nx-slate:#253052; --nx-slate-2:#2B3654;
+  --nx-orange:#D97724; --nx-gold:#E8B84B; --nx-gold-2:#E5A93B; --nx-grad:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%);
+  --nx-canvas:#F4F6F9; --nx-white:#FFFFFF; --nx-line:#E2E8F0; --nx-line-2:#CBD5E1;
+  --nx-h:#1A2238; --nx-body:#1E293B; --nx-muted:#64748B; --nx-on-dark-2:#CBD5E1;
+  --nx-ui:'Plus Jakarta Sans', Inter, system-ui, sans-serif; --nx-serif:Merriweather, Georgia, serif; --nx-mono:'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  --font-ui:var(--nx-ui); --dk-mono:var(--nx-mono);
+}
+html body{font-family:var(--nx-ui) !important;color:var(--nx-body);background:var(--nx-canvas) !important;}
+html body::before{background:url("/img/lsh-nexus-watermark.webp") center / cover no-repeat !important;opacity:1 !important;filter:none !important;}
+.mono,.num,.step-count,.px-head .mono,.dk-status,.np-t .num,.np-kv .num{font-variant-numeric:tabular-nums;}
+.mono,.step-count{font-family:var(--nx-mono) !important;}
+
+/* ---------- the persistent top bar: 56px midnight navy, monogram + gold track title, the pill dock ---------- */
+html:root body:not(#nx1):not(#nx2) .topbar{background:var(--nx-navy) !important;min-height:56px;height:56px;box-shadow:0 1px 0 rgba(255,255,255,.12);}
+html:root body:not(#nx1):not(#nx2) .topbar .brand{gap:14px !important;}
+html:root body:not(#nx1):not(#nx2) .topbar .brand-mark{width:36px !important;height:auto !important;max-height:44px;}
+html:root body:not(#nx1):not(#nx2) .topbar .brand-text b{font-family:var(--nx-ui) !important;font-size:13px !important;font-weight:800 !important;letter-spacing:.08em !important;
+  background:none !important;-webkit-text-fill-color:var(--nx-gold) !important;color:var(--nx-gold) !important;}
+html:root body:not(#nx1):not(#nx2) .topbar .nav{background:rgba(255,255,255,.06) !important;border-radius:10px !important;padding:4px !important;border:1px solid rgba(255,255,255,.12);}
+html:root body:not(#nx1):not(#nx2) .topbar .nav button,html:root body:not(#nx1):not(#nx2) .topbar .nav a{font-family:var(--nx-ui) !important;font-size:13px !important;font-weight:700 !important;border-radius:9999px !important;color:#FFFFFF !important;background:transparent !important;border:0 !important;}
+html:root body:not(#nx1):not(#nx2) .topbar .nav button:hover,html:root body:not(#nx1):not(#nx2) .topbar .nav a:hover{background:rgba(255,255,255,.08) !important;}
+html:root body:not(#nx1):not(#nx2) .topbar .nav button.active{background:var(--nx-grad) !important;color:var(--nx-navy) !important;}
+html:root body:not(#nx1):not(#nx2) .topbar .who{color:var(--nx-on-dark-2) !important;font-weight:600;}
+
+/* ---------- buttons: gold CTAs, pill shapes ---------- */
+.btn-primary,.next-btn,.dash-resume-btn,.module-start-btn{background:var(--nx-grad) !important;color:var(--nx-navy) !important;border:0 !important;font-weight:800 !important;border-radius:9999px !important;}
+.btn-primary:hover,.next-btn:hover{filter:brightness(1.05);}
+.btn-ghost{border-radius:9999px !important;}
+
+/* ---------- the dashboard: hero banner, Day cards ---------- */
+.dash-hero{background:radial-gradient(120% 140% at 100% 50%,rgba(217,119,36,.28) 0%,rgba(26,34,56,0) 45%),var(--nx-navy) !important;border-radius:14px !important;border:0 !important;}
+.dash-hero h1,.dash-top h1{font-family:var(--nx-serif) !important;font-weight:700 !important;font-size:clamp(26px,1.2vw + 14px,30px) !important;color:#FFFFFF !important;letter-spacing:0 !important;}
+.dash-hero p,.dash-top p{font-family:var(--nx-ui) !important;font-size:14px !important;font-weight:600 !important;color:#E2E8F0 !important;}
+.dash-hero .eyebrow,.eyebrow{font-family:var(--nx-ui) !important;font-size:12px !important;font-weight:700 !important;letter-spacing:.08em !important;text-transform:uppercase;color:var(--nx-gold) !important;}
+.day-card{background:#FFFFFF !important;border-radius:12px !important;border:1.5px solid var(--nx-line) !important;box-shadow:inset 0 3px 0 var(--nx-gold),0 4px 20px rgba(26,34,56,.06) !important;overflow:hidden;}
+.day-card h3,.day-card .mh-title{color:var(--nx-navy) !important;font-family:var(--nx-ui) !important;}
+
+/* ---------- the lesson player: navy header, left title with the 60×3 gold bar, slate sub-banner ---------- */
+.stage{background:var(--nx-navy) !important;border-radius:14px !important;}
+.stage .stage-title{font-family:var(--nx-ui) !important;font-weight:800 !important;font-size:clamp(20px,.4vw + 15px,22px) !important;color:#FFFFFF !important;text-align:left !important;letter-spacing:-.01em;}
+.stage .stage-title::after{content:"";display:block;width:60px;height:3px;background:var(--nx-gold);margin-top:6px;border-radius:2px;}
+.stage .stage-banner{background:var(--nx-slate-2) !important;border-bottom:2px solid var(--nx-gold) !important;color:#FFFFFF !important;text-transform:uppercase;letter-spacing:.08em;font-size:12px !important;font-weight:700 !important;border-radius:8px 8px 0 0;padding:6px 12px !important;text-align:left !important;}
+.stage .stage-chip{border-radius:9999px !important;}
+.stage .corner{display:none !important;}
+/* the LSH Legal VA instructor emblem, bottom-right of the lesson slide frame; never in the way of a click */
+.stage:has(.slide-frame){position:relative;}
+.stage:has(.slide-frame)::after{content:"";position:absolute;right:6px;bottom:4px;width:96px;height:135px;background:url("/img/lsh-va-instructor.svg") right bottom / contain no-repeat;pointer-events:none;z-index:4;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35));}
+
+/* the bottom dock: light pill bar, Previous · Map · progress dots · NEXT UP · Next */
+.player-bar{background:#F8FAFC !important;border-radius:12px !important;border:1px solid var(--nx-line) !important;box-shadow:0 4px 20px rgba(26,34,56,.06) !important;}
+.player-bar .btn-ghost{background:#FFFFFF !important;border:1px solid var(--nx-line) !important;color:var(--nx-navy) !important;}
+.nx-dots{display:none;gap:5px;align-items:center;}
+.nx-dot{width:8px;height:8px;border-radius:9999px;background:#CBD5E1;} .nx-dot.past{background:#94A3B8;} .nx-dot.on{background:var(--nx-gold);width:20px;}
+.nx-next{display:none;flex-direction:column;justify-content:center;background:var(--nx-navy);color:#FFFFFF;border-radius:9999px;padding:4px 16px;max-width:280px;min-width:0;line-height:1.2;}
+.nx-next small{font-size:9px;font-weight:800;letter-spacing:.1em;color:var(--nx-gold);}
+.nx-next b{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media (min-width:1500px){ .nx-dots{display:inline-flex;} .nx-next{display:inline-flex;} }
+
+/* ---------- the Practice Lab desk on the Nexus palette ---------- */
+.dk-pane{border-radius:14px !important;background:#FFFFFF !important;box-shadow:inset 3px 0 0 var(--nx-gold),0 4px 20px rgba(26,34,56,.06) !important;}
+.dk-tabs{background:var(--nx-navy) !important;}
+.dk-tab{background:var(--nx-slate) !important;color:#FFFFFF !important;border-radius:8px 8px 0 0 !important;font-family:var(--nx-ui) !important;}
+.dk-tab.on{background:#FFFFFF !important;color:var(--nx-navy) !important;}
+.dk-paper{font-family:var(--nx-mono) !important;border-radius:8px !important;}
+.dk-hint{background:#FFFBEB !important;border:1px solid #FDE68A;border-radius:8px !important;}
+.dk-step,.dk-msg{border-radius:12px !important;}
+.dk-msg-h{background:#EFF6FF !important;border-bottom:1px solid #BFDBFE !important;}
+
+/* ---------- Knowledge Check / practice intro and the Written Response worksheet ---------- */
+.px-card.px-intro{border-radius:14px !important;background:#FFFFFF !important;box-shadow:inset 0 3px 0 var(--nx-gold),0 4px 20px rgba(26,34,56,.06) !important;}
+.px-card.px-intro h3{font-family:var(--nx-serif) !important;font-weight:700 !important;color:var(--nx-navy) !important;}
+.px-opt{border-radius:12px !important;border:1px solid var(--nx-line-2) !important;}
+.px-fb{border-radius:8px !important;}
+.qa-list{background:#FFFFFF !important;border-radius:14px !important;box-shadow:inset 0 3px 0 var(--nx-gold) !important;}
+.qa-list textarea{min-height:110px;border-radius:8px !important;border:1px solid var(--nx-line-2) !important;font-family:var(--nx-ui) !important;font-size:15px !important;font-weight:500;color:var(--nx-body);}
+.qa-list textarea::placeholder{color:var(--nx-muted);}
+.qa-grade{background:#FFFBEB !important;border:1px solid #FDE68A !important;border-radius:8px !important;color:var(--nx-navy) !important;}
+
+/* ---------- the Scorecard header: editorial serif ---------- */
+.lsc-hero h2,.lsc-sec > h3{font-family:var(--nx-serif) !important;font-weight:700 !important;}
+
+/* ---------- 🗂 the Case Profile dossier (js/ep-case-profile.js): one screen, paged ---------- */
+.np-wrap{display:flex;flex-direction:column;gap:10px;height:calc(100vh - 56px - 64px);height:calc(100dvh - 56px - 64px);min-height:520px;max-width:1400px;margin:0 auto;padding:12px 0 0;}
+.np-days{display:flex;flex-wrap:wrap;gap:6px;}
+.np-day{border-radius:9999px;border:1px solid var(--nx-line);background:#FFFFFF;color:var(--nx-navy);font:700 13px var(--nx-ui);padding:6px 14px;cursor:pointer;}
+.np-day.on{background:var(--nx-grad);border-color:transparent;}
+.np-hero{display:flex;align-items:center;gap:20px;background:radial-gradient(120% 160% at 100% 50%,rgba(217,119,36,.25) 0%,rgba(26,34,56,0) 45%),var(--nx-navy);border-radius:14px;padding:16px 24px;color:#FFFFFF;flex:0 0 auto;}
+.np-emblem{width:88px;height:88px;flex:0 0 88px;border-radius:10px;border:1.5px solid var(--nx-gold);background:var(--nx-navy-2);display:grid;place-items:center;font-size:44px;}
+.np-id{min-width:0;}
+.np-eyebrow{margin:0;font:700 12px var(--nx-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--nx-gold);}
+.np-id h1{margin:2px 0;font:700 clamp(22px,1vw + 14px,28px)/1.2 var(--nx-serif);color:#FFFFFF;}
+.np-role{margin:0;font:600 14.5px/1.4 var(--nx-ui);color:#E2E8F0;}
+.np-epithet{margin:4px 0 0;font:italic 600 13px var(--nx-ui);color:var(--nx-gold);}
+.np-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;flex:0 0 auto;}
+.np-tab{height:40px;border-radius:10px;border:1px solid var(--nx-line);background:#FFFFFF;color:var(--nx-navy);font:700 12.5px/1.15 var(--nx-ui);cursor:pointer;padding:0 8px;overflow:hidden;text-overflow:ellipsis;}
+.np-tab:hover{border-color:var(--nx-gold);}
+.np-tab.on{background:var(--nx-navy);color:#FFFFFF;border-color:var(--nx-navy);}
+.np-card{flex:1;min-height:0;display:flex;flex-direction:column;background:#FFFFFF;border-radius:14px;padding:20px 32px 14px;border:1px solid var(--nx-line);box-shadow:inset 0 3px 0 var(--nx-gold),0 4px 20px rgba(26,34,56,.06);}
+.np-kicker{margin:0;font:700 12px var(--nx-ui);color:#B45309;}
+.np-card h2{margin:6px 0 12px;font:700 clamp(19px,.5vw + 14px,22px)/1.25 var(--nx-serif);color:var(--nx-navy);}
+.np-body{flex:1;min-height:0;overflow:hidden;font:500 15px/1.65 var(--nx-ui);color:var(--nx-body);}
+.np-body p{margin:0 0 10px;}
+.np-hl{color:#B45309;font-weight:700;}
+.np-list{margin:0;padding-left:20px;} .np-list li{margin:0 0 8px;}
+.np-must li::marker{content:"⛔ ";}
+.np-sub{margin:12px 0 6px;font:800 14px var(--nx-ui);letter-spacing:.04em;text-transform:uppercase;color:var(--nx-navy);}
+.np-do{color:#15803D;} .np-dont{color:#B91C1C;}
+.np-dd{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.np-t,.np-kv{width:100%;border-collapse:collapse;font-size:14.5px;}
+.np-t th{background:var(--nx-navy);color:#FFFFFF;text-align:left;padding:7px 10px;font-weight:800;}
+.np-t th:first-child{border-radius:8px 0 0 0;} .np-t th:last-child{border-radius:0 8px 0 0;}
+.np-t td,.np-kv td,.np-kv th{padding:7px 10px;border-bottom:1px solid var(--nx-line);vertical-align:top;}
+.np-kv th{width:220px;text-align:left;color:var(--nx-muted);font-weight:700;}
+.np-t .num,.np-kv .num{text-align:right;white-space:nowrap;}
+.np-kv .num{text-align:left;}
+.np-tot td{font-weight:800;border-top:2px solid var(--nx-navy);}
+.np-time{margin:0;padding-left:20px;} .np-time li{margin:0 0 8px;} .np-time .num{display:inline-block;min-width:230px;color:var(--nx-muted);font-family:var(--nx-mono);font-size:13.5px;}
+.np-callout{border-radius:8px;padding:10px 14px;margin:10px 0 0;}
+.np-coach{background:#FFFBEB;border:1px solid #FDE68A;} .np-info{background:#EFF6FF;border:1px solid #BFDBFE;}
+@media (max-width:1100px){ .np-tabs{grid-template-columns:repeat(4,minmax(0,1fr));} }
+@media (max-width:700px){ .np-wrap{height:auto;} .np-tabs{grid-template-columns:repeat(2,minmax(0,1fr));} .np-dd{grid-template-columns:1fr;} .np-hero{flex-direction:column;align-items:flex-start;} }
+
+/* ---------- 📄 the pager (js/lsh-fit.js): PAGE X OF Y instead of a scrollbar ---------- */
+.nx-paged{overflow:hidden !important;}
+.nx-pager{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex:0 0 auto;padding-top:8px;}
+.nx-pager .nx-pg{font:700 12px var(--nx-mono);letter-spacing:.06em;border:1.5px solid var(--nx-navy);color:var(--nx-navy);background:#FFFFFF;border-radius:9999px;padding:4px 12px;}
+.nx-pager button{border:0;border-radius:9999px;background:var(--nx-navy);color:#FFFFFF;font:800 13px var(--nx-ui);padding:6px 14px;cursor:pointer;min-height:32px;}
+.nx-pager button:disabled{opacity:.35;cursor:default;}
+.nx-pager button.nx-more{background:var(--nx-grad);color:var(--nx-navy);}
+.stage .nx-pager .nx-pg{background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.5);}
+.nx-hide{display:none !important;}
+@media (min-width:901px){
+  .stage-module:has(.tools-grid) .stage-body,.stage-module:has(.vcards) .stage-body,.stage-agenda .stage-body,.stage-done .stage-body,.stage-module:has(.qa-list) .stage-body{overflow:hidden !important;}
+  .stage-body > .tools-grid,.stage-body > .vcards{flex:1;min-height:0;overflow:hidden;align-content:start;}
+  .stage-done .done-box{display:flex;flex-direction:column;overflow:hidden;}
+  .qa-list{overflow:hidden !important;}
+  .dk-doc{overflow:hidden !important;display:flex;flex-direction:column;}
+  .dk-doc > *{flex-shrink:0;}
+  .dk-pane > .nx-pager{padding:6px 12px 10px;}
+}
+.dk-paper .nx-line{white-space:pre-wrap;}
+.stage .nx-pager{padding:8px 4px 2px;}
+/* the Case Profile fills the window down to the footer, as the lesson player does */
+@media (min-width:1001px) and (min-height:560px){
+  #app:has(.np-wrap){height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;overflow:hidden;}
+  html:root body:not(#a):not(#b) main:has(> .np-wrap){flex:1;min-height:0;display:flex;flex-direction:column;padding:10px 24px 8px !important;max-width:none;width:100%;box-sizing:border-box;}
+  .np-wrap{flex:1;height:auto !important;min-height:0 !important;width:100%;padding-top:0;}
+  html:root body:not(#a):not(#b) main:has(> .np-wrap) ~ .footer-note{margin-top:0 !important;padding:6px 24px 8px !important;}
+}
+@media (min-width:1001px) and (max-height:820px){
+  .np-hero{padding:10px 20px;gap:16px;} .np-emblem{width:64px;height:64px;flex-basis:64px;font-size:32px;}
+  .np-tab{height:34px;} .np-card{padding:12px 26px 10px;} .np-card h2{margin:2px 0 8px;}
+}
+/* the Practice Lab's "Start your shift" card: the brief beside the week's plan, so the whole card shows on one screen */
+@media (min-width:1001px){
+  .px-box:has(> .px-intro){justify-content:safe center !important;}
+  .px-card.px-intro.dk-intro{width:min(100%,1200px);display:grid !important;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+    grid-template-areas:"h h" "r r" "t p" "t m" "t b";column-gap:32px;row-gap:10px;text-align:left;align-items:start;justify-items:start;padding:clamp(16px,2.6vh,32px) clamp(20px,2.6vw,40px) !important;}
+  .dk-intro > h3{grid-area:h;justify-self:center;} .dk-intro > .dk-role{grid-area:r;justify-self:center;text-align:center;}
+  .dk-intro > p:not(.dk-role):not(.px-meta){grid-area:t;font-size:clamp(15px,.5vw + 9px,18px) !important;line-height:1.55 !important;max-width:none !important;}
+  .dk-intro > .dk-plan{grid-area:p;margin:0;padding-left:22px;}
+  .dk-intro > .px-meta{grid-area:m;font-size:14px !important;}
+  .dk-intro > .btn{grid-area:b;}
+}
+@media (min-width:1001px) and (max-height:800px){
+  .px-card.px-intro.dk-intro{row-gap:6px;padding:12px 24px !important;}
+  .px-card.px-intro.dk-intro > h3{font-size:24px !important;}
+  .dk-intro > .dk-plan li{margin:0 0 2px;}
+}
+@media (min-width:1001px){
+  .stage-module:has(.dk-intro) .stage-chiprow{display:none !important;}
+  .px-card.px-intro.dk-intro{grid-template-rows:auto auto auto auto 1fr;}
+}
+.stage .nx-pager button.nx-prev{background:#FFFFFF;color:var(--nx-navy);}
+/* a pager on a white pane (the desk) inside the dark stage keeps the navy-on-white pill */
+.stage .dk-pane .nx-pager .nx-pg{background:#FFFFFF;color:var(--nx-navy);border-color:var(--nx-navy);}
+.stage .dk-pane .nx-pager button.nx-prev{background:var(--nx-navy);color:#FFFFFF;}
