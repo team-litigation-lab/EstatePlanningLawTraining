@@ -6,6 +6,8 @@
 // phone width, with no page error and no sideways scroll. The deck and video frames are stubbed (no Canva or Google in CI).
 // Usage: node .github/scripts/smoke.cjs http://localhost:8787/
 const { chromium } = require('playwright');
+// each day's second Written Response model answer, which the grader must mark full (scripts/build_course.py checks it too)
+const MODEL = Object.fromEntries([1, 2, 3, 4, 5].map((n) => [String(n), require('node:fs').existsSync(`content/day${n}.json`) ? JSON.parse(require('node:fs').readFileSync(`content/day${n}.json`, 'utf8')).takeaways[1].modelAnswer : '']));
 const crypto = require('node:crypto');
 const assert = require('node:assert/strict');
 
@@ -105,10 +107,13 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
           await p.fill('.qa-list li:nth-child(1) textarea', `Answer from ${tag}`);
           assert.match(await p.textContent('.qa-count'), /^1\//);
           // 🏅 the automated grader: key concepts covered, with what to think about
-          await p.fill('.qa-list li:nth-child(2) textarea', 'A statutory lien is created by law and must be repaid first; a contractual lien comes from the plan contract; a medical provider lien or letter of protection is the provider waiting to be paid from the settlement, so each has a different legal priority and reimbursement right.');
+          // 📄 one screen, no scrolling: a question on a later page is reached with the pager's Next ›
+          await p.waitForTimeout(500);   // the pages are laid out a moment after each redraw
+          if (!(await p.isVisible('.qa-list li:nth-child(2) textarea')) && (await p.$('.nx-pager .nx-more:not([disabled])'))) await p.click('.nx-pager .nx-more');
+          await p.fill('.qa-list li:nth-child(2) textarea', MODEL[String(day)] || MODEL['1']);
           await p.click('button:has-text("Check my answers")');
           await p.waitForSelector('.qa-grade');
-          assert.match(await p.textContent('.qa-list li:nth-child(2) .qa-fb'), /5\/5 key concepts/);
+          assert.match(await p.textContent('.qa-list li:nth-child(2) .qa-fb'), /(\d+)\/\1 key concepts/);
           assert.match(await p.textContent('.qa-list li:nth-child(1) .qa-fb'), /think about/);
         }
         await noSideScroll(p, what);

@@ -2,7 +2,7 @@
 
 Estate Planning Law Training (5 days) runs on the standard LSH course engine, in the same format as the Business Law, Real Estate Law, Family Law, CM and EA / PA courses:
 - the **LSH Nexus** design standard (`css/lsh-nexus.css`, loaded last; visual only): the midnight navy top bar with the gold track title, gold pill buttons, the light canvas with a faint U.S. flag and scales of justice watermark (`img/lsh-nexus-watermark.webp`, drawn by `tools/make_bg.py`), Plus Jakarta Sans with Merriweather headings, and the LSH Legal VA instructor emblem in the corner of the lesson slides;
-- big and bold type (`css/ep-bold.css`);
+- big and bold type (`css/ep-bold.css`); the lesson content (every step, the desk, the Knowledge Check, the Written Response, the Objectives page) is set in **League Spartan**, embedded in the platform (`fonts/`, SIL Open Font License) so it never depends on Google Fonts;
 - the standard EA PA Scorecard and Admin shell;
 - standard routing: trainees sign in once on the LSH Training Portal and open the course from there;
 - the one-screen rule: every view fits the window with no scrolling, the page or any panel in it. Long reading content (Case Profile tabs, desk exhibits and the client file, the Written Response, Know Your Tools, the agenda, Day complete) is split into **PAGE X OF Y** pages sized to the window; interactive panes (the desk's task side, the Knowledge Check) set their type a little smaller until they fit (`js/lsh-fit.js`). `.github/scripts/fit.cjs` checks every step, every desk tab and every Case Profile tab at 1366×768, 1920×1080 and 1280×720.
