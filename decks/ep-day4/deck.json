@@ -68,7 +68,7 @@
   ],
   [
    90,
-   101,
+   100,
    "How to Draft: Legal VA"
   ]
  ],
@@ -472,10 +472,6 @@
   {
    "src": "ep-day4",
    "n": 100
-  },
-  {
-   "src": "ep-day4",
-   "n": 101
   }
  ],
  "titles": [
@@ -578,8 +574,7 @@
   "How to Draft: Durable Power of Attorney, Template Structure",
   "How to Draft: Advance Health Care Directive / Living Will, Template Structure",
   "How to Draft: Certification of Trust",
-  "How to Draft: Review and Finalization",
-  "Thank You"
+  "How to Draft: Review and Finalization"
  ],
  "handouts": {
   "ep-day4": "/handouts/ep-day4.pdf"

@@ -68,7 +68,7 @@
   ],
   [
    76,
-   78,
+   77,
    "Filing, Organization and Confidentiality"
   ]
  ],
@@ -380,10 +380,6 @@
   {
    "src": "ep-day2",
    "n": 77
-  },
-  {
-   "src": "ep-day2",
-   "n": 78
   }
  ],
  "titles": [
@@ -463,8 +459,7 @@
   "Document Review: Check for Completeness",
   "Document Review: Flag Common Errors",
   "Filing and Organization: File Naming and Digital Organization",
-  "Confidentiality Tips",
-  "Thank You"
+  "Confidentiality Tips"
  ],
  "handouts": {
   "ep-day2": "/handouts/ep-day2.pdf"

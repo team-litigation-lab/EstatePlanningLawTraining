@@ -68,7 +68,7 @@
   ],
   [
    89,
-   98,
+   97,
    "Rescheduling and Cancelling Appointments"
   ]
  ],
@@ -460,10 +460,6 @@
   {
    "src": "ep-day5",
    "n": 97
-  },
-  {
-   "src": "ep-day5",
-   "n": 98
   }
  ],
  "titles": [
@@ -563,8 +559,7 @@
   "Calendaring Steps: Schedule Cancellation via Calendly",
   "Calendaring Steps: Cancellation via Calendly (Screenshot)",
   "Calendaring Steps: Moving to Cancelled Events (Screenshot)",
-  "Calendaring Steps: Schedule Cancellation via Manage",
-  "Thank You"
+  "Calendaring Steps: Schedule Cancellation via Manage"
  ],
  "handouts": {
   "ep-day5": "/handouts/ep-day5.pdf"

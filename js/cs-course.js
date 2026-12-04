@@ -145,7 +145,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "ep-day1",
      "title": "Estate Planning Law Training · Day 1",
-     "slides": 71
+     "slides": 70
     },
     {
      "id": "d1-sim",
@@ -345,7 +345,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "ep-day2",
      "title": "Estate Planning Law Training · Day 2",
-     "slides": 78
+     "slides": 77
     },
     {
      "id": "d2-sim",
@@ -546,7 +546,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "ep-day3",
      "title": "Estate Planning Law Training · Day 3",
-     "slides": 60
+     "slides": 59
     },
     {
      "id": "d3-sim",
@@ -740,7 +740,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "ep-day4",
      "title": "Estate Planning Law Training · Day 4",
-     "slides": 101
+     "slides": 100
     },
     {
      "id": "d4-sim",
@@ -938,7 +938,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "ep-day5",
      "title": "Estate Planning Law Training · Day 5",
-     "slides": 98
+     "slides": 97
     },
     {
      "id": "d5-sim",

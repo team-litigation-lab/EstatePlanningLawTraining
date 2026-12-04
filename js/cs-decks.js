@@ -844,18 +844,6 @@ window.CS_DECKS = {
     "from": "Estate Planning Law Training · Day 1, slide 70",
     "handout": "/handouts/ep-day1.pdf",
     "notes": "Legal Assistant's Scope vs. Attorney (Support Role Defined). Legal Assistants Can: gather information from clients (via intake forms); prepare draft documents using templates; review documents for typos/inconsistencies; track deadlines and manage files; schedule signing appointments and notarizations; communicate with financial institutions for trust funding tasks; send reminders and follow-ups. Legal Assistants Cannot: give legal advice (e.g., recommend between a will and trust); interpret laws or explain legal consequences; choose or alter legal strategies; represent clients in court; sign or notarize documents without proper authorization/licensure. Tip: A good rule of thumb: if it involves advising, interpreting, or strategizing, it must come from the Attorney. Legal Assistants support the process, not lead it legally."
-   },
-   {
-    "n": 71,
-    "img": "/decks/ep-day1/71.webp",
-    "title": "Thank You",
-    "section": "Legal Assistant's Scope vs. Attorney",
-    "text": [
-     "Closing slide: 'Thank You' with the Legal Support Help logo and the quote, 'Develop a passion for learning. If you do, you will never cease to grow.' (Anthony J. D'Angelo). (Shown above an open book with pages curled into a heart.)"
-    ],
-    "from": "Estate Planning Law Training · Day 1, slide 71",
-    "handout": "/handouts/ep-day1.pdf",
-    "notes": "Legal Assistant's Scope vs. Attorney: Closing slide: 'Thank You' with the Legal Support Help logo and the quote, 'Develop a passion for learning. If you do, you will never cease to grow.' (Anthony J. D'Angelo). (Shown above an open book with pages curled into a heart.)"
    }
   ]
  },
@@ -1785,18 +1773,6 @@ window.CS_DECKS = {
     "from": "Estate Planning Law Training · Day 2, slide 77",
     "handout": "/handouts/ep-day2.pdf",
     "notes": "Filing, Organization and Confidentiality: Confidentiality tips: never leave documents on desks unattended; log out of client files when not in use; use secure email for sending documents (with client consent). Goal: Maintain a reliable, professional filing system (both digital and physical) that ensures client confidentiality and document accessibility. (Shown beside an image of scales of justice resting on stacked hands.)"
-   },
-   {
-    "n": 78,
-    "img": "/decks/ep-day2/78.webp",
-    "title": "Thank You",
-    "section": "Filing, Organization and Confidentiality",
-    "text": [
-     "Closing slide: the quote 'Live as if you were to die tomorrow. Learn as if you were to live forever.' attributed to Mahatma Gandhi, beside a silhouette of a person with arms raised on a rock, the Legal Support Help logo, and 'Thank You' with a red heart on torn paper."
-    ],
-    "from": "Estate Planning Law Training · Day 2, slide 78",
-    "handout": "/handouts/ep-day2.pdf",
-    "notes": "Filing, Organization and Confidentiality: Closing slide: the quote 'Live as if you were to die tomorrow. Learn as if you were to live forever.' attributed to Mahatma Gandhi, beside a silhouette of a person with arms raised on a rock, the Legal Support Help logo, and 'Thank You' with a red heart on torn paper."
    }
   ]
  },
@@ -2510,18 +2486,6 @@ window.CS_DECKS = {
     "from": "Estate Planning Law Training · Day 3, slide 59",
     "handout": "/handouts/ep-day3.pdf",
     "notes": "Document Automation Tools and Close: Contract Automation & Document Generation Tools: Overview of common tools and platforms (table: tool, purpose, features, notes). HotDocs: complex document automation; logical if-then rules, custom scripts; often used in estate planning and corporate work. Lawyaw: legal form automation; client intake to document flow; great for state-specific forms. Gavel.io (formerly Documate): document workflow builder; public-facing forms, APIs; good for firms with client portals. Woodpecker: MS Word plug-in; fillable fields, clause insertion; lightweight for Word-heavy firms. DocuSign CLM: contract lifecycle plus e-signature; workflow approval, redlining, signatures; best for midsize to large firms. Smokeball / Clio Grow: case management plus document generation; integrates with practice management; small to midsize firms. (Shown with a photo of people applauding in an office.)"
-   },
-   {
-    "n": 60,
-    "img": "/decks/ep-day3/60.webp",
-    "title": "Thank You",
-    "section": "Document Automation Tools and Close",
-    "text": [
-     "Closing slide: hands holding up a sign reading 'Thank You!' with the Legal Support Help logo."
-    ],
-    "from": "Estate Planning Law Training · Day 3, slide 60",
-    "handout": "/handouts/ep-day3.pdf",
-    "notes": "Document Automation Tools and Close: Closing slide: hands holding up a sign reading 'Thank You!' with the Legal Support Help logo."
    }
   ]
  },
@@ -3727,18 +3691,6 @@ window.CS_DECKS = {
     "from": "Estate Planning Law Training · Day 4, slide 100",
     "handout": "/handouts/ep-day4.pdf",
     "notes": "How to Draft: Legal VA: Legal assistant checklist: all personal information correctly entered; cross-checked against the intake form; correct state law version used; witness and notary blocks included per jurisdiction; saved securely under the client file with the naming convention. (Shown beside a blank 'Last Will and Testament' template with declarations and an Article I appointment of executor.)"
-   },
-   {
-    "n": 101,
-    "img": "/decks/ep-day4/101.webp",
-    "title": "Thank You",
-    "section": "How to Draft: Legal VA",
-    "text": [
-     "Closing slide: Legal Support Help logo and 'Thank you,' with the quote 'Curiosity is the wick in the candle of learning.' (William Arthur Ward)."
-    ],
-    "from": "Estate Planning Law Training · Day 4, slide 101",
-    "handout": "/handouts/ep-day4.pdf",
-    "notes": "How to Draft: Legal VA: Closing slide: Legal Support Help logo and 'Thank you,' with the quote 'Curiosity is the wick in the candle of learning.' (William Arthur Ward)."
    }
   ]
  },
@@ -4908,18 +4860,6 @@ window.CS_DECKS = {
     "from": "Estate Planning Law Training · Day 5, slide 97",
     "handout": "/handouts/ep-day5.pdf",
     "notes": "Rescheduling and Cancelling Appointments: Calendar Management - Calendaring Steps - Schedule Cancellation via Manage: 1. Find the existing event. 2. Click Edit Event. 3. Choose the category 'Cancelled' calendar to move the cancelled event. 4. The notification alert will no longer prompt to update. 5. Note: ALL cancelled events SHOULD NOT BE DELETED; they will only be moved under Cancelled Events, for future reference. (Shown beside a Clio calendar screenshot with the 'Cancelled Events' column highlighted.)"
-   },
-   {
-    "n": 98,
-    "img": "/decks/ep-day5/98.webp",
-    "title": "Thank You",
-    "section": "Rescheduling and Cancelling Appointments",
-    "text": [
-     "Closing slide: 'Thank You' spelled in colorful letter blocks, with the Legal Support Help logo and the quote: 'The beautiful thing about learning is that no one can take it away from you.' - B.B. King."
-    ],
-    "from": "Estate Planning Law Training · Day 5, slide 98",
-    "handout": "/handouts/ep-day5.pdf",
-    "notes": "Rescheduling and Cancelling Appointments: Closing slide: 'Thank You' spelled in colorful letter blocks, with the Legal Support Help logo and the quote: 'The beautiful thing about learning is that no one can take it away from you.' - B.B. King."
    }
   ]
  }

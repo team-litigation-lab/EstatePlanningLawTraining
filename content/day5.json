@@ -175,7 +175,7 @@
   {
    "title": "Rescheduling and Cancelling Appointments",
    "start": 89,
-   "end": 98,
+   "end": 97,
    "summary": "Step-by-step rescheduling and cancellation in Calendly and Clio Manage, and the rule that cancelled events are moved, never deleted. The deck closes with a thank-you slide.",
    "keyPoints": [
     "Reschedule in Calendly or by editing the Manage event, then confirm the client has the update",
@@ -760,11 +760,6 @@
    "n": 97,
    "title": "Calendaring Steps: Schedule Cancellation via Manage",
    "text": "Calendar Management - Calendaring Steps - Schedule Cancellation via Manage: 1. Find the existing event. 2. Click Edit Event. 3. Choose the category 'Cancelled' calendar to move the cancelled event. 4. The notification alert will no longer prompt to update. 5. Note: ALL cancelled events SHOULD NOT BE DELETED; they will only be moved under Cancelled Events, for future reference. (Shown beside a Clio calendar screenshot with the 'Cancelled Events' column highlighted.)"
-  },
-  {
-   "n": 98,
-   "title": "Thank You",
-   "text": "Closing slide: 'Thank You' spelled in colorful letter blocks, with the Legal Support Help logo and the quote: 'The beautiful thing about learning is that no one can take it away from you.' - B.B. King."
   }
  ],
  "updates": [],
