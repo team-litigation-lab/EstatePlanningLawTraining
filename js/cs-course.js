@@ -22,6 +22,268 @@ window.LN_COURSE = {
  "strapline": "Five days for estate planning legal assistants: the lesson deck, a Practice Lab that puts you at the desk on a live client file, and a Knowledge Check that opens the next day.",
  "days": [
   {
+   "day": 1,
+   "title": "Foundations of Estate Planning and the Legal Assistant's Role",
+   "theme": "Entities, Formation, Intake & Due Diligence",
+   "icon": "💼",
+   "objectives": [
+    "Explain what estate planning is, why it is more than writing a will, and why it matters for clients who are not wealthy",
+    "Define the core estate planning vocabulary, including will, trust, executor, trustee, heir, beneficiary, probate, ancillary probate and non-probate asset",
+    "Identify the roles in an estate plan (executor, trustee, health care agent, financial agent, guardian, beneficiary, attorney) and what each does",
+    "Recognize trigger events and outdated beneficiary designations that call for the attorney's review",
+    "Prepare an asset and beneficiary inventory that sorts assets by how they would pass and totals probate and non-probate assets",
+    "Describe fiduciary duties and how conflicts of interest in family and joint representation are disclosed and managed",
+    "Distinguish tasks a legal assistant can perform from legal advice, and route every legal question to the attorney",
+    "Apply the firm's house formats for file names, email subjects, calendar entries and client file notes"
+   ],
+   "topics": [
+    {
+     "h": "Introduction to Estate Planning"
+    },
+    {
+     "h": "Estate Planning Basics: Objectives, Timing and Key Tools"
+    },
+    {
+     "h": "Core Documents and Concepts"
+    },
+    {
+     "h": "Who's Who: The People in an Estate Plan"
+    },
+    {
+     "h": "What Is an Estate and the Estate Planning Glossary"
+    },
+    {
+     "h": "Purpose of Estate Planning"
+    },
+    {
+     "h": "Who Needs an Estate Plan and the Professionals Involved"
+    },
+    {
+     "h": "Estate Planning Checklist"
+    },
+    {
+     "h": "Steps to Begin Estate Planning"
+    },
+    {
+     "h": "Fiduciary Responsibilities of Executors and Trustees"
+    },
+    {
+     "h": "Conflicts of Interest and Ethical Dilemmas"
+    },
+    {
+     "h": "Estate Planning Workflow for Legal Assistants"
+    },
+    {
+     "h": "Legal Assistant's Scope vs. Attorney"
+    }
+   ],
+   "modules": [
+    {
+     "id": "d1-tools",
+     "kind": "tools",
+     "title": "Know Your Tools",
+     "label": "Know Your Tools",
+     "note": "Every tool the estate planning legal assistant uses. Open each one now, and keep them to hand every day.",
+     "items": [
+      {
+       "icon": "🗂",
+       "name": "The Client File (matter management)",
+       "what": "The firm's file of record for each estate plan: the client and family, the asset and beneficiary inventory, drafts and executed originals, the deadline calendar, notes and the communications log.",
+       "how": "Every day. Each Practice Lab puts you at the desk on a Hollister Estate Planning Group client file."
+      },
+      {
+       "icon": "📝",
+       "name": "Estate planning intake questionnaire",
+       "what": "The client's family tree, assets and how each is titled, beneficiary designations, existing documents, and the people the client is considering as fiduciaries.",
+       "how": "Days 1 to 5. Collect and organize the facts; Atty. Hollister advises on the plan."
+      },
+      {
+       "icon": "📘",
+       "name": "California Probate Code",
+       "what": "The statutes behind wills, trusts, intestate succession, powers of attorney, advance health care directives, small-estate procedures and probate.",
+       "how": "Days 1 to 5. Look up the section a slide or an instruction cites; the attorney applies it to the client.",
+       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=PROB"
+      },
+      {
+       "icon": "⚖️",
+       "name": "California Courts: wills, estates and probate",
+       "what": "The courts' self-help pages and Judicial Council forms (DE- and GC- series) for probate, small estates and conservatorships.",
+       "how": "Days 4 and 5. Pull the current form version before preparing anything for the attorney's review.",
+       "link": "https://selfhelp.courts.ca.gov/wills-estates-probate"
+      },
+      {
+       "icon": "🏠",
+       "name": "County Recorder (Los Angeles County RR/CC)",
+       "what": "Recording trust transfer deeds and other real property documents, and pulling vesting deeds to confirm how a home is titled.",
+       "how": "Days 2 and 3. Pull the current vesting deed before trust funding; record deeds only on the attorney's instruction.",
+       "link": "https://www.lavote.gov/"
+      },
+      {
+       "icon": "🩺",
+       "name": "Advance Health Care Directive registry (CA Secretary of State)",
+       "what": "California's registry where a client may register an advance health care directive so providers can find it.",
+       "how": "Day 3. Prepare the registration form for the client's signature when the attorney approves.",
+       "link": "https://www.sos.ca.gov/registries/advance-health-care-directive-registry"
+      },
+      {
+       "icon": "💰",
+       "name": "IRS: estate and gift taxes",
+       "what": "The current federal estate tax basic exclusion amount, the annual gift tax exclusion, and Forms 706 and 709.",
+       "how": "Days 1 to 5. Check the current year's figures before preparing any summary for the attorney.",
+       "link": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-and-gift-taxes"
+      },
+      {
+       "icon": "✍",
+       "name": "E-signature and the signing ceremony checklist",
+       "what": "E-signature for engagement letters and questionnaires only. Wills, trusts and deeds are signed in person, with witnesses and a notary as the attorney's checklist requires.",
+       "how": "Days 2 to 5. Prepare envelopes and signing-ceremony logistics for attorney review; never send without approval."
+      }
+     ]
+    },
+    {
+     "id": "d1-deck",
+     "kind": "slides",
+     "deck": "ep-day1",
+     "title": "Estate Planning Law Training · Day 1",
+     "slides": 71
+    },
+    {
+     "id": "d1-sim",
+     "kind": "practice",
+     "sim": "ep1-sim",
+     "title": "Practice Lab: The Delacroix File",
+     "label": "Practice Lab",
+     "note": "Your shift at the desk at Hollister Estate Planning Group: five activities on one client file, about 10 minutes each, scored out of 100."
+    },
+    {
+     "id": "d1-check",
+     "kind": "practice",
+     "sim": "ep1-check",
+     "title": "Knowledge Check",
+     "label": "Knowledge Check",
+     "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
+    },
+    {
+     "id": "d1-written",
+     "kind": "questions",
+     "title": "Written Response",
+     "label": "Written Response",
+     "note": "Two real situations from today's client file. Write what you would say and do; the answer grader scores each answer by the key points it covers.",
+     "naming": "LASTNAME - Day 1 Written Response - MM.DD.YYYY",
+     "questions": [
+      {
+       "q": "On Monday, December 14, Luc Delacroix calls again, upset: 'I've run that kitchen for twelve years. Dad told me Friday's meeting was about the bakery. I'm about to sign a new lease, so I need to know if it's going to be mine. Just tell me yes or no.' Describe how you handle the call and what you send to Atty. Hollister.",
+       "keys": [
+        [
+         "represent andre",
+         "firm represents",
+         "our clients",
+         "not our client",
+         "not the client",
+         "not a client"
+        ],
+        [
+         "cannot discuss",
+         "can't discuss",
+         "confidential",
+         "not able to discuss",
+         "unable to discuss",
+         "disclose"
+        ],
+        [
+         "legal advice",
+         "can't advise",
+         "cannot advise",
+         "not advise",
+         "own lawyer",
+         "own attorney",
+         "independent counsel"
+        ],
+        [
+         "undue influence",
+         "pattern",
+         "third contact",
+         "pressing",
+         "pressure"
+        ],
+        [
+         "hollister",
+         "attorney"
+        ],
+        [
+         "log",
+         "note",
+         "file note",
+         "record"
+        ]
+       ],
+       "core": true
+      },
+      {
+       "q": "Write the cover email that goes to Atty. Hollister with the Delacroix design meeting packet on Thursday, December 10. Include the key facts, figures and open questions she needs, without giving any legal conclusions of your own.",
+       "keys": [
+        [
+         "4,738,000",
+         "4738000",
+         "4,343,000",
+         "4343000",
+         "total"
+        ],
+        [
+         "1,145,000",
+         "1145000",
+         "probate"
+        ],
+        [
+         "15,100",
+         "15100",
+         "10810",
+         "statutory"
+        ],
+        [
+         "sep-ira",
+         "ira",
+         "colette",
+         "beneficiary"
+        ],
+        [
+         "sedona",
+         "ancillary",
+         "arizona"
+        ],
+        [
+         "guardian",
+         "will vs. trust",
+         "questions for you"
+        ],
+        [
+         "luc",
+         "whitaker",
+         "marguerite",
+         "nothing sent",
+         "disclosed"
+        ]
+       ],
+       "core": true
+      }
+     ]
+    },
+    {
+     "id": "d1-handouts",
+     "kind": "files",
+     "title": "Handouts",
+     "label": "Handouts",
+     "note": "The full deck, to keep and read after the session.",
+     "items": [
+      {
+       "title": "Estate Planning Law Training · Day 1",
+       "link": "/handouts/ep-day1.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "day": 2,
    "title": "Probate, Intestacy, Wills, Trusts and Incapacity Documents",
    "theme": "Governance Records, IP & Apostilles",

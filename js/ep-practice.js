@@ -2,6 +2,1360 @@
    ep<N>-sim: Day N Practice Lab (five activities at the desk on one client file); ep<N>-check: Day N Knowledge Check (20 questions).
    All clients, firms and cases are fictional. */
 Object.assign(window.CS_PRACTICE, {
+ "ep1-sim": {
+  "title": "Practice Lab: The Delacroix File",
+  "intro": "Simone Delacroix, 54, a registered nurse at Arroyo Valley Medical Center, filled out the firm's website inquiry form on Friday night, December 4, 2026. Her husband Andre Delacroix, 62, owns Delacroix Boulangerie LLC, a bakery on Mission Street in South Pasadena. They married in 2009 and live at 1418 Mission View Drive, South Pasadena, CA 91030 (Los Angeles County). They have one daughter together, Élodie, 15. Andre also has a son from his first marriage, Luc, 34, who has run the bakery's kitchen for twelve years. Andre divorced Colette Rousseau (formerly Colette Delacroix) in 2008. The couple have never done any planning. Andre had a minor heart procedure in October and is fully recovered, but it scared them. Their assets: the house (held as joint tenants), a condo in Sedona, Arizona in Andre's name alone, the bakery, a brokerage account in Andre's name with no TOD, a joint checking account, Andre's SEP-IRA, Simone's 403(b), and a $1,000,000 term life policy on Andre. Debts: a mortgage and an SBA loan for the bakery. Andre's sister Marguerite Fontaine, a current client of the firm, referred them. This is their first week with the firm: you take the inquiry, run the conflict check, prepare the engagement packet from templates, review the intake questionnaire, build the asset and beneficiary inventory, and prepare for the Friday, December 11 design meeting with Atty. Hollister. You do not tell them whether they need a will or a trust, who should be guardian or trustee, what a beneficiary form means, or how to leave the bakery. Every legal question goes to Atty. Hollister. Atty. Eleanor Hollister supervises the file and makes every legal call.",
+  "desk": {
+   "firm": "Hollister Estate Planning Group",
+   "role": "Estate planning legal assistant (VA) at Hollister Estate Planning Group",
+   "file": {
+    "client": "Andre P. Delacroix and Simone C. Delacroix (joint clients)",
+    "matter": "New estate plans for a married couple in a blended family (initial intake through the design meeting)",
+    "summary": "Simone Delacroix, 54, a registered nurse at Arroyo Valley Medical Center, filled out the firm's website inquiry form on Friday night, December 4, 2026. Her husband Andre Delacroix, 62, owns Delacroix Boulangerie LLC, a bakery on Mission Street in South Pasadena. They married in 2009 and live at 1418 Mission View Drive, South Pasadena, CA 91030 (Los Angeles County). They have one daughter together, Élodie, 15. Andre also has a son from his first marriage, Luc, 34, who has run the bakery's kitchen for twelve years. Andre divorced Colette Rousseau (formerly Colette Delacroix) in 2008. The couple have never done any planning. Andre had a minor heart procedure in October and is fully recovered, but it scared them. Their assets: the house (held as joint tenants), a condo in Sedona, Arizona in Andre's name alone, the bakery, a brokerage account in Andre's name with no TOD, a joint checking account, Andre's SEP-IRA, Simone's 403(b), and a $1,000,000 term life policy on Andre. Debts: a mortgage and an SBA loan for the bakery. Andre's sister Marguerite Fontaine, a current client of the firm, referred them. This is their first week with the firm: you take the inquiry, run the conflict check, prepare the engagement packet from templates, review the intake questionnaire, build the asset and beneficiary inventory, and prepare for the Friday, December 11 design meeting with Atty. Hollister. You do not tell them whether they need a will or a trust, who should be guardian or trustee, what a beneficiary form means, or how to leave the bakery. Every legal question goes to Atty. Hollister.",
+    "people": [
+     {
+      "name": "Andre P. Delacroix",
+      "role": "Client",
+      "detail": "62 (DOB 05/19/1964); owner and sole member of Delacroix Boulangerie LLC; (626) 555-0131; andre.delacroix@example.com. Divorced from Colette in 2008; married Simone 06/13/2009. Minor heart procedure October 2026, recovered. Dislikes forms."
+     },
+     {
+      "name": "Simone C. Delacroix",
+      "role": "Client; Andre's wife",
+      "detail": "54 (DOB 02/03/1972); RN, Arroyo Valley Medical Center; (626) 555-0132; simone.delacroix@example.com; best reached weekday mornings before 10. Made the first contact."
+     },
+     {
+      "name": "Élodie Delacroix",
+      "role": "Daughter of Andre and Simone (minor)",
+      "detail": "15 (DOB 04/22/2011); lives at home; a sophomore in high school. Her parents have not agreed on a guardian."
+     },
+     {
+      "name": "Luc Delacroix",
+      "role": "Andre's son from his first marriage; not a client",
+      "detail": "34; head baker at Delacroix Boulangerie for twelve years; (626) 555-0138; luc.delacroix@example.com. Wants the bakery and wants to be involved in his father's planning."
+     },
+     {
+      "name": "Colette Rousseau (formerly Delacroix)",
+      "role": "Andre's former wife; not a client",
+      "detail": "Divorced from Andre in 2008; lives in Lyon, France. Still named as primary beneficiary on Andre's SEP-IRA (designation dated 03/14/2006)."
+     },
+     {
+      "name": "Marguerite Fontaine",
+      "role": "Andre's sister; current firm client (Fontaine Family Trust, 2023); referral source",
+      "detail": "66; Altadena; (626) 555-0144. Andre's choice as Élodie's guardian. Not part of the Delacroix engagement."
+     },
+     {
+      "name": "Claire Martin",
+      "role": "Simone's sister",
+      "detail": "48; Sacramento; (916) 555-0119. Simone's choice as Élodie's guardian."
+     },
+     {
+      "name": "Grant Whitaker, CFP",
+      "role": "Financial advisor, Meridian Ridge Wealth Partners",
+      "detail": "(626) 555-0150; grant.whitaker@example.com. Manages the brokerage account. No written authorization from the clients on file yet. The bakery's CPA is Priya Natarajan, (626) 555-0157."
+     },
+     {
+      "name": "Marcus Bell / Dana Ortiz",
+      "role": "Senior paralegal / office manager and notary public",
+      "detail": "Marcus reviews new-matter setup and the conflict log; Dana manages the conference rooms and notarizes at signings."
+     }
+    ],
+    "assets": [
+     {
+      "asset": "Residence, 1418 Mission View Drive, South Pasadena, CA 91030",
+      "title": "Andre Delacroix and Simone Delacroix, husband and wife, as joint tenants (grant deed 2012); mortgage balance $310,000",
+      "value": 1650000,
+      "passes": "Joint tenancy (to the surviving spouse)"
+     },
+     {
+      "asset": "Condo, 75 Canyon Rim Court, Sedona, AZ 86336",
+      "title": "Andre P. Delacroix, a married man, as his sole and separate property (Yavapai County deed, 2016)",
+      "value": 540000,
+      "passes": "Probate (ancillary probate in Arizona)"
+     },
+     {
+      "asset": "Delacroix Boulangerie LLC (100% membership interest)",
+      "title": "Andre P. Delacroix, sole member; no succession plan; SBA loan $85,000 personally guaranteed",
+      "value": 420000,
+      "passes": "Probate"
+     },
+     {
+      "asset": "Crestview Securities brokerage x2290",
+      "title": "Andre P. Delacroix, individual account; no TOD beneficiary",
+      "value": 185000,
+      "passes": "Probate"
+     },
+     {
+      "asset": "Arroyo Federal Credit Union checking x5512",
+      "title": "Andre and Simone Delacroix, joint tenants with right of survivorship",
+      "value": 38000,
+      "passes": "Joint tenancy"
+     },
+     {
+      "asset": "Pacific Crest SEP-IRA",
+      "title": "Andre P. Delacroix; primary beneficiary Colette Delacroix (designation dated 03/14/2006); no contingent",
+      "value": 610000,
+      "passes": "Beneficiary designation (outdated form, flagged for the attorney)"
+     },
+     {
+      "asset": "Simone's 403(b), Arroyo Valley Medical Center plan",
+      "title": "Simone C. Delacroix; beneficiary Andre Delacroix",
+      "value": 295000,
+      "passes": "Beneficiary designation"
+     },
+     {
+      "asset": "Sierra Mutual Life 20-year term policy on Andre (death benefit)",
+      "title": "Owner and insured Andre; beneficiary Simone Delacroix",
+      "value": 1000000,
+      "passes": "Beneficiary designation"
+     }
+    ],
+    "keyDates": [
+     {
+      "date": "12/04/2026",
+      "item": "Simone submits the website inquiry (7:52 p.m.)"
+     },
+     {
+      "date": "12/07/2026",
+      "item": "Intake call with Simone; conflict check; engagement packet drafted"
+     },
+     {
+      "date": "12/09/2026",
+      "item": "Both clients sign the engagement letter and joint representation consent through the portal"
+     },
+     {
+      "date": "12/11/2026",
+      "item": "Design meeting with Atty. Hollister, 10:00 a.m., Conference Room A"
+     },
+     {
+      "date": "01/14/2027",
+      "item": "Tentative signing ceremony, 2:00 p.m., Conference Room A (to be confirmed by Atty. Hollister)"
+     }
+    ]
+   }
+  },
+  "scenarios": [
+   {
+    "title": "The First Call: A New Client Inquiry",
+    "clock": "Mon 12/07/2026 · 8:15 a.m.",
+    "brief": [
+     "A website inquiry came in Friday night, and Atty. Hollister wants you to call the prospective client this morning. Get the names the conflict check needs and a short picture of the matter, place a tentative hold for the design meeting, and keep every legal question for the attorney."
+    ],
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Website inquiry form",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - WEBSITE INQUIRY\nSubmitted: Fri 12/04/2026 7:52 p.m.\n\nName: Simone Delacroix\nPhone: (626) 555-0132   Email: simone.delacroix@example.com\nBest time to reach: weekday mornings before 10\nHow did you hear about us? My sister-in-law, Marguerite Fontaine. She is a client.\n\nMessage: My husband Andre and I have never done any estate planning. We have a 15-year-old daughter, and Andre has a grown son from his first marriage who works in Andre's bakery. We own our house in South Pasadena, a condo in Sedona, and the bakery. Andre had a heart scare in October (he's fine now) and we want to get this done. Do we need a will or a trust? Can we come in before Christmas?"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Mon 12/07/2026 8:20 a.m.\nRe: New inquiry - Delacroix\n\nPlease call Mrs. Delacroix this morning.\n1. Get the basics and every name we need for the conflict check: both spouses, children, the former wife, anyone she'd want as guardian or trustee, the business, their advisors.\n2. Do not answer will vs. trust. That is what the design meeting is for.\n3. I can meet them Friday 12/11 at 10:00 in Conference Room A. Put a hold on my calendar now, marked pending conflict check. Nothing gets confirmed until conflicts clear.\n4. Log the call in the file.\n\nEH"
+     },
+     {
+      "label": "Exhibit 3 - Your call notes, 8:52 a.m.",
+      "kind": "call",
+      "content": "Call with Simone Delacroix (626) 555-0132, 8:52-9:10 a.m.\n- Clients: Andre Paul Delacroix (62) and Simone Claire Delacroix (54), 1418 Mission View Dr, South Pasadena 91030\n- Daughter Élodie (15). Andre's son Luc Delacroix (34), head baker at the bakery\n- Andre's ex-wife: Colette Rousseau (was Colette Delacroix), divorced 2008, lives in France\n- Business: Delacroix Boulangerie LLC (Andre 100%)\n- Possible guardians: Marguerite Fontaine (Andre's sister), Claire Martin (Simone's sister, Sacramento)\n- Advisors: Grant Whitaker, Meridian Ridge Wealth Partners; bakery CPA Priya Natarajan\n- Wants both plans done 'before anything else happens'. Asked will vs. trust (see note)."
+     }
+    ],
+    "steps": [
+     {
+      "t": "choice",
+      "q": "Simone asks you directly. What do you say?",
+      "options": [
+       {
+        "a": "Tell her a trust is better for anyone who owns a house in California",
+        "fb": "Not quite. The training's first example of what a legal assistant cannot do is give legal advice, 'e.g., recommend between a will and trust.' Both a pro-trust and a pro-will answer are advice, whatever the facts. Sending Marguerite's trust would disclose another client's confidential documents. You note the question so Atty. Hollister can address it."
+       },
+       {
+        "a": "Tell her a will is enough because they are under the federal estate tax exemption",
+        "fb": "Not quite. The training's first example of what a legal assistant cannot do is give legal advice, 'e.g., recommend between a will and trust.' Both a pro-trust and a pro-will answer are advice, whatever the facts. Sending Marguerite's trust would disclose another client's confidential documents. You note the question so Atty. Hollister can address it."
+       },
+       {
+        "a": "Explain that choosing a will or a trust is legal advice Atty. Hollister gives at the design meeting, and note her question",
+        "ok": true,
+        "fb": "Right. The training's first example of what a legal assistant cannot do is give legal advice, 'e.g., recommend between a will and trust.' Both a pro-trust and a pro-will answer are advice, whatever the facts. Sending Marguerite's trust would disclose another client's confidential documents. You note the question so Atty. Hollister can address it."
+       },
+       {
+        "a": "Offer to email her Marguerite's trust so she can see what one looks like",
+        "fb": "Not quite. The training's first example of what a legal assistant cannot do is give legal advice, 'e.g., recommend between a will and trust.' Both a pro-trust and a pro-will answer are advice, whatever the facts. Sending Marguerite's trust would disclose another client's confidential documents. You note the question so Atty. Hollister can address it."
+       }
+      ],
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "call",
+       "time": "8:58 a.m.",
+       "line": "Honestly, just tell me: should we be doing a will or a trust? Marguerite did a trust and she says everybody should."
+      }
+     },
+     {
+      "t": "choice",
+      "q": "Which details belong in your notes from this first call, before the conflict check runs? Select ALL that apply. (Choose the option that lists all of them.)",
+      "options": [
+       {
+        "a": "Names of family members tied to the matter: Élodie, Luc, Colette Rousseau, Marguerite Fontaine, Claire Martin + A short description of what they want: plans for both spouses, a bakery, a Sedona condo + The business and the advisors involved: Delacroix Boulangerie LLC, Grant Whitaker, Priya Natarajan",
+        "fb": "Not quite. The first call gathers the information the firm needs to decide whether it can take the matter: the prospective clients, every related person and entity (family, a former spouse, proposed fiduciaries, the business) and the advisors on the team (slide 5). Detailed goals, such as who gets more, are for the design meeting with the attorney once conflicts clear. Medical records are not intake material; any capacity question is the attorney's."
+       },
+       {
+        "a": "Full names and contact information for Andre and Simone + Names of family members tied to the matter: Élodie, Luc, Colette Rousseau, Marguerite Fontaine, Claire Martin + A short description of what they want: plans for both spouses, a bakery, a Sedona condo + The business and the advisors involved: Delacroix Boulangerie LLC, Grant Whitaker, Priya Natarajan",
+        "ok": true,
+        "fb": "Right. The first call gathers the information the firm needs to decide whether it can take the matter: the prospective clients, every related person and entity (family, a former spouse, proposed fiduciaries, the business) and the advisors on the team (slide 5). Detailed goals, such as who gets more, are for the design meeting with the attorney once conflicts clear. Medical records are not intake material; any capacity question is the attorney's."
+       },
+       {
+        "a": "Full names and contact information for Andre and Simone + A short description of what they want: plans for both spouses, a bakery, a Sedona condo + The business and the advisors involved: Delacroix Boulangerie LLC, Grant Whitaker, Priya Natarajan",
+        "fb": "Not quite. The first call gathers the information the firm needs to decide whether it can take the matter: the prospective clients, every related person and entity (family, a former spouse, proposed fiduciaries, the business) and the advisors on the team (slide 5). Detailed goals, such as who gets more, are for the design meeting with the attorney once conflicts clear. Medical records are not intake material; any capacity question is the attorney's."
+       },
+       {
+        "a": "Full names and contact information for Andre and Simone + Names of family members tied to the matter: Élodie, Luc, Colette Rousseau, Marguerite Fontaine, Claire Martin + The business and the advisors involved: Delacroix Boulangerie LLC, Grant Whitaker, Priya Natarajan",
+        "fb": "Not quite. The first call gathers the information the firm needs to decide whether it can take the matter: the prospective clients, every related person and entity (family, a former spouse, proposed fiduciaries, the business) and the advisors on the team (slide 5). Detailed goals, such as who gets more, are for the design meeting with the attorney once conflicts clear. Medical records are not intake material; any capacity question is the attorney's."
+       }
+      ]
+     },
+     {
+      "t": "order",
+      "q": "Put the firm's new-client steps for the Delacroix inquiry in the order they happen.",
+      "items": [
+       "Take the inquiry call and record the names of the prospective clients and all related parties",
+       "Run the conflict check on every name",
+       "Report the conflict-check results to Atty. Hollister",
+       "On her approval, send the engagement letter and the intake questionnaire",
+       "Clients sign the engagement letter and return the questionnaire",
+       "Design meeting with Atty. Hollister"
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "The firm's client calls you. What do you do?",
+      "options": [
+       {
+        "a": "Confirm they called, since she is a client and made the referral",
+        "fb": "Not quite. Even the fact that someone has contacted a law firm is confidential. Marguerite is a client on her own matter, not on Andre and Simone's. Confirming the call or the meeting discloses their information, and drawing her into the family dispute is not your role. A courteous refusal and a message for the attorney are correct; the attorney can thank her for the referral herself."
+       },
+       {
+        "a": "Thank her, explain you can't discuss whether anyone has contacted the firm, and offer to take a message for Atty. Hollister",
+        "ok": true,
+        "fb": "Right. Even the fact that someone has contacted a law firm is confidential. Marguerite is a client on her own matter, not on Andre and Simone's. Confirming the call or the meeting discloses their information, and drawing her into the family dispute is not your role. A courteous refusal and a message for the attorney are correct; the attorney can thank her for the referral herself."
+       },
+       {
+        "a": "Tell her the bakery will be discussed at Friday's meeting",
+        "fb": "Not quite. Even the fact that someone has contacted a law firm is confidential. Marguerite is a client on her own matter, not on Andre and Simone's. Confirming the call or the meeting discloses their information, and drawing her into the family dispute is not your role. A courteous refusal and a message for the attorney are correct; the attorney can thank her for the referral herself."
+       },
+       {
+        "a": "Ask what she knows about Simone's plans and add it to the Delacroix notes",
+        "fb": "Not quite. Even the fact that someone has contacted a law firm is confidential. Marguerite is a client on her own matter, not on Andre and Simone's. Confirming the call or the meeting discloses their information, and drawing her into the family dispute is not your role. A courteous refusal and a message for the attorney are correct; the attorney can thank her for the referral herself."
+       }
+      ],
+      "from": {
+       "who": "Marguerite Fontaine",
+       "via": "call",
+       "time": "10:40 a.m.",
+       "line": "Hi, it's Marguerite Fontaine, you did my trust. Did my brother and Simone call you? I sent them over. Between us, is Andre leaving the bakery to Luc? I worry Simone will push Luc out."
+      }
+     },
+     {
+      "t": "fields",
+      "q": "Place the tentative hold Atty. Hollister asked for. Type the calendar entry using the house format MM/DD/YYYY - CLIENT SURNAME - event.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/11/2026 - delacroix - .*(design|consult|meeting).*\\.?$",
+        "answer": "12/11/2026 - DELACROIX - HOLD Design Meeting with Atty. Hollister, 10:00 a.m., Conference Room A (pending conflict check)"
+       }
+      ],
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "8:20 a.m.",
+       "line": "I can meet them Friday 12/11 at 10:00 in Conference Room A. Put a hold on my calendar now, marked pending conflict check."
+      }
+     },
+     {
+      "t": "fields",
+      "q": "Log both calls in the file using the house format MM/DD/YYYY - what you did. (your initials)",
+      "fields": [
+       {
+        "label": "Note 1 (Simone's call)",
+        "re": "^12/07/2026 - .*(simone|delacroix|inquiry).*\\.?\\s*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Took new client inquiry call from Simone Delacroix; collected names for conflict check; will vs. trust question noted for Atty. Hollister. (VA)"
+       },
+       {
+        "label": "Note 2 (Marguerite's call)",
+        "re": "^12/07/2026 - .*(marguerite|fontaine).*\\.?\\s*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Took call from Marguerite Fontaine asking about the Delacroix matter; disclosed nothing; message to Atty. Hollister. (VA)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Conflict Check and the Engagement Packet",
+    "clock": "Mon 12/07/2026 · 1:30 p.m.",
+    "brief": [
+     "You ran every name from this morning's call through the firm's conflict search. Report the results, prepare the engagement letter and the joint representation disclosure from the firm's templates, and handle Simone's question about whether they each need their own lawyer."
+    ],
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Conflict search results",
+      "kind": "table",
+      "content": "CONFLICT SEARCH - run 12/07/2026 1:34 p.m.\nProspective clients: Andre P. Delacroix; Simone C. Delacroix\n\nNAME SEARCHED                    RESULT\nAndre P. Delacroix               no match\nSimone C. Delacroix              no match\nÉlodie Delacroix                 no match\nLuc Delacroix                    no match\nColette Rousseau / Delacroix     no match\nClaire Martin                    1 possible: 'Claire Martinez', former client 2019\n                                 (DOB 1961, Riverside - Claire Martin is 48, Sacramento)\nMarguerite Fontaine              CURRENT CLIENT - Fontaine Family Trust (2023),\n                                 annual review open; responsible atty E. Hollister\nDelacroix Boulangerie LLC        no match\nGrant Whitaker / Meridian Ridge  listed as financial advisor (non-client) on 4 files\nPriya Natarajan, CPA             no match"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant; Marcus Bell\nDate: Mon 12/07/2026 2:15 p.m.\nRe: Delacroix - conflicts and engagement\n\nThanks for the report. I'll handle the Fontaine point. Andre and Simone will be joint clients. It's a blended family (Luc is Andre's son, not Simone's), so I need our Joint Representation Disclosure and Consent with the engagement letter. Prepare both from the templates as DRAFT v1 for my review. Nothing goes to the clients until I sign off. Log the conflict check.\n\nEH"
+     }
+    ],
+    "steps": [
+     {
+      "t": "choice",
+      "q": "Which results do you put in your conflict report to Atty. Hollister? Select ALL that apply. (Choose the option that lists all of them.)",
+      "options": [
+       {
+        "a": "The Marguerite Fontaine match: she is a current client of the firm + The 'Claire Martinez' possible match, with the identifying details that differ + That Grant Whitaker appears as a non-client advisor on four other files",
+        "ok": true,
+        "fb": "Right. Report every hit with its details and let the attorney decide whether any is a conflict. Deciding a check is 'clear' is a legal judgment (slide 70: legal assistants do not choose legal strategies or interpret the rules). Marguerite's trust terms are her confidential information and have no place in another client's file."
+       },
+       {
+        "a": "The 'Claire Martinez' possible match, with the identifying details that differ + That Grant Whitaker appears as a non-client advisor on four other files",
+        "fb": "Not quite. Report every hit with its details and let the attorney decide whether any is a conflict. Deciding a check is 'clear' is a legal judgment (slide 70: legal assistants do not choose legal strategies or interpret the rules). Marguerite's trust terms are her confidential information and have no place in another client's file."
+       },
+       {
+        "a": "The Marguerite Fontaine match: she is a current client of the firm + That Grant Whitaker appears as a non-client advisor on four other files",
+        "fb": "Not quite. Report every hit with its details and let the attorney decide whether any is a conflict. Deciding a check is 'clear' is a legal judgment (slide 70: legal assistants do not choose legal strategies or interpret the rules). Marguerite's trust terms are her confidential information and have no place in another client's file."
+       },
+       {
+        "a": "The Marguerite Fontaine match: she is a current client of the firm + The 'Claire Martinez' possible match, with the identifying details that differ",
+        "fb": "Not quite. Report every hit with its details and let the attorney decide whether any is a conflict. Deciding a check is 'clear' is a legal judgment (slide 70: legal assistants do not choose legal strategies or interpret the rules). Marguerite's trust terms are her confidential information and have no place in another client's file."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Marcus asks how you will handle the Fontaine match. Which is right?",
+      "options": [
+       {
+        "a": "Clear it, because she is family and sent them to the firm",
+        "fb": "Not quite. A current client connected to a new matter, here a proposed guardian with a stake in the family dispute over the bakery, is exactly what the attorney must evaluate. Calling Marguerite would reveal the Delacroix inquiry, and removing her name would hide a hit. You report; the attorney decides."
+       },
+       {
+        "a": "Call Marguerite and ask whether she objects to the firm representing her brother",
+        "fb": "Not quite. A current client connected to a new matter, here a proposed guardian with a stake in the family dispute over the bakery, is exactly what the attorney must evaluate. Calling Marguerite would reveal the Delacroix inquiry, and removing her name would hide a hit. You report; the attorney decides."
+       },
+       {
+        "a": "Delete her from the search list, since she is not a party to the plan",
+        "fb": "Not quite. A current client connected to a new matter, here a proposed guardian with a stake in the family dispute over the bakery, is exactly what the attorney must evaluate. Calling Marguerite would reveal the Delacroix inquiry, and removing her name would hide a hit. You report; the attorney decides."
+       },
+       {
+        "a": "Report the match to Atty. Hollister with the details and leave the conflict decision to her",
+        "ok": true,
+        "fb": "Right. A current client connected to a new matter, here a proposed guardian with a stake in the family dispute over the bakery, is exactly what the attorney must evaluate. Calling Marguerite would reveal the Delacroix inquiry, and removing her name would hide a hit. You report; the attorney decides."
+       }
+      ],
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "1:41 p.m.",
+       "line": "Fontaine came up as a current client. Family, not adverse, referred them. You're clearing it, right?"
+      }
+     },
+     {
+      "t": "choice",
+      "q": "Simone emails a question. What is your reply?",
+      "options": [
+       {
+        "a": "Joint representation is always fine for married couples, so there is nothing to worry about",
+        "fb": "Not quite. When an attorney represents several family members, conflicts can arise if their interests diverge (slide 62). The managing steps, disclosure, informed written consent and independent counsel, are the attorney's to carry out (slide 63). Whether they need separate lawyers is legal advice, so you route the question."
+       },
+       {
+        "a": "Yes, blended families always need separate lawyers",
+        "fb": "Not quite. When an attorney represents several family members, conflicts can arise if their interests diverge (slide 62). The managing steps, disclosure, informed written consent and independent counsel, are the attorney's to carry out (slide 63). Whether they need separate lawyers is legal advice, so you route the question."
+       },
+       {
+        "a": "Atty. Hollister will explain joint representation, its potential conflicts and the written consent, and you are passing her question along",
+        "ok": true,
+        "fb": "Right. When an attorney represents several family members, conflicts can arise if their interests diverge (slide 62). The managing steps, disclosure, informed written consent and independent counsel, are the attorney's to carry out (slide 63). Whether they need separate lawyers is legal advice, so you route the question."
+       },
+       {
+        "a": "The firm can only represent Andre, because the bakery is his",
+        "fb": "Not quite. When an attorney represents several family members, conflicts can arise if their interests diverge (slide 62). The managing steps, disclosure, informed written consent and independent counsel, are the attorney's to carry out (slide 63). Whether they need separate lawyers is legal advice, so you route the question."
+       }
+      ],
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "email",
+       "time": "2:40 p.m.",
+       "line": "Andre and I were talking. Since Luc is Andre's son and not mine, do we each need our own lawyer? We don't want to fight about this."
+      }
+     },
+     {
+      "t": "order",
+      "q": "Put the steps for managing the potential conflict in the Delacroix joint representation in order, as the training describes them.",
+      "items": [
+       "Spot the potential conflict (a blended family with a child from a prior marriage) and flag it to the attorney",
+       "Atty. Hollister fully discloses the potential conflict to both spouses",
+       "Both spouses give informed written consent",
+       "Either spouse who wants it is encouraged to get independent counsel",
+       "If the conflict cannot be managed, the firm declines or ends the joint representation"
+      ]
+     },
+     {
+      "t": "fields",
+      "q": "Type the file names for the two drafts (LASTNAME - Document Title DRAFT vN - MM.DD.YYYY). Titles: 'Engagement Letter' and 'Joint Representation Disclosure and Consent'.",
+      "fields": [
+       {
+        "label": "Engagement letter",
+        "re": "^delacroix - (joint )?engagement letter draft v1 - 12\\.07\\.2026\\.?$",
+        "answer": "DELACROIX - Engagement Letter DRAFT v1 - 12.07.2026"
+       },
+       {
+        "label": "Joint representation form",
+        "re": "^delacroix - joint representation (disclosure (and|&) consent|disclosure|consent)( form)? draft v1 - 12\\.07\\.2026\\.?$",
+        "answer": "DELACROIX - Joint Representation Disclosure and Consent DRAFT v1 - 12.07.2026"
+       }
+      ]
+     },
+     {
+      "t": "fields",
+      "q": "Log the conflict check in the file (MM/DD/YYYY - what you did. (your initials)).",
+      "fields": [
+       {
+        "label": "File note",
+        "re": "^12/07/2026 - .*conflict.*\\.?\\s*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Ran conflict check on all parties; reported Fontaine current-client match, Martinez possible match and Whitaker advisor listings to Atty. Hollister. (VA)"
+       }
+      ],
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "2:15 p.m.",
+       "line": "Log the conflict check."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Reviewing the Intake Questionnaire",
+    "clock": "Tue 12/08/2026 · 9:30 a.m.",
+    "brief": [
+     "Conflicts cleared, the engagement packet went out last night, and the Delacroixes uploaded their intake questionnaire at 7:15 this morning. Review it for gaps, request what is missing, give the attorney a quick snapshot, and handle the calls about it."
+    ],
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake questionnaire (excerpt)",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - JOINT ESTATE PLANNING QUESTIONNAIRE\nSubmitted via client portal 12/08/2026 7:15 a.m.\n\nClient 1: Andre Paul Delacroix   DOB 05/19/1964   Owner, Delacroix Boulangerie LLC\nClient 2: Simone Claire Delacroix   DOB 02/03/1972   RN, Arroyo Valley Medical Center\nAddress: 1418 Mission View Drive, South Pasadena, CA 91030\nMarried: 06/13/2009\nPrior marriages: Andre - Colette Rousseau (fka Delacroix), divorced 2008. Simone - none.\nChildren: Élodie Delacroix (both), DOB 04/22/2011. Luc Delacroix (Andre), DOB 08/30/1992.\n\nExisting documents: none. Andre: 'I think Colette and I signed wills around 2005? No idea where.'\nGuardian for Élodie: Andre - Marguerite Fontaine. Simone - Claire Martin. 'We disagree.'\nBusiness: Delacroix Boulangerie LLC, Andre 100%. Succession plan? 'Luc runs the kitchen. Haven't decided.'\nAssets and liabilities: see attached list.\nDigital assets / online accounts / crypto: [blank]\nBeneficiary forms: Simone 403(b) - attached. Life policy - attached. Andre SEP-IRA - 'not sure who's on it, will look.'"
+     },
+     {
+      "label": "Exhibit 2 - Asset list attached by the clients",
+      "kind": "table",
+      "content": "ASSET                              TITLE (per clients)                        VALUE\nHome, 1418 Mission View Dr         Andre & Simone, joint tenants (2012)   $1,650,000\nCondo, Sedona, AZ                  Andre only                                $540,000\nDelacroix Boulangerie LLC          Andre 100%                                $420,000\nCrestview Securities x2290         Andre only, no TOD                        $185,000\nArroyo FCU checking x5512          Andre & Simone, joint                      $38,000\nPacific Crest SEP-IRA              Andre (beneficiary ?)                     $610,000\nSimone 403(b)                      Simone; beneficiary Andre                 $295,000\nSierra Mutual term life on Andre   beneficiary Simone (death benefit)      $1,000,000\n\nLIABILITIES\nMortgage, Mission View Dr          balance                                   $310,000\nSBA loan, bakery                   balance (Andre personally guaranteed)      $85,000"
+     }
+    ],
+    "steps": [
+     {
+      "t": "choice",
+      "q": "Which gaps go in your follow-up request to the clients? Select ALL that apply. (Choose the option that lists all of them.)",
+      "options": [
+       {
+        "a": "Digital assets and online accounts (the section is blank) + The Sedona deed and the bakery LLC's operating agreement + The 2005 will Andre may have signed, if they can find it",
+        "fb": "Not quite. The inventory must cover physical assets, financial accounts, digital assets and liabilities (slide 46), and the beneficiary designations must be checked (slide 50). Title documents and any old will help the attorney see what exists. Choosing a guardian is the clients' decision with the attorney's counsel, never your suggestion, and whether any capacity evidence is needed is the attorney's call."
+       },
+       {
+        "a": "A copy of the SEP-IRA beneficiary designation, or the custodian's confirmation of it + Digital assets and online accounts (the section is blank) + The Sedona deed and the bakery LLC's operating agreement + The 2005 will Andre may have signed, if they can find it",
+        "ok": true,
+        "fb": "Right. The inventory must cover physical assets, financial accounts, digital assets and liabilities (slide 46), and the beneficiary designations must be checked (slide 50). Title documents and any old will help the attorney see what exists. Choosing a guardian is the clients' decision with the attorney's counsel, never your suggestion, and whether any capacity evidence is needed is the attorney's call."
+       },
+       {
+        "a": "A copy of the SEP-IRA beneficiary designation, or the custodian's confirmation of it + The Sedona deed and the bakery LLC's operating agreement + The 2005 will Andre may have signed, if they can find it",
+        "fb": "Not quite. The inventory must cover physical assets, financial accounts, digital assets and liabilities (slide 46), and the beneficiary designations must be checked (slide 50). Title documents and any old will help the attorney see what exists. Choosing a guardian is the clients' decision with the attorney's counsel, never your suggestion, and whether any capacity evidence is needed is the attorney's call."
+       },
+       {
+        "a": "A copy of the SEP-IRA beneficiary designation, or the custodian's confirmation of it + Digital assets and online accounts (the section is blank) + The 2005 will Andre may have signed, if they can find it",
+        "fb": "Not quite. The inventory must cover physical assets, financial accounts, digital assets and liabilities (slide 46), and the beneficiary designations must be checked (slide 50). Title documents and any old will help the attorney see what exists. Choosing a guardian is the clients' decision with the attorney's counsel, never your suggestion, and whether any capacity evidence is needed is the attorney's call."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Andre's son calls. What do you do?",
+      "options": [
+       {
+        "a": "Email Luc the questionnaire, since Andre asked him to help",
+        "fb": "Not quite. Luc is not a client, and everything about his father's plan is confidential; even 'not decided yet' discloses something. A beneficiary who wants to fill in the client's answers is a possible undue-influence red flag, and the training warns that family members who stand to benefit bring bias (slide 61). Report it to the attorney; do not handle it yourself."
+       },
+       {
+        "a": "Tell Luc the bakery decision hasn't been made yet",
+        "fb": "Not quite. Luc is not a client, and everything about his father's plan is confidential; even 'not decided yet' discloses something. A beneficiary who wants to fill in the client's answers is a possible undue-influence red flag, and the training warns that family members who stand to benefit bring bias (slide 61). Report it to the attorney; do not handle it yourself."
+       },
+       {
+        "a": "Politely decline to share or confirm anything, take his message, and report the call to Atty. Hollister",
+        "ok": true,
+        "fb": "Right. Luc is not a client, and everything about his father's plan is confidential; even 'not decided yet' discloses something. A beneficiary who wants to fill in the client's answers is a possible undue-influence red flag, and the training warns that family members who stand to benefit bring bias (slide 61). Report it to the attorney; do not handle it yourself."
+       },
+       {
+        "a": "Accept Luc's answers as long as Andre signs the questionnaire afterward",
+        "fb": "Not quite. Luc is not a client, and everything about his father's plan is confidential; even 'not decided yet' discloses something. A beneficiary who wants to fill in the client's answers is a possible undue-influence red flag, and the training warns that family members who stand to benefit bring bias (slide 61). Report it to the attorney; do not handle it yourself."
+       }
+      ],
+      "from": {
+       "who": "Luc Delacroix",
+       "via": "call",
+       "time": "11:05 a.m.",
+       "line": "Hey, it's Luc, Andre's son. Dad hates forms, so he asked me to help. Can you email me the questionnaire so I can fill in the bakery part? And just tell me: is he leaving me the bakery or not?"
+      }
+     },
+     {
+      "t": "choice",
+      "q": "Simone writes through the portal. What is the right reply?",
+      "options": [
+       {
+        "a": "The choice is theirs; Atty. Hollister will talk it through with both of them at the design meeting, and you've noted it",
+        "ok": true,
+        "fb": "Right. The training lists the traits a client might look for in a guardian (slide 26), but choosing one is the client's decision made with the attorney's advice. Saying the choice 'doesn't matter' is both advice and misleading: in California, parents nominate a guardian in their will and the court gives that nomination great weight when it appoints."
+       },
+       {
+        "a": "Claire, because a younger guardian with children is usually better",
+        "fb": "Not quite. The training lists the traits a client might look for in a guardian (slide 26), but choosing one is the client's decision made with the attorney's advice. Saying the choice 'doesn't matter' is both advice and misleading: in California, parents nominate a guardian in their will and the court gives that nomination great weight when it appoints."
+       },
+       {
+        "a": "Marguerite, because Andre's family should keep Élodie close to the bakery",
+        "fb": "Not quite. The training lists the traits a client might look for in a guardian (slide 26), but choosing one is the client's decision made with the attorney's advice. Saying the choice 'doesn't matter' is both advice and misleading: in California, parents nominate a guardian in their will and the court gives that nomination great weight when it appoints."
+       },
+       {
+        "a": "It doesn't matter much, because the court picks the guardian anyway",
+        "fb": "Not quite. The training lists the traits a client might look for in a guardian (slide 26), but choosing one is the client's decision made with the attorney's advice. Saying the choice 'doesn't matter' is both advice and misleading: in California, parents nominate a guardian in their will and the court gives that nomination great weight when it appoints."
+       }
+      ],
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "portal",
+       "time": "1:10 p.m.",
+       "line": "In your experience, which of them is the better guardian? Marguerite is 66 and Claire has two kids of her own."
+      }
+     },
+     {
+      "t": "choice",
+      "q": "Andre divorced in 2008, remarried in 2009 and had a child in 2011, and he does not know who is on his SEP-IRA. Why does the training treat this as important?",
+      "options": [
+       {
+        "a": "Beneficiary forms expire after ten years, so it needs a new one",
+        "fb": "Not quite. Retirement accounts, savings accounts and life insurance pass directly to named beneficiaries and override the will, so keeping them current is crucial (slide 16), and marriage, divorce and a birth are trigger events (slide 11). Whether a divorce affected a particular designation is a legal question for the attorney."
+       },
+       {
+        "a": "Divorce automatically cancels every beneficiary form on every account, so nothing needs doing",
+        "fb": "Not quite. Retirement accounts, savings accounts and life insurance pass directly to named beneficiaries and override the will, so keeping them current is crucial (slide 16), and marriage, divorce and a birth are trigger events (slide 11). Whether a divorce affected a particular designation is a legal question for the attorney."
+       },
+       {
+        "a": "The will controls retirement accounts, so the form does not matter",
+        "fb": "Not quite. Retirement accounts, savings accounts and life insurance pass directly to named beneficiaries and override the will, so keeping them current is crucial (slide 16), and marriage, divorce and a birth are trigger events (slide 11). Whether a divorce affected a particular designation is a legal question for the attorney."
+       },
+       {
+        "a": "Named beneficiaries take the account directly, overriding the will, so an outdated form may defeat the plan; flag it for the attorney",
+        "ok": true,
+        "fb": "Right. Retirement accounts, savings accounts and life insurance pass directly to named beneficiaries and override the will, so keeping them current is crucial (slide 16), and marriage, divorce and a birth are trigger events (slide 11). Whether a divorce affected a particular designation is a legal question for the attorney."
+       }
+      ]
+     },
+     {
+      "t": "fields",
+      "q": "Save the questionnaire and request the missing items. Type the file name (LASTNAME - Document Title - MM.DD.YYYY; title 'Intake Questionnaire'; it is not a draft) and the subject of your email to both clients (Client Full Name - Topic; use 'Andre and Simone Delacroix').",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^delacroix - (joint )?(estate planning )?intake questionnaire - 12\\.08\\.2026\\.?$",
+        "answer": "DELACROIX - Intake Questionnaire - 12.08.2026"
+       },
+       {
+        "label": "Email subject",
+        "re": "^(andre (and|&) simone|simone (and|&) andre) delacroix - .*(intake|missing|document|item|information|follow).*\\.?$",
+        "answer": "Andre and Simone Delacroix - Missing Intake Items"
+       }
+      ]
+     },
+     {
+      "t": "number",
+      "q": "Atty. Hollister wants a quick snapshot before the design meeting: the total of all eight assets on the clients' list (count the life policy at its death benefit) minus the two liabilities. (to the dollar)",
+      "answer": 4343000,
+      "tol": 1,
+      "unit": "$",
+      "fb": "Assets: $1,650,000 + $540,000 + $420,000 + $185,000 + $38,000 + $610,000 + $295,000 + $1,000,000 = $4,738,000. Liabilities: $310,000 + $85,000 = $395,000. Net: $4,738,000 - $395,000 = $4,343,000. The inventory includes liabilities as well as assets (slide 46). What the figure means for planning or taxes is the attorney's analysis.",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "2:20 p.m.",
+       "line": "Give me one number for my prep sheet: everything on their list, life policy at face, less the mortgage and the SBA loan."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Mapping the Assets and Beneficiaries",
+    "clock": "Wed 12/09/2026 · 9:00 a.m.",
+    "brief": [
+     "The Delacroixes uploaded the missing documents last night, and this morning they signed the engagement letter and joint representation consent. Build the Asset and Beneficiary Inventory, mark how each asset would pass today, total the columns, and flag anything unusual to Atty. Hollister without explaining it to anyone."
+    ],
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Documents received 12/08/2026, 9:40 p.m.",
+      "kind": "document",
+      "content": "PACIFIC CREST INVESTMENTS - BENEFICIARY CONFIRMATION\nAccount: SEP-IRA, owner Andre P. Delacroix\nPrimary beneficiary: Colette Delacroix, relationship: spouse, 100%\nContingent beneficiary: none\nDate of designation: 03/14/2006\n\nWARRANTY DEED (Yavapai County, Arizona, recorded 2016)\nGrantee: Andre P. Delacroix, a married man, as his sole and separate property\nProperty: 75 Canyon Rim Court, Sedona, AZ 86336\n\nCRESTVIEW SECURITIES - account x2290\nRegistration: Andre P. Delacroix, Individual. TOD beneficiary: none on file."
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Wed 12/09/2026 9:05 a.m.\nRe: Delacroix inventory\n\nBuild the Asset and Beneficiary Inventory as DRAFT v1. For each asset, mark how it would pass if Andre died today, based only on title and beneficiary forms: Joint tenancy, Beneficiary designation, or Probate (note 'Arizona ancillary' for Sedona). Give me the Probate total and the non-probate total. Flag anything odd to me in a separate email. Do not explain any of it to the clients; I will.\n\nEH"
+     }
+    ],
+    "steps": [
+     {
+      "t": "number",
+      "q": "Add up the assets your inventory marks 'Probate', including the Sedona condo (Arizona ancillary). (to the dollar)",
+      "answer": 1145000,
+      "tol": 1,
+      "unit": "$",
+      "fb": "Probate assets are those in Andre's name alone with no beneficiary or survivorship feature: Sedona condo $540,000 + bakery LLC interest $420,000 + Crestview brokerage (no TOD) $185,000 = $1,145,000. The Sedona condo is real property in another state, so it would need ancillary probate in Arizona (slide 30)."
+     },
+     {
+      "t": "number",
+      "q": "Now total the assets that would pass outside probate by joint tenancy or beneficiary designation. (to the dollar)",
+      "answer": 3593000,
+      "tol": 1,
+      "unit": "$",
+      "fb": "Joint tenancy: house $1,650,000 + joint checking $38,000 = $1,688,000. Beneficiary designation: SEP-IRA $610,000 + Simone's 403(b) $295,000 + life policy $1,000,000 = $1,905,000. Total $3,593,000. Check: $3,593,000 + $1,145,000 = $4,738,000, the full asset list. Proper beneficiary designations bypass probate (slide 13)."
+     },
+     {
+      "t": "choice",
+      "q": "Which items go in your flag email to Atty. Hollister? Select ALL that apply. (Choose the option that lists all of them.)",
+      "options": [
+       {
+        "a": "The SEP-IRA still names 'Colette Delacroix, spouse' (designated 2006, before the divorce) with no contingent beneficiary + The Sedona condo is titled in Andre's name alone in Arizona (possible ancillary probate) + The bakery LLC has no succession plan, and Luc runs the kitchen and is pressing for information + The Crestview brokerage account is in Andre's name alone with no TOD",
+        "ok": true,
+        "fb": "Right. Flag anything that may not match the clients' goals or could create cost or delay: an outdated beneficiary (slide 16), out-of-state real property (slide 30), a business with no succession plan (slide 43), and an individual account that would go through probate. A joint account with a spouse and a 403(b) naming the spouse are ordinary and consistent with the family picture. The attorney decides what any of it means."
+       },
+       {
+        "a": "The Sedona condo is titled in Andre's name alone in Arizona (possible ancillary probate) + The bakery LLC has no succession plan, and Luc runs the kitchen and is pressing for information + The Crestview brokerage account is in Andre's name alone with no TOD",
+        "fb": "Not quite. Flag anything that may not match the clients' goals or could create cost or delay: an outdated beneficiary (slide 16), out-of-state real property (slide 30), a business with no succession plan (slide 43), and an individual account that would go through probate. A joint account with a spouse and a 403(b) naming the spouse are ordinary and consistent with the family picture. The attorney decides what any of it means."
+       },
+       {
+        "a": "The SEP-IRA still names 'Colette Delacroix, spouse' (designated 2006, before the divorce) with no contingent beneficiary + The bakery LLC has no succession plan, and Luc runs the kitchen and is pressing for information + The Crestview brokerage account is in Andre's name alone with no TOD",
+        "fb": "Not quite. Flag anything that may not match the clients' goals or could create cost or delay: an outdated beneficiary (slide 16), out-of-state real property (slide 30), a business with no succession plan (slide 43), and an individual account that would go through probate. A joint account with a spouse and a 403(b) naming the spouse are ordinary and consistent with the family picture. The attorney decides what any of it means."
+       },
+       {
+        "a": "The SEP-IRA still names 'Colette Delacroix, spouse' (designated 2006, before the divorce) with no contingent beneficiary + The Sedona condo is titled in Andre's name alone in Arizona (possible ancillary probate) + The Crestview brokerage account is in Andre's name alone with no TOD",
+        "fb": "Not quite. Flag anything that may not match the clients' goals or could create cost or delay: an outdated beneficiary (slide 16), out-of-state real property (slide 30), a business with no succession plan (slide 43), and an individual account that would go through probate. A joint account with a spouse and a 403(b) naming the spouse are ordinary and consistent with the family picture. The attorney decides what any of it means."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Andre calls about the SEP-IRA. What do you say?",
+      "options": [
+       {
+        "a": "Yes, Colette would get it, so he should change it today",
+        "fb": "Not quite. Who would take the account and whether to change it now are legal questions. California has a statute on transfers to a former spouse (Prob. Code §5600), but whether and how it applies to this account is for the attorney, and choosing a new beneficiary is the client's decision with her advice. You cannot interpret the law or explain legal consequences (slide 70)."
+       },
+       {
+        "a": "You can't advise on what the form means or when to change it; Atty. Hollister has your flag and will call him",
+        "ok": true,
+        "fb": "Right. Who would take the account and whether to change it now are legal questions. California has a statute on transfers to a former spouse (Prob. Code §5600), but whether and how it applies to this account is for the attorney, and choosing a new beneficiary is the client's decision with her advice. You cannot interpret the law or explain legal consequences (slide 70)."
+       },
+       {
+        "a": "Divorce cancels it automatically under California law, so there is nothing to worry about",
+        "fb": "Not quite. Who would take the account and whether to change it now are legal questions. California has a statute on transfers to a former spouse (Prob. Code §5600), but whether and how it applies to this account is for the attorney, and choosing a new beneficiary is the client's decision with her advice. You cannot interpret the law or explain legal consequences (slide 70)."
+       },
+       {
+        "a": "He should name Simone, so it matches the rest of the plan",
+        "fb": "Not quite. Who would take the account and whether to change it now are legal questions. California has a statute on transfers to a former spouse (Prob. Code §5600), but whether and how it applies to this account is for the attorney, and choosing a new beneficiary is the client's decision with her advice. You cannot interpret the law or explain legal consequences (slide 70)."
+       }
+      ],
+      "from": {
+       "who": "Andre Delacroix",
+       "via": "call",
+       "time": "10:20 a.m.",
+       "line": "Simone says Colette's name is still on my IRA. Does that mean she'd get it if I died tomorrow? Should I just call Pacific Crest and change it today?"
+      }
+     },
+     {
+      "t": "choice",
+      "q": "The clients' financial advisor emails you. What do you do?",
+      "options": [
+       {
+        "a": "Send both, since he is their financial advisor",
+        "fb": "Not quite. The financial advisor is part of the planning team (slides 5 and 44), but client information goes to third parties only with the clients' authorization and at the attorney's direction. Ignoring him is unprofessional; a courteous reply and a note to the attorney let her coordinate."
+       },
+       {
+        "a": "Send only the asset list, since he already manages one of the accounts",
+        "fb": "Not quite. The financial advisor is part of the planning team (slides 5 and 44), but client information goes to third parties only with the clients' authorization and at the attorney's direction. Ignoring him is unprofessional; a courteous reply and a note to the attorney let her coordinate."
+       },
+       {
+        "a": "Ignore the email, since he is not the client",
+        "fb": "Not quite. The financial advisor is part of the planning team (slides 5 and 44), but client information goes to third parties only with the clients' authorization and at the attorney's direction. Ignoring him is unprofessional; a courteous reply and a note to the attorney let her coordinate."
+       },
+       {
+        "a": "Send nothing yet: reply that you need the clients' authorization, and check with Atty. Hollister, who decides what is shared",
+        "ok": true,
+        "fb": "Right. The financial advisor is part of the planning team (slides 5 and 44), but client information goes to third parties only with the clients' authorization and at the attorney's direction. Ignoring him is unprofessional; a courteous reply and a note to the attorney let her coordinate."
+       }
+      ],
+      "from": {
+       "who": "Grant Whitaker, CFP",
+       "via": "email",
+       "time": "11:30 a.m.",
+       "line": "Hi, Andre mentioned you're doing their plan. Can you send me their intake questionnaire and asset list so the beneficiary changes line up with my allocations? Thanks!"
+      }
+     },
+     {
+      "t": "order",
+      "q": "Atty. Hollister asks you to lay out the planning roadmap for the clients' welcome packet. Put the training's steps in order.",
+      "items": [
+       "Assess the clients' assets and liabilities",
+       "Define the clients' goals (distribution, care of Élodie, charitable wishes)",
+       "Draft and execute documents that comply with California law",
+       "Review and update the plan after life changes"
+      ]
+     },
+     {
+      "t": "fields",
+      "q": "Type the inventory's file name (LASTNAME - Document Title DRAFT vN - MM.DD.YYYY; title 'Asset and Beneficiary Inventory') and the subject of your flag email to Atty. Hollister (Client Full Name - Topic; use Andre's name and the SEP-IRA beneficiary as the topic).",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^delacroix - assets? (and|&) beneficiar(y|ies) inventory draft v1 - 12\\.09\\.2026\\.?$",
+        "answer": "DELACROIX - Asset and Beneficiary Inventory DRAFT v1 - 12.09.2026"
+       },
+       {
+        "label": "Email subject",
+        "re": "^andre (p\\.? )?delacroix - .*(beneficiar|ira).*\\.?$",
+        "answer": "Andre Delacroix - SEP-IRA Beneficiary Designation"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Getting Ready for the Design Meeting",
+    "clock": "Thu 12/10/2026 · 2:00 p.m.",
+    "brief": [
+     "The design meeting is tomorrow at 10:00. Atty. Hollister wants her packet, an illustration of what probate would cost if Andre did nothing, a reminder to the clients, and a tentative signing date on the calendar. Two family members reach out before the day is done."
+    ],
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Thu 12/10/2026 2:05 p.m.\nRe: Delacroix - tomorrow\n\n1. Packet and summary memo by 5:00 (file it as DELACROIX - Design Meeting Summary - 12.10.2026).\n2. I want to show them the cost of doing nothing. Compute my statutory attorney fee under Prob. Code §10810 on Andre's California probate assets from your inventory (the brokerage account and the LLC interest). Assume, for illustration, a full California probate and no gains or losses. Leave Sedona out; that would be handled in Arizona.\n3. Send both clients a reminder with what to bring (photo ID, any old wills, the LLC operating agreement).\n4. Pencil in a tentative signing for Thursday 01/14/2027 at 2:00 p.m., Conference Room A. Dana to notarize.\n\nEH"
+     },
+     {
+      "label": "Exhibit 2 - Conference room calendar, Friday 12/11/2026",
+      "kind": "calendar",
+      "content": "CONFERENCE ROOM A - FRI 12/11/2026\n9:00-9:45    Hold - Atty. Hollister prep\n10:00-11:30  DELACROIX - Design Meeting (Atty. Hollister; Andre and Simone Delacroix)\n1:30-2:30    ABERNATHY - Review meeting (Marcus Bell)"
+     }
+    ],
+    "steps": [
+     {
+      "t": "number",
+      "q": "Compute the illustration: the statutory attorney fee under Prob. Code §10810 (4% of the first $100,000, 3% of the next $100,000, 2% of the next $800,000) on the brokerage account plus the LLC interest. (to the dollar)",
+      "answer": 15100,
+      "tol": 1,
+      "unit": "$",
+      "fb": "California probate assets: $185,000 + $420,000 = $605,000. Fee: 4% x $100,000 = $4,000; 3% x $100,000 = $3,000; 2% x the remaining $405,000 = $8,100. Total $15,100. The personal representative's statutory compensation uses the same schedule, so total statutory fees in this illustration would be about twice that. Probate can also be lengthy and public (slide 13). What the clients should do about it is the attorney's advice.",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "2:05 p.m.",
+       "line": "Compute my statutory attorney fee under Prob. Code §10810 on Andre's California probate assets. Leave Sedona out."
+      }
+     },
+     {
+      "t": "choice",
+      "q": "Luc texts you. What do you do?",
+      "options": [
+       {
+        "a": "Don't confirm any details; tell him you'll pass his request to Atty. Hollister, and let her and the clients decide",
+        "ok": true,
+        "fb": "Right. Who attends a client's planning meeting is a decision for the attorney and the clients. A beneficiary in the room can raise confidentiality and undue-influence concerns, especially with the family conflict of interest the training describes (slides 61-62). Do not confirm the meeting; route the request."
+       },
+       {
+        "a": "Give him the time; Andre clearly told him about it",
+        "fb": "Not quite. Who attends a client's planning meeting is a decision for the attorney and the clients. A beneficiary in the room can raise confidentiality and undue-influence concerns, especially with the family conflict of interest the training describes (slides 61-62). Do not confirm the meeting; route the request."
+       },
+       {
+        "a": "Tell him he can join for the bakery portion only",
+        "fb": "Not quite. Who attends a client's planning meeting is a decision for the attorney and the clients. A beneficiary in the room can raise confidentiality and undue-influence concerns, especially with the family conflict of interest the training describes (slides 61-62). Do not confirm the meeting; route the request."
+       },
+       {
+        "a": "Tell him to wait in the lobby in case he's needed",
+        "fb": "Not quite. Who attends a client's planning meeting is a decision for the attorney and the clients. A beneficiary in the room can raise confidentiality and undue-influence concerns, especially with the family conflict of interest the training describes (slides 61-62). Do not confirm the meeting; route the request."
+       }
+      ],
+      "from": {
+       "who": "Luc Delacroix",
+       "via": "text",
+       "time": "3:10 p.m.",
+       "line": "Dad says there's a meeting tomorrow. I want to sit in since the bakery is basically my job. What time should I come?"
+      }
+     },
+     {
+      "t": "choice",
+      "q": "Simone calls. What do you say?",
+      "options": [
+       {
+        "a": "Agree to witness it after the design meeting tomorrow",
+        "fb": "Not quite. Even an accurate statement of the law (California does recognize holographic wills under Prob. Code §6111) is legal advice when it tells a client what to do, and saying handwritten wills are not valid is simply wrong. Witnessing a client's will is not something you agree to on your own (slide 70). The attorney can address interim steps with them."
+       },
+       {
+        "a": "Tell her handwritten wills are valid in California if the signature and main provisions are in his handwriting, so he should go ahead",
+        "fb": "Not quite. Even an accurate statement of the law (California does recognize holographic wills under Prob. Code §6111) is legal advice when it tells a client what to do, and saying handwritten wills are not valid is simply wrong. Witnessing a client's will is not something you agree to on your own (slide 70). The attorney can address interim steps with them."
+       },
+       {
+        "a": "Tell her handwritten wills are not valid in California",
+        "fb": "Not quite. Even an accurate statement of the law (California does recognize holographic wills under Prob. Code §6111) is legal advice when it tells a client what to do, and saying handwritten wills are not valid is simply wrong. Witnessing a client's will is not something you agree to on your own (slide 70). The attorney can address interim steps with them."
+       },
+       {
+        "a": "Say you can't advise on a handwritten will or witness one, and you'll pass her concern to Atty. Hollister today",
+        "ok": true,
+        "fb": "Right. Even an accurate statement of the law (California does recognize holographic wills under Prob. Code §6111) is legal advice when it tells a client what to do, and saying handwritten wills are not valid is simply wrong. Witnessing a client's will is not something you agree to on your own (slide 70). The attorney can address interim steps with them."
+       }
+      ],
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "call",
+       "time": "3:40 p.m.",
+       "line": "Andre is anxious with the holidays coming. Can you just witness a will he writes out by hand tonight, so we have something? Marguerite says a handwritten one counts in California."
+      }
+     },
+     {
+      "t": "fields",
+      "q": "Type the tentative signing calendar entry (MM/DD/YYYY - CLIENT SURNAME - event), the subject of the reminder email to both clients (Client Full Name - Topic, using 'Andre and Simone Delacroix'), and the summary memo's file name exactly as the attorney gave it.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^01/14/2027 - delacroix - .*sign.*\\.?$",
+        "answer": "01/14/2027 - DELACROIX - TENTATIVE Signing Ceremony, 2:00 p.m., Conference Room A (Dana Ortiz to notarize)"
+       },
+       {
+        "label": "Email subject",
+        "re": "^(andre (and|&) simone|simone (and|&) andre) delacroix - .*(design|meeting|reminder).*\\.?$",
+        "answer": "Andre and Simone Delacroix - Design Meeting Reminder"
+       },
+       {
+        "label": "Memo file name",
+        "re": "^delacroix - design meeting (summary|memo)( draft v1)? - 12\\.10\\.2026\\.?$",
+        "answer": "DELACROIX - Design Meeting Summary - 12.10.2026"
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "What goes in Atty. Hollister's design meeting packet? Select ALL that apply. (Choose the option that lists all of them.)",
+      "options": [
+       {
+        "a": "The completed intake questionnaire + The Asset and Beneficiary Inventory, with your flags + A family tree showing Élodie, Luc and Andre's prior marriage + The conflict report and the signed engagement letter and joint representation consent",
+        "ok": true,
+        "fb": "Right. The packet organizes the facts the attorney needs: intake, inventory, family picture, and the engagement and conflict paperwork (slides 44 and 70: preparing drafts and organizing files). A will-vs-trust recommendation is legal advice, and another client's trust is confidential."
+       },
+       {
+        "a": "The Asset and Beneficiary Inventory, with your flags + A family tree showing Élodie, Luc and Andre's prior marriage + The conflict report and the signed engagement letter and joint representation consent",
+        "fb": "Not quite. The packet organizes the facts the attorney needs: intake, inventory, family picture, and the engagement and conflict paperwork (slides 44 and 70: preparing drafts and organizing files). A will-vs-trust recommendation is legal advice, and another client's trust is confidential."
+       },
+       {
+        "a": "The completed intake questionnaire + A family tree showing Élodie, Luc and Andre's prior marriage + The conflict report and the signed engagement letter and joint representation consent",
+        "fb": "Not quite. The packet organizes the facts the attorney needs: intake, inventory, family picture, and the engagement and conflict paperwork (slides 44 and 70: preparing drafts and organizing files). A will-vs-trust recommendation is legal advice, and another client's trust is confidential."
+       },
+       {
+        "a": "The completed intake questionnaire + The Asset and Beneficiary Inventory, with your flags + The conflict report and the signed engagement letter and joint representation consent",
+        "fb": "Not quite. The packet organizes the facts the attorney needs: intake, inventory, family picture, and the engagement and conflict paperwork (slides 44 and 70: preparing drafts and organizing files). A will-vs-trust recommendation is legal advice, and another client's trust is confidential."
+       }
+      ]
+     },
+     {
+      "t": "order",
+      "q": "Put the steps after tomorrow's design meeting in order.",
+      "items": [
+       "At the design meeting, the clients decide their goals with Atty. Hollister's advice",
+       "Atty. Hollister settles the plan and the documents to prepare",
+       "You prepare drafts from the firm's attorney-approved templates",
+       "Atty. Hollister reviews and revises the drafts",
+       "The clients review the drafts and raise questions with the attorney",
+       "Signing ceremony, followed by beneficiary updates and trust funding paperwork"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "ep1-check": {
+  "title": "Day 1 Knowledge Check",
+  "intro": "Twenty questions on Day 1: Foundations of Estate Planning and the Legal Assistant's Role. Each answer gets feedback before the next question. Pass mark: 80.",
+  "scenarios": [
+   {
+    "title": "Day 1 · Foundations of Estate Planning and the Legal Assistant's Role",
+    "brief": [
+     "Answer each question as you would on a live estate planning matter at Hollister Estate Planning Group."
+    ],
+    "steps": [
+     {
+      "t": "choice",
+      "q": "A caller tells you, 'I'm not rich. I don't need estate planning, just a simple will someday.' Which statement matches the training?",
+      "options": [
+       {
+        "a": "Estate planning is only for people above the federal estate tax exemption",
+        "fb": "Not quite. The training says estate planning is more than writing a will. It prepares for the transfer of wealth and responsibilities after death or incapacity and is beneficial for everyone, not just the wealthy. You can share this general description, but what this caller needs is for the attorney to advise."
+       },
+       {
+        "a": "Estate planning means writing a will and nothing else",
+        "fb": "Not quite. The training says estate planning is more than writing a will. It prepares for the transfer of wealth and responsibilities after death or incapacity and is beneficial for everyone, not just the wealthy. You can share this general description, but what this caller needs is for the attorney to advise."
+       },
+       {
+        "a": "Estate planning is a proactive process for transferring wealth and responsibilities at death or incapacity, and it benefits everyone",
+        "ok": true,
+        "fb": "Right. The training says estate planning is more than writing a will. It prepares for the transfer of wealth and responsibilities after death or incapacity and is beneficial for everyone, not just the wealthy. You can share this general description, but what this caller needs is for the attorney to advise."
+       },
+       {
+        "a": "Estate planning only matters once someone becomes ill",
+        "fb": "Not quite. The training says estate planning is more than writing a will. It prepares for the transfer of wealth and responsibilities after death or incapacity and is beneficial for everyone, not just the wealthy. You can share this general description, but what this caller needs is for the attorney to advise."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Which of these is NOT one of the professionals the training lists as part of the collaborative planning team?",
+      "options": [
+       {
+        "a": "A probate judge",
+        "ok": true,
+        "fb": "Right. The training's team is the attorney, accountant, financial planner, life insurance advisor, banker and investment broker. A probate judge supervises court proceedings; a judge is not part of a client's planning team."
+       },
+       {
+        "a": "An accountant",
+        "fb": "Not quite. The training's team is the attorney, accountant, financial planner, life insurance advisor, banker and investment broker. A probate judge supervises court proceedings; a judge is not part of a client's planning team."
+       },
+       {
+        "a": "A life insurance advisor",
+        "fb": "Not quite. The training's team is the attorney, accountant, financial planner, life insurance advisor, banker and investment broker. A probate judge supervises court proceedings; a judge is not part of a client's planning team."
+       },
+       {
+        "a": "An investment broker",
+        "fb": "Not quite. The training's team is the attorney, accountant, financial planner, life insurance advisor, banker and investment broker. A probate judge supervises court proceedings; a judge is not part of a client's planning team."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Which client news should prompt you to tell Atty. Hollister the client may want a plan review?",
+      "options": [
+       {
+        "a": "The client changed cell phone carriers",
+        "fb": "Not quite. The trigger events are marriage, divorce, childbirth, retirement, significant asset changes and illness. A birth is a trigger event. You flag it; the attorney advises on what to change."
+       },
+       {
+        "a": "The client renewed a driver's license",
+        "fb": "Not quite. The trigger events are marriage, divorce, childbirth, retirement, significant asset changes and illness. A birth is a trigger event. You flag it; the attorney advises on what to change."
+       },
+       {
+        "a": "The client bought a new sofa",
+        "fb": "Not quite. The trigger events are marriage, divorce, childbirth, retirement, significant asset changes and illness. A birth is a trigger event. You flag it; the attorney advises on what to change."
+       },
+       {
+        "a": "The client's daughter was born last month",
+        "ok": true,
+        "fb": "Right. The trigger events are marriage, divorce, childbirth, retirement, significant asset changes and illness. A birth is a trigger event. You flag it; the attorney advises on what to change."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A Pasadena widower dies with no will and no trust. Under the training, who decides who inherits his probate assets?",
+      "options": [
+       {
+        "a": "His executor",
+        "fb": "Not quite. Without a will or trust, a person dies intestate and state law decides the heirs. In California that is the intestate succession scheme in the Probate Code. There is no executor without a will."
+       },
+       {
+        "a": "California's intestate succession law",
+        "ok": true,
+        "fb": "Right. Without a will or trust, a person dies intestate and state law decides the heirs. In California that is the intestate succession scheme in the Probate Code. There is no executor without a will."
+       },
+       {
+        "a": "The oldest child",
+        "fb": "Not quite. Without a will or trust, a person dies intestate and state law decides the heirs. In California that is the intestate succession scheme in the Probate Code. There is no executor without a will."
+       },
+       {
+        "a": "The funeral home",
+        "fb": "Not quite. Without a will or trust, a person dies intestate and state law decides the heirs. In California that is the intestate succession scheme in the Probate Code. There is no executor without a will."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A client wants to avoid a lengthy, public court process. Which tools does the training say can bypass probate?",
+      "options": [
+       {
+        "a": "A will that names an executor",
+        "fb": "Not quite. Probate is court-supervised, can be lengthy and is public. A living trust or proper beneficiary designations can bypass it. A will still goes through probate. Which tool fits a client is the attorney's advice."
+       },
+       {
+        "a": "A letter of intent",
+        "fb": "Not quite. Probate is court-supervised, can be lengthy and is public. A living trust or proper beneficiary designations can bypass it. A will still goes through probate. Which tool fits a client is the attorney's advice."
+       },
+       {
+        "a": "A funded living trust and up-to-date beneficiary designations",
+        "ok": true,
+        "fb": "Right. Probate is court-supervised, can be lengthy and is public. A living trust or proper beneficiary designations can bypass it. A will still goes through probate. Which tool fits a client is the attorney's advice."
+       },
+       {
+        "a": "A funeral directive",
+        "fb": "Not quite. Probate is court-supervised, can be lengthy and is public. A living trust or proper beneficiary designations can bypass it. A will still goes through probate. Which tool fits a client is the attorney's advice."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Which document does the training identify for naming a guardian for a client's minor children?",
+      "options": [
+       {
+        "a": "A durable power of attorney",
+        "fb": "Not quite. A will can name guardians for minor children (in California, a parent nominates the guardian and the court appoints). Without a nomination, the court makes the choice on its own."
+       },
+       {
+        "a": "A will",
+        "ok": true,
+        "fb": "Right. A will can name guardians for minor children (in California, a parent nominates the guardian and the court appoints). Without a nomination, the court makes the choice on its own."
+       },
+       {
+        "a": "An advance health care directive",
+        "fb": "Not quite. A will can name guardians for minor children (in California, a parent nominates the guardian and the court appoints). Without a nomination, the court makes the choice on its own."
+       },
+       {
+        "a": "A beneficiary designation",
+        "fb": "Not quite. A will can name guardians for minor children (in California, a parent nominates the guardian and the court appoints). Without a nomination, the court makes the choice on its own."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A client's will leaves everything to his wife, but his life insurance names his brother. What do you do with this mismatch?",
+      "options": [
+       {
+        "a": "Flag it for Atty. Hollister: beneficiary designations pass directly to the named beneficiary and generally control over the will",
+        "ok": true,
+        "fb": "Right. Life insurance, retirement and many savings accounts pass directly to named beneficiaries and override the will, so a good plan reviews all beneficiaries and titling. Spotting the mismatch is your job; deciding what to do is the client's, with the attorney's advice."
+       },
+       {
+        "a": "Nothing; the will always overrides beneficiary forms",
+        "fb": "Not quite. Life insurance, retirement and many savings accounts pass directly to named beneficiaries and override the will, so a good plan reviews all beneficiaries and titling. Spotting the mismatch is your job; deciding what to do is the client's, with the attorney's advice."
+       },
+       {
+        "a": "Tell the client to change the form to his wife",
+        "fb": "Not quite. Life insurance, retirement and many savings accounts pass directly to named beneficiaries and override the will, so a good plan reviews all beneficiaries and titling. Spotting the mismatch is your job; deciding what to do is the client's, with the attorney's advice."
+       },
+       {
+        "a": "Change the beneficiary form yourself to match the will",
+        "fb": "Not quite. Life insurance, retirement and many savings accounts pass directly to named beneficiaries and override the will, so a good plan reviews all beneficiaries and titling. Spotting the mismatch is your job; deciding what to do is the client's, with the attorney's advice."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Under the training, what is the executor's (personal representative's) role?",
+      "options": [
+       {
+        "a": "To manage assets held in a living trust during the client's life",
+        "fb": "Not quite. The executor administers the estate according to the will. Trust assets are managed by the trustee, medical decisions by the health care agent, and children's care by the guardian."
+       },
+       {
+        "a": "To make medical decisions if the client is incapacitated",
+        "fb": "Not quite. The executor administers the estate according to the will. Trust assets are managed by the trustee, medical decisions by the health care agent, and children's care by the guardian."
+       },
+       {
+        "a": "To care for the client's minor children",
+        "fb": "Not quite. The executor administers the estate according to the will. Trust assets are managed by the trustee, medical decisions by the health care agent, and children's care by the guardian."
+       },
+       {
+        "a": "To administer the estate under the will: open probate, settle debts, file taxes and distribute assets",
+        "ok": true,
+        "fb": "Right. The executor administers the estate according to the will. Trust assets are managed by the trustee, medical decisions by the health care agent, and children's care by the guardian."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A client asks who will manage the investments held in her living trust after she dies. Which role is that?",
+      "options": [
+       {
+        "a": "The guardian",
+        "fb": "Not quite. The trustee manages trust assets, invests and distributes them per the trust's terms, keeps records and communicates with beneficiaries. The training lists financial acumen, impartiality and diligence as traits to look for."
+       },
+       {
+        "a": "The health care agent",
+        "fb": "Not quite. The trustee manages trust assets, invests and distributes them per the trust's terms, keeps records and communicates with beneficiaries. The training lists financial acumen, impartiality and diligence as traits to look for."
+       },
+       {
+        "a": "The successor trustee",
+        "ok": true,
+        "fb": "Right. The trustee manages trust assets, invests and distributes them per the trust's terms, keeps records and communicates with beneficiaries. The training lists financial acumen, impartiality and diligence as traits to look for."
+       },
+       {
+        "a": "The probate referee",
+        "fb": "Not quite. The trustee manages trust assets, invests and distributes them per the trust's terms, keeps records and communicates with beneficiaries. The training lists financial acumen, impartiality and diligence as traits to look for."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "What is the difference between an heir and a beneficiary?",
+      "options": [
+       {
+        "a": "An heir inherits under intestacy law; a beneficiary is named in a will, trust or beneficiary designation",
+        "ok": true,
+        "fb": "Right. Heirs are people entitled to inherit under law (typically close family); beneficiaries are people or organizations named in a will or trust to receive assets."
+       },
+       {
+        "a": "There is no difference; the terms are interchangeable",
+        "fb": "Not quite. Heirs are people entitled to inherit under law (typically close family); beneficiaries are people or organizations named in a will or trust to receive assets."
+       },
+       {
+        "a": "An heir is named in a trust; a beneficiary is named in a will",
+        "fb": "Not quite. Heirs are people entitled to inherit under law (typically close family); beneficiaries are people or organizations named in a will or trust to receive assets."
+       },
+       {
+        "a": "A beneficiary must be a relative; an heir need not be",
+        "fb": "Not quite. Heirs are people entitled to inherit under law (typically close family); beneficiaries are people or organizations named in a will or trust to receive assets."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A Pasadena client also owns a cabin in Utah in his own name. What should you note for the attorney?",
+      "options": [
+       {
+        "a": "Nothing; California probate covers real property in every state",
+        "fb": "Not quite. Ancillary probate is a secondary probate in another state where the decedent owned real property. Out-of-state real estate is worth flagging; how to handle it is the attorney's decision."
+       },
+       {
+        "a": "The cabin may require ancillary probate in Utah",
+        "ok": true,
+        "fb": "Right. Ancillary probate is a secondary probate in another state where the decedent owned real property. Out-of-state real estate is worth flagging; how to handle it is the attorney's decision."
+       },
+       {
+        "a": "The cabin automatically passes to his spouse",
+        "fb": "Not quite. Ancillary probate is a secondary probate in another state where the decedent owned real property. Out-of-state real estate is worth flagging; how to handle it is the attorney's decision."
+       },
+       {
+        "a": "The cabin must be sold before he dies",
+        "fb": "Not quite. Ancillary probate is a secondary probate in another state where the decedent owned real property. Out-of-state real estate is worth flagging; how to handle it is the attorney's decision."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "The glossary slide gives the annual gift exclusion as '$18,000 in 2024.' What figure applies for gifts made in 2026?",
+      "options": [
+       {
+        "a": "$15,000",
+        "fb": "Not quite. The annual exclusion is adjusted for inflation; for 2026 it is $19,000 per recipient. $15,000,000 is the 2026 federal basic exclusion amount for estate and lifetime gifts, a different figure."
+       },
+       {
+        "a": "$18,000",
+        "fb": "Not quite. The annual exclusion is adjusted for inflation; for 2026 it is $19,000 per recipient. $15,000,000 is the 2026 federal basic exclusion amount for estate and lifetime gifts, a different figure."
+       },
+       {
+        "a": "$15,000,000",
+        "fb": "Not quite. The annual exclusion is adjusted for inflation; for 2026 it is $19,000 per recipient. $15,000,000 is the 2026 federal basic exclusion amount for estate and lifetime gifts, a different figure."
+       },
+       {
+        "a": "$19,000",
+        "ok": true,
+        "fb": "Right. The annual exclusion is adjusted for inflation; for 2026 it is $19,000 per recipient. $15,000,000 is the 2026 federal basic exclusion amount for estate and lifetime gifts, a different figure."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Under California law, when is a handwritten (holographic) will valid?",
+      "options": [
+       {
+        "a": "When the signature and the material provisions are in the testator's handwriting; witnesses are not required",
+        "ok": true,
+        "fb": "Right. Prob. Code §6111 validates a holographic will if the signature and the material provisions are in the testator's handwriting. The slide's 'written and signed entirely' is stricter than California requires. Whether a particular document qualifies is always the attorney's call."
+       },
+       {
+        "a": "Only if two witnesses sign it",
+        "fb": "Not quite. Prob. Code §6111 validates a holographic will if the signature and the material provisions are in the testator's handwriting. The slide's 'written and signed entirely' is stricter than California requires. Whether a particular document qualifies is always the attorney's call."
+       },
+       {
+        "a": "Only if it is notarized",
+        "fb": "Not quite. Prob. Code §6111 validates a holographic will if the signature and the material provisions are in the testator's handwriting. The slide's 'written and signed entirely' is stricter than California requires. Whether a particular document qualifies is always the attorney's call."
+       },
+       {
+        "a": "Never; California does not recognize handwritten wills",
+        "fb": "Not quite. Prob. Code §6111 validates a holographic will if the signature and the material provisions are in the testator's handwriting. The slide's 'written and signed entirely' is stricter than California requires. Whether a particular document qualifies is always the attorney's call."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "What does the marital deduction allow?",
+      "options": [
+       {
+        "a": "A deduction for funeral expenses",
+        "fb": "Not quite. The marital deduction is an unlimited federal estate and gift tax deduction for transfers between spouses. A non-citizen spouse is the exception: a QDOT is used to defer estate tax then."
+       },
+       {
+        "a": "A deduction for gifts to charity",
+        "fb": "Not quite. The marital deduction is an unlimited federal estate and gift tax deduction for transfers between spouses. A non-citizen spouse is the exception: a QDOT is used to defer estate tax then."
+       },
+       {
+        "a": "Unlimited transfers between spouses free of federal estate and gift tax",
+        "ok": true,
+        "fb": "Right. The marital deduction is an unlimited federal estate and gift tax deduction for transfers between spouses. A non-citizen spouse is the exception: a QDOT is used to defer estate tax then."
+       },
+       {
+        "a": "A $19,000 annual gift to a spouse",
+        "fb": "Not quite. The marital deduction is an unlimited federal estate and gift tax deduction for transfers between spouses. A non-citizen spouse is the exception: a QDOT is used to defer estate tax then."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A client says, 'I don't want strangers reading about my family's money after I die.' Which purpose of estate planning does that match?",
+      "options": [
+       {
+        "a": "Minimize taxes",
+        "fb": "Not quite. The purpose 'maintain privacy' means keeping estate details out of public court records through tools like living trusts."
+       },
+       {
+        "a": "Maintain privacy",
+        "ok": true,
+        "fb": "Right. The purpose 'maintain privacy' means keeping estate details out of public court records through tools like living trusts."
+       },
+       {
+        "a": "Protect beneficiaries",
+        "fb": "Not quite. The purpose 'maintain privacy' means keeping estate details out of public court records through tools like living trusts."
+       },
+       {
+        "a": "Appoint decision-makers",
+        "fb": "Not quite. The purpose 'maintain privacy' means keeping estate details out of public court records through tools like living trusts."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Who manages trust assets when a client chooses a professional trustee?",
+      "options": [
+       {
+        "a": "The financial advisor",
+        "fb": "Not quite. The training lists the trust officer (at a bank or trust company) as the professional who manages trust assets when a professional trustee is selected."
+       },
+       {
+        "a": "The insurance advisor",
+        "fb": "Not quite. The training lists the trust officer (at a bank or trust company) as the professional who manages trust assets when a professional trustee is selected."
+       },
+       {
+        "a": "The legal assistant",
+        "fb": "Not quite. The training lists the trust officer (at a bank or trust company) as the professional who manages trust assets when a professional trustee is selected."
+       },
+       {
+        "a": "A trust officer at a bank or trust company",
+        "ok": true,
+        "fb": "Right. The training lists the trust officer (at a bank or trust company) as the professional who manages trust assets when a professional trustee is selected."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Building a client's inventory, you list her email, photo storage and a cryptocurrency wallet. Which checklist category is that?",
+      "options": [
+       {
+        "a": "Physical assets",
+        "fb": "Not quite. The checklist splits the inventory into physical assets, financial accounts, digital assets (online accounts, digital currencies, social media profiles) and liabilities."
+       },
+       {
+        "a": "Liabilities",
+        "fb": "Not quite. The checklist splits the inventory into physical assets, financial accounts, digital assets (online accounts, digital currencies, social media profiles) and liabilities."
+       },
+       {
+        "a": "Digital assets",
+        "ok": true,
+        "fb": "Right. The checklist splits the inventory into physical assets, financial accounts, digital assets (online accounts, digital currencies, social media profiles) and liabilities."
+       },
+       {
+        "a": "Financial accounts",
+        "fb": "Not quite. The checklist splits the inventory into physical assets, financial accounts, digital assets (online accounts, digital currencies, social media profiles) and liabilities."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "A trustee lends trust money to his own restaurant at a low interest rate. Which fiduciary duty does this most clearly breach?",
+      "options": [
+       {
+        "a": "The duty of loyalty (no self-dealing)",
+        "ok": true,
+        "fb": "Right. The duty of loyalty requires acting solely for the beneficiaries, avoiding personal gain or self-dealing. A breach can lead to removal and personal liability for losses."
+       },
+       {
+        "a": "The duty of impartiality",
+        "fb": "Not quite. The duty of loyalty requires acting solely for the beneficiaries, avoiding personal gain or self-dealing. A breach can lead to removal and personal liability for losses."
+       },
+       {
+        "a": "The duty of transparency",
+        "fb": "Not quite. The duty of loyalty requires acting solely for the beneficiaries, avoiding personal gain or self-dealing. A breach can lead to removal and personal liability for losses."
+       },
+       {
+        "a": "No duty, if the loan is repaid",
+        "fb": "Not quite. The duty of loyalty requires acting solely for the beneficiaries, avoiding personal gain or self-dealing. A breach can lead to removal and personal liability for losses."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Atty. Hollister will represent a husband and wife jointly; the husband has children from a prior marriage. How does the training say the potential conflict is managed?",
+      "options": [
+       {
+        "a": "The legal assistant decides whether it is a real conflict",
+        "fb": "Not quite. The steps are disclosure, informed written consent after full disclosure, encouraging independent counsel, and declining if the conflict cannot be managed. The attorney carries them out; you flag the issue."
+       },
+       {
+        "a": "Full disclosure to both spouses and their informed written consent, with independent counsel encouraged if needed",
+        "ok": true,
+        "fb": "Right. The steps are disclosure, informed written consent after full disclosure, encouraging independent counsel, and declining if the conflict cannot be managed. The attorney carries them out; you flag the issue."
+       },
+       {
+        "a": "The firm represents only the spouse with more assets",
+        "fb": "Not quite. The steps are disclosure, informed written consent after full disclosure, encouraging independent counsel, and declining if the conflict cannot be managed. The attorney carries them out; you flag the issue."
+       },
+       {
+        "a": "No steps are needed for married couples",
+        "fb": "Not quite. The steps are disclosure, informed written consent after full disclosure, encouraging independent counsel, and declining if the conflict cannot be managed. The attorney carries them out; you flag the issue."
+       }
+      ]
+     },
+     {
+      "t": "choice",
+      "q": "Which of these tasks is outside the legal assistant's scope?",
+      "options": [
+       {
+        "a": "Preparing a draft will from an attorney-approved template",
+        "fb": "Not quite. Legal assistants can gather information, prepare drafts from templates, schedule signings and notarizations, and work with financial institutions on trust funding. They cannot give legal advice, and the slide's own example is recommending between a will and a trust."
+       },
+       {
+        "a": "Scheduling a signing appointment and the notary",
+        "fb": "Not quite. Legal assistants can gather information, prepare drafts from templates, schedule signings and notarizations, and work with financial institutions on trust funding. They cannot give legal advice, and the slide's own example is recommending between a will and a trust."
+       },
+       {
+        "a": "Sending a bank the trust funding paperwork the attorney approved",
+        "fb": "Not quite. Legal assistants can gather information, prepare drafts from templates, schedule signings and notarizations, and work with financial institutions on trust funding. They cannot give legal advice, and the slide's own example is recommending between a will and a trust."
+       },
+       {
+        "a": "Recommending whether a client needs a will or a trust",
+        "ok": true,
+        "fb": "Right. Legal assistants can gather information, prepare drafts from templates, schedule signings and notarizations, and work with financial institutions on trust funding. They cannot give legal advice, and the slide's own example is recommending between a will and a trust."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
  "ep2-sim": {
   "title": "Practice Lab: The Brennan File",
   "intro": "Kevin J. Brennan, 63, a retired Pasadena Unified School District facilities manager, died suddenly on October 14, 2026, at his home at 2276 Brigden Road, Pasadena, CA 91104. He left no will that anyone has found. Kevin was divorced in 2015 from Carol Whitfield and had no children; both his parents have died. His surviving family is his sister Siobhan Brennan, 58, of Thousand Oaks (Ventura County), his brother Patrick Brennan, 61, of Portland, Oregon, and the two adult children of his brother Michael, who died in 2019: Liam Brennan and Nora Brennan. For seven years Kevin lived with his partner, Denise Farrell, who is not married to him and was never registered as his domestic partner. Kevin's estate is a mix of probate assets (his house, a checking account, his truck, his belongings, and a life insurance policy that names his estate as beneficiary) and non-probate assets (a POD savings account, a joint brokerage account with Patrick, and a 401(k) naming Denise). Siobhan found Hollister Estate Planning Group through her credit union's attorney referral list and signed an engagement letter on Friday, December 4, 2026, for the firm to petition for her appointment as administrator. Watching Kevin's estate head to court, Siobhan also wants a plan of her own with her husband, Tomas Reyes. This week the file opens, the heirs are mapped, the petition is prepared and signed, Siobhan's planning documents are drafted, and the petition is filed. You do intake, inventories, family trees, drafts from attorney-approved templates, calendaring, file naming and logistics. You do not tell anyone who inherits, whether a document is a valid will, or which plan to choose: every legal question goes to Atty. Hollister. Atty. Eleanor Hollister supervises the file and makes every legal call.",
