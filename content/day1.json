@@ -1,0 +1,1816 @@
+{
+ "day": 1,
+ "title": "Foundations of Estate Planning and the Legal Assistant's Role",
+ "subtitle": "What estate planning is, the core glossary, the basic tools and the people who carry them out, why and when clients plan, fiduciary duties and conflicts of interest, the planning workflow, and where the legal assistant's work ends and the attorney's begins.",
+ "objective": "To equip participants with foundational knowledge and practical skills in estate planning, including wills, trusts, powers of attorney and health care directives, so they can support clients in organizing, protecting and transferring their assets efficiently while ensuring legal compliance and alignment with the client's wishes.",
+ "learningOutcomes": [
+  "Explain what estate planning is, why it is more than writing a will, and why it matters for clients who are not wealthy.",
+  "Define the core estate planning vocabulary, including will, trust, executor, trustee, heir, beneficiary, probate, ancillary probate and non-probate asset.",
+  "Identify the roles in an estate plan (executor, trustee, health care agent, financial agent, guardian, beneficiary, attorney) and what each does.",
+  "Recognize trigger events and outdated beneficiary designations that call for the attorney's review.",
+  "Prepare an asset and beneficiary inventory that sorts assets by how they would pass and totals probate and non-probate assets.",
+  "Describe fiduciary duties and how conflicts of interest in family and joint representation are disclosed and managed.",
+  "Distinguish tasks a legal assistant can perform from legal advice, and route every legal question to the attorney.",
+  "Apply the firm's house formats for file names, email subjects, calendar entries and client file notes."
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "Day 1 lays the foundation for the whole course: what estate planning is, the words the field uses, the basic tools, why people plan, who takes part, and the line between the legal assistant's support work and the attorney's legal judgment.",
+   "keyPoints": [
+    "The objective is foundational knowledge and practical skills in wills, trusts, powers of attorney and health care directives.",
+    "The goal is to help clients organize, protect and transfer their assets efficiently, in line with the law and with their wishes.",
+    "The agenda: introduction, glossary, basics, purpose, parties involved, and the legal assistant's scope vs. the attorney."
+   ]
+  },
+  {
+   "title": "Introduction to Estate Planning",
+   "start": 4,
+   "end": 9,
+   "summary": "Estate planning is a thorough, personalized process guided by advisors who understand a person's financial goals, family and assets. It is more than writing a will: it prepares for the transfer of wealth and responsibilities at death or incapacity and makes sure the person's wishes about property, finances and health care are honored.",
+   "keyPoints": [
+    "It is a team effort: attorney, accountant, financial planner, life insurance advisor, banker and investment broker.",
+    "It covers lifetime (incapacity) planning as well as death planning, and it is for everyone, not just the wealthy.",
+    "Typical tools: wills, trusts, powers of attorney, health care directives, deeds and beneficiary designations.",
+    "Key goals: follow the client's wishes, minimize family conflict, protect assets, provide for dependents, avoid unnecessary taxes and delays."
+   ]
+  },
+  {
+   "title": "Estate Planning Basics: Objectives, Timing and Key Tools",
+   "start": 10,
+   "end": 16,
+   "summary": "The basic objectives are control over who receives assets, naming guardians for minor children, planning for incapacity, reducing taxes and fees, and avoiding probate where appropriate. Planning works best before it is urgently needed, and life events trigger a review.",
+   "keyPoints": [
+    "Trigger events: marriage, divorce, childbirth, retirement, significant asset changes, or illness.",
+    "Without a will or trust, state intestacy law decides who inherits; a will or trust lets the client choose.",
+    "Probate is court-supervised, can be lengthy and is public; a living trust or proper beneficiary designations can bypass it.",
+    "Retirement accounts, many savings accounts and life insurance pass to named beneficiaries, so those designations must be kept current."
+   ]
+  },
+  {
+   "title": "Core Documents and Concepts",
+   "start": 17,
+   "end": 21,
+   "summary": "The core vocabulary: a will says who inherits and can name an executor and a guardian; heirs inherit by law, beneficiaries by being named; a trust holds and manages assets for someone else's benefit; powers of attorney and health care directives cover incapacity; the estate pays final bills and taxes.",
+   "keyPoints": [
+    "The executor pays debts and taxes, distributes assets and handles the legal paperwork.",
+    "A trust can help avoid probate and control how and when assets are distributed.",
+    "A POA covers financial and legal decisions; a health care directive covers medical wishes and can appoint a health care agent.",
+    "Planning can reduce the tax burden on heirs (in California there is no state estate or inheritance tax; federal estate tax applies only above the exclusion amount)."
+   ]
+  },
+  {
+   "title": "Who's Who: The People in an Estate Plan",
+   "start": 22,
+   "end": 28,
+   "summary": "Each role in a plan has its own job and the traits a client should look for: the executor or personal representative, the trustee, the health care agent, the financial agent under a durable POA, the guardian of minor children, the beneficiaries, and the estate planning attorney.",
+   "keyPoints": [
+    "Executor: administers the estate under the will (initiates probate, settles debts, files taxes, distributes assets).",
+    "Trustee: manages trust assets per the trust's terms, keeps records and communicates with beneficiaries.",
+    "Health care agent and financial agent act for the principal during incapacity; the guardian cares for minor children.",
+    "The attorney drafts the documents and gives guidance on the law; the client chooses the people."
+   ]
+  },
+  {
+   "title": "What Is an Estate and the Estate Planning Glossary",
+   "start": 29,
+   "end": 38,
+   "summary": "An estate is all the money, property and assets a person owns, especially at death, along with debts and liabilities. The glossary defines the terms a legal assistant will hear every day, from ancillary probate and the annual gift exclusion to pour-over wills, tenancy in common and the residuary estate.",
+   "keyPoints": [
+    "An estate can include real estate, personal property, financial assets, and debts and liabilities.",
+    "Ancillary probate may be needed where a person owned real property in another state.",
+    "Non-probate assets (life insurance, retirement accounts, TOD/POD accounts, joint tenancy) pass outside probate.",
+    "Some glossary entries are generic or dated: the 2026 annual gift exclusion is $19,000, and California has its own rules for holographic wills, self-proving wills and no-contest clauses."
+   ]
+  },
+  {
+   "title": "Purpose of Estate Planning",
+   "start": 39,
+   "end": 40,
+   "summary": "Estate planning has six purposes: distribute assets as the client wishes, avoid or minimize probate, appoint trusted decision-makers, protect beneficiaries who need it, minimize taxes, and keep the family's affairs private.",
+   "keyPoints": [
+    "Decision-makers include the agent, executor and trustee, who act if the client is incapacitated or dies.",
+    "Structured distributions or trusts protect minors, dependents and people with special needs.",
+    "Living trusts keep estate details out of public court records."
+   ]
+  },
+  {
+   "title": "Who Needs an Estate Plan and the Professionals Involved",
+   "start": 41,
+   "end": 44,
+   "summary": "Every adult needs basic documents, and planning matters especially for parents of minors, people with assets or specific wishes, people concerned about health care decisions, business owners, and families who want to avoid disputes. The plan is built by a team led by the estate planning attorney.",
+   "keyPoints": [
+    "Adults 18 and over benefit from a will, a durable power of attorney and a health care directive.",
+    "Business owners need a succession plan for continuity.",
+    "The legal assistant or paralegal supports the attorney: preparing drafts, organizing files, coordinating execution and communicating with clients.",
+    "Financial advisors, insurance advisors and trust officers each play a defined part."
+   ]
+  },
+  {
+   "title": "Estate Planning Checklist",
+   "start": 45,
+   "end": 53,
+   "summary": "The checklist a legal assistant helps the client work through: a will, an inventory of assets and liabilities, considering a trust, powers of attorney, an advance health care directive, beneficiary designations, planning for minor children, storing documents safely, and regular review.",
+   "keyPoints": [
+    "The inventory covers physical assets, financial accounts, digital assets and liabilities.",
+    "Beneficiary designations must be up to date and match the client's current wishes.",
+    "Documents should be stored securely, and a trusted person should know where they are.",
+    "Marriage, divorce, a birth or major financial change calls for an update."
+   ]
+  },
+  {
+   "title": "Steps to Begin Estate Planning",
+   "start": 54,
+   "end": 57,
+   "summary": "Four steps start a plan: assess the client's assets and liabilities, define the client's goals, draft and execute documents that comply with state law, and review and update the plan regularly.",
+   "keyPoints": [
+    "The inventory comes first: real estate, bank accounts, investments, personal property and debts.",
+    "Goals cover how assets are distributed, who cares for dependents, and any charitable intentions.",
+    "Documents are drafted to comply with state law and reflect the client's wishes, then revisited after life changes."
+   ]
+  },
+  {
+   "title": "Fiduciary Responsibilities of Executors and Trustees",
+   "start": 58,
+   "end": 60,
+   "summary": "Executors and trustees are fiduciaries who must act in the best interests of the estate or trust beneficiaries. Their duties are loyalty, care and prudence, impartiality, transparency and accountability, and avoiding conflicts of interest.",
+   "keyPoints": [
+    "Loyalty: act solely for the beneficiaries, with no self-dealing.",
+    "Impartiality: treat all beneficiaries fairly, especially when their interests conflict.",
+    "Breach can mean removal and personal liability for losses."
+   ]
+  },
+  {
+   "title": "Conflicts of Interest and Ethical Dilemmas",
+   "start": 61,
+   "end": 63,
+   "summary": "Conflicts can arise when a family member who benefits serves as fiduciary, or when an attorney drafts a will and is also named executor or represents several family members whose interests may diverge. They are managed through disclosure, informed written consent, independent counsel, and, when necessary, declining the role.",
+   "keyPoints": [
+    "Joint representation of family members (for example, spouses in a blended family) needs disclosure and informed written consent.",
+    "Parties may be encouraged to get independent legal advice.",
+    "The legal assistant spots and reports possible conflicts; the attorney resolves them."
+   ]
+  },
+  {
+   "title": "Estate Planning Workflow for Legal Assistants",
+   "start": 64,
+   "end": 69,
+   "summary": "Six workflow steps show where the legal assistant contributes: knowing estate law fundamentals for the jurisdiction, compiling the asset inventory, identifying heirs and beneficiaries, drafting and managing documents, helping with tax matters, and supporting probate proceedings.",
+   "keyPoints": [
+    "State law varies, so the jurisdiction (here, California) matters.",
+    "The inventory covers real estate, financial accounts, personal property and business interests.",
+    "Drafting is done under the attorney's direction, and documents must be properly executed and stored.",
+    "In probate the legal assistant prepares petitions, sends notices and tracks hearings and deadlines."
+   ]
+  },
+  {
+   "title": "Legal Assistant's Scope vs. Attorney",
+   "start": 70,
+   "end": 71,
+   "summary": "The legal assistant gathers information, prepares drafts from templates, proofreads, tracks deadlines, schedules signings and notarizations, works with financial institutions on trust funding, and follows up. The legal assistant does not give legal advice, interpret the law, choose strategy, represent clients in court, or sign or notarize without authorization.",
+   "keyPoints": [
+    "Rule of thumb: if it involves advising, interpreting or strategizing, it comes from the attorney.",
+    "Recommending a will or a trust is legal advice.",
+    "Legal assistants support the process; they do not lead it legally."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Estate planning",
+   "definition": "A proactive, personalized process of preparing for the transfer of a person's wealth and responsibilities at death or incapacity, so their wishes about property, finances and health care are honored."
+  },
+  {
+   "term": "Estate",
+   "definition": "All the money, property and assets a person owns, especially at death, along with their debts and liabilities."
+  },
+  {
+   "term": "Will (Last Will and Testament)",
+   "definition": "A legal document that says who inherits a person's assets after death, names an executor, and can nominate a guardian for minor children."
+  },
+  {
+   "term": "Executor / Personal representative",
+   "definition": "The person named in a will to administer the estate: open probate, pay debts and taxes, and distribute assets."
+  },
+  {
+   "term": "Trust",
+   "definition": "A legal arrangement in which a trustee holds and manages assets for the benefit of others; a funded living trust can avoid probate."
+  },
+  {
+   "term": "Trustee",
+   "definition": "The person or entity that manages trust assets according to the trust's terms, keeps records and communicates with beneficiaries."
+  },
+  {
+   "term": "Grantor / Settlor",
+   "definition": "The person who creates a trust."
+  },
+  {
+   "term": "Heir",
+   "definition": "A person entitled to inherit under intestacy law when there is no valid will."
+  },
+  {
+   "term": "Beneficiary",
+   "definition": "A person or organization named in a will, trust or beneficiary designation to receive assets."
+  },
+  {
+   "term": "Testate / Intestate",
+   "definition": "Testate: died with a valid will. Intestate: died without one, so state law decides who inherits."
+  },
+  {
+   "term": "Probate",
+   "definition": "The court-supervised process of validating a will (or applying intestacy law) and administering and distributing a decedent's estate; it can be lengthy and is public."
+  },
+  {
+   "term": "Ancillary probate",
+   "definition": "A secondary probate in another state where the decedent owned real property outside the home state."
+  },
+  {
+   "term": "Non-probate asset",
+   "definition": "An asset that passes outside probate, such as life insurance and retirement accounts with named beneficiaries, TOD/POD accounts, joint tenancy property and assets held in a trust."
+  },
+  {
+   "term": "Joint tenancy with right of survivorship (JTWROS)",
+   "definition": "Co-ownership in which a deceased owner's share passes automatically to the surviving owner(s)."
+  },
+  {
+   "term": "Tenancy in common",
+   "definition": "Co-ownership in which each owner holds a specific share that passes to that owner's heirs or beneficiaries, not to the other owners."
+  },
+  {
+   "term": "Pour-over will",
+   "definition": "A will that directs any remaining probate assets into the client's living trust at death."
+  },
+  {
+   "term": "Durable power of attorney",
+   "definition": "A document naming an agent to handle the principal's financial and legal affairs, which stays effective if the principal becomes incapacitated."
+  },
+  {
+   "term": "Advance health care directive",
+   "definition": "A document stating a person's medical treatment wishes and appointing a health care agent to decide for them when they cannot communicate."
+  },
+  {
+   "term": "Guardian",
+   "definition": "A person appointed to care for a minor child (or an incapacitated person); parents nominate a guardian in their will, and the court makes the appointment."
+  },
+  {
+   "term": "Annual gift tax exclusion",
+   "definition": "The amount a person may give each recipient per year without using any lifetime exemption or filing a gift tax return: $19,000 per recipient in 2026 (adjusted for inflation)."
+  },
+  {
+   "term": "Holographic will",
+   "definition": "A handwritten will. In California it is valid without witnesses if the signature and the material provisions are in the testator's handwriting (Prob. Code §6111)."
+  },
+  {
+   "term": "Residuary estate",
+   "definition": "What remains of an estate after specific gifts, debts and expenses are paid."
+  },
+  {
+   "term": "Fiduciary",
+   "definition": "Someone, such as an executor, trustee or agent, legally bound to act in the best interests of others, with duties of loyalty, care, impartiality, accountability and avoiding conflicts."
+  },
+  {
+   "term": "Conflict of interest",
+   "definition": "A situation where a person's duties or interests diverge (for example, an attorney representing several family members), managed through disclosure, informed written consent, independent counsel or declining the role."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Estate Planning - Day 1",
+   "text": "Title slide: 'Estate Planning, Day 1' with the Legal Support Help logo, above a photo of hands holding a small model house and two burlap money bags marked with dollar signs."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: To equip participants with foundational knowledge and practical skills in Estate Planning, including Wills, Trusts, Powers of Attorney, and Healthcare Directives. The training aims to enhance participants' ability to support clients in organizing, protecting, and transferring their assets efficiently while ensuring legal compliance and alignment with client wishes."
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training Agenda: Introduction to Estate Planning; Estate Planning Glossary; Estate Planning Basics; Purpose of Estate Planning; Parties Involved; Legal Assistant's Scope (vs. Attorney)."
+  },
+  {
+   "n": 4,
+   "title": "Introduction to Estate Planning: What Is Estate Planning?",
+   "text": "What is Estate Planning? Estate Planning is a thorough and personalized process that involves the expertise of professional advisors who understand an individual's financial goals, family circumstances, and the structure of their assets. (Shown beside a photo of an older couple reviewing papers with an advisor.)"
+  },
+  {
+   "n": 5,
+   "title": "Introduction to Estate Planning: A Collaborative Effort",
+   "text": "This collaborative effort often includes the Attorney, Accountant, Financial Planner, Life Insurance Advisor, Banker, and Investment Broker, all working together to develop a plan that protects an individual's interests and honors their wishes. (Shown beside a photo of an older couple reviewing papers with an advisor.)"
+  },
+  {
+   "n": 6,
+   "title": "Introduction to Estate Planning: More Than a Will",
+   "text": "Estate Planning is more than just writing a will; it's a proactive process of preparing for the transfer of a person's wealth and responsibilities after death or incapacity. It ensures that a person's wishes regarding their property, finances, and health care are honored. (Shown beside a photo of an older couple reviewing papers with an advisor.)"
+  },
+  {
+   "n": 7,
+   "title": "Introduction to Estate Planning: Key Points",
+   "text": "Key Points: Estate planning reduces uncertainty and family conflict, providing peace of mind. It ensures financial security for beneficiaries and loved ones. It includes lifetime and death planning. It involves legal, financial, and sometimes medical professionals. It is beneficial for everyone, not just the wealthy, despite common misconceptions. (Shown beside a photo of an older couple reviewing papers with an advisor.)"
+  },
+  {
+   "n": 8,
+   "title": "Introduction to Estate Planning: Key Elements",
+   "text": "Key Elements: Typical plans include Wills, Trusts, Powers of Attorney, Healthcare Directives, Deeds and Beneficiary Designations. These tools work together to implement a client's goals (e.g., appointing executors/agents, minimizing probate and taxes). Reference: Investopedia.com. (Shown beside a photo of an older couple reviewing papers with an advisor.)"
+  },
+  {
+   "n": 9,
+   "title": "Introduction to Estate Planning: Key Goals",
+   "text": "Key Goals: Ensure the client's wishes are followed; minimize family conflict; protect assets; provide for dependents; avoid unnecessary taxes and legal delays. Reference: Investopedia.com. (Shown beside a photo of an older couple reviewing papers with an advisor.)"
+  },
+  {
+   "n": 10,
+   "title": "Estate Planning Basics: Objectives of Estate Planning",
+   "text": "Objectives of Estate Planning: Control over asset distribution; appointing guardians for minor children; planning for incapacity (using a POA); reducing estate taxes and legal fees; avoiding probate where appropriate. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 11,
+   "title": "Estate Planning Basics: When to Start and Trigger Events",
+   "text": "When to start? Best done proactively: Estate Planning is most effective when done before it's urgently needed. Trigger events: marriage, divorce, childbirth, retirement, significant asset changes, or illness. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 12,
+   "title": "Estate Planning Basics: Intestacy vs. Planning",
+   "text": "Intestacy vs. Planning: Without a Will or Trust, a person dies intestate and state law dictates heirs. A Will or Trust lets clients choose heirs and appoint an Executor to manage the estate. Planning clarifies these choices in advance. References: bankrate.com, eagleclawcapital.com. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 13,
+   "title": "Estate Planning Basics: Probate Process",
+   "text": "Probate Process: Probate is the court-supervised process of validating wills and distributing assets. It can be lengthy and public. A living trust or proper beneficiary designations can bypass probate, speeding up asset transfer and preserving privacy. References: bankrate.com, eagleclawcapital.com. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 14,
+   "title": "Estate Planning Basics: Guardians and Executors",
+   "text": "Guardians and Executors: A Will names an Executor (Estate Manager) / Personal Representative and can name legal guardians for minor children or dependents. Without these designations, courts appoint them by default. References: bankrate.com, eagleclawcapital.com. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 15,
+   "title": "Estate Planning Basics: Powers of Attorney",
+   "text": "Powers of Attorney: A Durable Financial Power of Attorney lets a chosen agent manage finances if the client is incapacitated. An Advance Healthcare Directive (living will/healthcare proxy) specifies medical wishes and appoints someone to make health decisions. These ensure the client's interests are safeguarded throughout their lifetime (in case of incapacity). References: bankrate.com, eagleclawcapital.com. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 16,
+   "title": "Estate Planning Basics: Updating Beneficiaries",
+   "text": "Updating Beneficiaries: Retirement accounts, savings accounts and life insurance pass directly to named beneficiaries. Keeping these up to date is crucial, since they override the will. A good plan reviews all account beneficiaries and titling. Reference: investopedia.com. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 17,
+   "title": "Estate Planning Basics: Will and Executor",
+   "text": "Will: A legal document that states who inherits an individual's assets after death. It allows them to name a guardian for their minor children and names an executor who will carry out their wishes. Executor: The person they appoint in the Will to manage their Estate. Duties include: 1. paying debts and taxes; 2. distributing assets to heirs; 3. handling legal paperwork. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 18,
+   "title": "Estate Planning Basics: Heirs, Beneficiaries and Trust",
+   "text": "Heirs and Beneficiaries: Heirs are people entitled to inherit under law (typically close family). Beneficiaries are people or organizations named in a will or trust to receive assets. Trust: A legal arrangement that holds and manages assets for someone else's benefit. It helps: 1. avoid probate (court-supervised distribution); 2. protect assets from creditors or misuse; 3. control how and when assets are distributed. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 19,
+   "title": "Estate Planning Basics: POA, Healthcare Directive and Guardianship",
+   "text": "Power of Attorney (POA): Allows someone to make financial or legal decisions on their behalf if they're incapacitated. Healthcare Directive / Living Will: Specifies their wishes for medical care if they cannot communicate, and may include appointing a healthcare proxy. Guardianship: Appointing a Guardian ensures minor children are cared for by someone they trust. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 20,
+   "title": "Estate Planning Basics: Taxes and Debts; Asset Protection",
+   "text": "Taxes and Debts: Your estate is responsible for paying final bills (medical, mortgages, credit cards) and taxes (estate tax, income tax). Proper planning can reduce the tax burden on your heirs. Asset Protection: Strategies to shield wealth from 1. lawsuits (trust); 2. creditors (trust); 3. divorce (will and trust). May include insurance, trusts, and legal structuring. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 21,
+   "title": "Estate Planning Basics: Key Goals of Estate Planning",
+   "text": "Key Goals of Estate Planning: Ensure the client's wishes are followed. Minimize family conflict. Protect assets. Provide for dependents. Avoid unnecessary taxes and legal delays. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 22,
+   "title": "Estate Planning Basics: Who's Who - Executor / Personal Representative",
+   "text": "Who's Who: Executor / Personal Representative. Role: administers your estate according to your will. Responsibilities: initiates probate, settles debts, files taxes, and distributes assets to beneficiaries. Traits to look for: organized, trustworthy, and capable of handling legal and financial tasks. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 23,
+   "title": "Estate Planning Basics: Who's Who - Trustee",
+   "text": "Who's Who: Trustee. Role: manages assets held in a trust. Responsibilities: invests and distributes trust assets per the trust's terms, maintains records, and communicates with beneficiaries. Traits to look for: financial acumen, impartiality, and diligence. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 24,
+   "title": "Estate Planning Basics: Who's Who - Health Care Agent",
+   "text": "Who's Who: Health Care Agent (Health Care POA). Role: authorized individual making medical decisions for the principal during incapacity or illness. Responsibilities: advocates for the principal's wishes and makes medical decisions on their behalf. Traits: trustworthy, communicative, calm, assertive, nearby, and aligned with the principal's values for effective advocacy in critical situations. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 25,
+   "title": "Estate Planning Basics: Who's Who - Financial Agent",
+   "text": "Who's Who: Financial Agent (Durable POA). Role: makes financial decisions on your behalf if you're incapacitated. Responsibilities: communicates with banks and service providers. Traits to look for: decisive, understands your values, and can handle stress. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 26,
+   "title": "Estate Planning Basics: Who's Who - Guardian",
+   "text": "Who's Who: Guardian. Role: cares for your minor or dependent children if you're unable to. Responsibilities: provides daily care, makes educational and medical decisions, and ensures the child's well-being. Traits to look for: loving, responsible, and shares your parenting values. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 27,
+   "title": "Estate Planning Basics: Who's Who - Beneficiaries",
+   "text": "Who's Who: Beneficiaries. Role: individuals or entities designated to receive your assets. Responsibilities: generally passive; they receive assets as outlined in your estate plan. Considerations: clearly identify beneficiaries to avoid disputes and ensure your wishes are fulfilled. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 28,
+   "title": "Estate Planning Basics: Who's Who - Estate Planning Attorney",
+   "text": "Who's Who: Estate Planning Attorney. Role: legal professional who assists in creating and updating your estate plan. Responsibilities: drafts wills, trusts, powers of attorney, and provides guidance on estate laws. Considerations: experienced, communicative, and knowledgeable about local laws. (Shown beside a circular diagram labeled 'Estate Planning' with arrows for Executor, Protect, Assets, Laws, Finances, Guardian, Death and Heir.)"
+  },
+  {
+   "n": 29,
+   "title": "Estate Planning Basics: What Is an Estate?",
+   "text": "What is an Estate? An Estate refers to all the money, property, and assets owned by a person, especially at the time of their death. It can include real estate (land, buildings); personal property (cars, jewelry, furniture); financial assets (bank accounts, stocks, retirement accounts); and debts and liabilities. (Shown beside an image of a hand touching an 'Estate Planning' diagram ringed by Living Will, Trusts, Marital Deduction, Succession, Life Insurance and Charity.)"
+  },
+  {
+   "n": 30,
+   "title": "Estate Planning Glossary: Ancillary Probate to Charitable Remainder Trust",
+   "text": "Glossary. Ancillary Probate: a secondary probate process required in another state when a decedent owned real property outside their home state. Annual Gift Exclusion: the amount an individual can gift to another person each year without incurring federal gift tax, as defined by the IRS (e.g., $18,000 in 2024, adjusted annually). Bypass Trust (Credit Shelter Trust): an irrevocable trust used to take advantage of the estate tax exemption and pass assets to beneficiaries without subjecting them to estate tax upon the death of a surviving spouse. Charitable Remainder Trust (CRT): a trust that provides income to beneficiaries for a period, after which the remainder goes to a designated charity. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 31,
+   "title": "Estate Planning Glossary: Charitable Lead Trust to Decanting",
+   "text": "Glossary. Charitable Lead Trust (CLT): the reverse of a CRT; it first pays income to a charity, then passes the remaining assets to non-charitable beneficiaries. Crummey Trust: a trust that includes a provision allowing beneficiaries to withdraw contributions for a limited time, qualifying the gift for the annual exclusion. Disclaimer: a legal refusal to accept an inheritance or gift, often used for tax planning purposes or to redirect the asset to a contingent beneficiary. Decanting: a process where assets from one trust are transferred to another trust with modified terms, allowed in some jurisdictions under certain conditions. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 32,
+   "title": "Estate Planning Glossary: Elective Share to Funeral Directive",
+   "text": "Glossary. Elective Share: a legal right in many states that allows a surviving spouse to claim a portion of the deceased spouse's estate, regardless of what the will states. Estate Administration: the overall process of managing and settling a decedent's estate, including collecting assets, paying debts, and distributing to beneficiaries. Family Limited Partnership (FLP): an estate planning tool used to manage family-owned businesses or investments while providing asset protection and tax advantages. Funeral Directive: a document expressing a person's preferences for burial, cremation, or memorial services. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 33,
+   "title": "Estate Planning Glossary: Holographic Will to Letter of Intent",
+   "text": "Glossary. Holographic Will: a handwritten will that is valid in certain jurisdictions if it meets specific legal requirements (e.g., written and signed entirely by the testator). Irrevocable Life Insurance Trust (ILIT): a trust specifically designed to own and manage a life insurance policy, keeping the death benefit outside the taxable estate. Joint Tenancy with Right of Survivorship (JTWROS): a form of property ownership where surviving owners automatically inherit the deceased owner's share. Letter of Intent: a non-binding document left by the testator to provide guidance to the executor or family, often including personal wishes or details not covered in a will. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 34,
+   "title": "Estate Planning Glossary: Letters Testamentary to No-Contest Clause",
+   "text": "Glossary. Letters Testamentary: a court-issued document authorizing the executor to act on behalf of the estate during probate. Marital Deduction: an unlimited federal estate and gift tax deduction for transfers between spouses. Medicaid Planning: legal strategies used to qualify for Medicaid coverage of long-term care while preserving assets for heirs. No-Contest Clause (In Terrorem Clause): a clause in a will or trust that disinherits any beneficiary who challenges the document in court. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 35,
+   "title": "Estate Planning Glossary: Non-Probate Asset to QTIP Trust",
+   "text": "Glossary. Non-Probate Asset: an asset that passes outside the probate process, such as those with a named beneficiary (e.g., life insurance, retirement accounts, TOD/POD accounts). Per Capita: a method of distributing an estate in which each named beneficiary receives an equal share, regardless of generational level. Pour-Over Will: a will that directs any remaining probate assets into a living trust upon death. Qualified Terminable Interest Property Trust (QTIP Trust): a trust that provides income to a surviving spouse while preserving the principal for other beneficiaries, typically children from a prior marriage. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 36,
+   "title": "Estate Planning Glossary: QDOT to Self-Proving Will",
+   "text": "Glossary. Qualified Domestic Trust (QDOT): a trust used to defer estate taxes when a surviving spouse is not a U.S. citizen. Real Property: land and anything permanently attached to it, such as buildings or structures. Residency Domicile: the legal state where a person resides, which determines estate taxation and probate jurisdiction. Self-Proving Will: a will accompanied by an affidavit signed by witnesses and notarized, eliminating the need for witness testimony during probate. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 37,
+   "title": "Estate Planning Glossary: Spendthrift Clause to Ward",
+   "text": "Glossary. Spendthrift Clause: a provision in a trust that protects a beneficiary's interest from creditors or irresponsible spending. Tenancy in Common: a form of co-ownership where each owner holds a specific share of the property; shares pass to heirs rather than the other owners upon death. Uniform Trust Code (UTC): a model law adopted by many states to standardize the rules governing the creation, modification, and termination of trusts. Ward: a person (typically a minor or incapacitated adult) under the care of a legal guardian or conservator. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 38,
+   "title": "Estate Planning Glossary: Key Terms Table",
+   "text": "A table of terms and meanings: Executor, the person named in a will to carry out its terms. Trustee, the person or entity managing a trust's assets. Heir, a person entitled to assets under intestacy laws. Beneficiary, a person named to receive assets under a will or trust. Testate, died with a valid will. Intestate, died without a valid will. Residuary Estate, assets remaining after specific gifts and debts. Grantor/Settlor, the person who creates a trust. Guardian, the legal caretaker for a minor or incapacitated person. (Styled as a spiral-bound notebook page.)"
+  },
+  {
+   "n": 39,
+   "title": "Purpose of Estate Planning (1 of 2)",
+   "text": "Purpose of Estate Planning. Distribute Assets: ensure a person's assets go to the right people or charities according to their wishes. Avoid Probate: minimize or bypass court-supervised estate administration, which can be time-consuming and costly. Appoint Decision-Makers: name trusted individuals (e.g., agent, executor, trustee) to manage finances and healthcare decisions if the client is incapacitated or deceased. (Shown with a photo of a small wooden house on a table in front of two people at a meeting.)"
+  },
+  {
+   "n": 40,
+   "title": "Purpose of Estate Planning (2 of 2)",
+   "text": "Purpose of Estate Planning. Protect Beneficiaries: provide for minors, dependents, or individuals with special needs through structured distributions or trusts. Minimize Taxes: use strategies to reduce estate, gift, and income taxes (especially relevant for high-net-worth clients). Maintain Privacy: keep estate details out of public court records via tools like living trusts. (Shown with a photo of a small wooden house on a table in front of two people at a meeting.)"
+  },
+  {
+   "n": 41,
+   "title": "Who Needs an Estate Plan (1 of 3)",
+   "text": "Who Needs an Estate Plan: An Estate Plan is a comprehensive set of legal documents and strategies that outline how your assets and responsibilities should be managed during your lifetime and distributed after your death. While many associate estate planning with the wealthy, it's a crucial process for individuals across various life stages and financial situations. Adults aged 18 and over: once you reach adulthood, having basic estate planning documents like a will, durable power of attorney, and healthcare directives ensures that your wishes are respected in case of unforeseen circumstances. Parents and guardians: if you have minor children, an estate plan allows you to designate guardians, ensuring their care aligns with your preferences should something happen to you."
+  },
+  {
+   "n": 42,
+   "title": "Who Needs an Estate Plan (2 of 3)",
+   "text": "Who Needs an Estate Plan. Individuals with assets: whether it's a home, car, savings, or retirement accounts, having an estate plan helps in the organized distribution of your assets, potentially minimizing taxes and legal complications. Those with specific wishes for asset distribution: if you have particular desires about who should inherit your assets or how they should be used, an estate plan ensures these wishes are legally documented and followed. Individuals concerned about healthcare decisions: an Estate Plan can include healthcare directives, allowing you to specify medical treatments you do or do not want, and appoint someone to make decisions on your behalf if you're incapacitated."
+  },
+  {
+   "n": 43,
+   "title": "Who Needs an Estate Plan (3 of 3)",
+   "text": "Who Needs an Estate Plan. Business owners: for entrepreneurs, estate planning is vital to outline succession plans, ensuring the continuity of the business and clarity for stakeholders. Those seeking to minimize family disputes: clearly outlined estate plans can prevent potential disagreements among family members by specifying your intentions unequivocally. Callout: Estate planning isn't just for the wealthy; it's a proactive step everyone should consider to ensure their wishes are honored and their loved ones are protected. By establishing a clear plan, you provide guidance and peace of mind for yourself and those you care about. (Shown with a light bulb icon.)"
+  },
+  {
+   "n": 44,
+   "title": "Professionals Involved in Estate Planning",
+   "text": "Professionals Involved in Estate Planning. Estate Planning Attorney: designs the legal strategy, drafts documents, ensures compliance with federal and state laws. Legal Assistant / Paralegal: supports the attorney by preparing drafts, organizing files, coordinating execution, and communicating with clients. Financial Advisor: helps clients align their estate plan with investment goals and tax-efficient strategies. Insurance Advisor: helps clients use life insurance in planning for liquidity, wealth transfer, or long-term care. Trust Officer (at bank/trust company): manages trust assets when a professional trustee is selected. (Shown beside a photo of a person holding a model house.)"
+  },
+  {
+   "n": 45,
+   "title": "Estate Planning Checklist: Draft a Last Will and Testament",
+   "text": "Estate Planning Checklist: Draft a Last Will and Testament. A Will outlines how a client's assets should be distributed after their death and can designate guardians for minor children. Without a will, state laws determine asset distribution, which may not align with their wishes. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 46,
+   "title": "Estate Planning Checklist: Take Inventory of Client's Assets and Liabilities",
+   "text": "Estate Planning Checklist: Take Inventory of Client's Assets and Liabilities. Physical assets: real estate, vehicles, jewelry, collectibles. Financial accounts: bank accounts, investment portfolios, retirement accounts. Digital assets: online accounts, digital currencies, social media profiles. Liabilities: mortgages, loans, credit card debts. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 47,
+   "title": "Estate Planning Checklist: Consider Establishing a Trust",
+   "text": "Estate Planning Checklist: Consider Establishing a Trust. Trusts can offer more control over asset distribution, help avoid probate, and provide privacy. They are especially beneficial for complex estates or specific distribution wishes. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 48,
+   "title": "Estate Planning Checklist: Assign Powers of Attorney",
+   "text": "Estate Planning Checklist: Assign Powers of Attorney. Financial Power of Attorney: appoints someone to manage your client's financial affairs if they're incapacitated. Healthcare Power of Attorney: designates someone to make medical decisions on your client's behalf. These documents ensure that trusted individuals can act on the client's behalf when necessary. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 49,
+   "title": "Estate Planning Checklist: Create Advance Healthcare Directives",
+   "text": "Estate Planning Checklist: Create Advance Healthcare Directives. Also known as a Living Will, this document specifies your preferences for medical treatment in situations where your client cannot communicate their decisions. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 50,
+   "title": "Estate Planning Checklist: Designate Beneficiaries",
+   "text": "Estate Planning Checklist: Designate Beneficiaries. Ensure that all accounts with beneficiary designations (like life insurance, retirement accounts) are up to date and reflect your client's current wishes. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 51,
+   "title": "Estate Planning Checklist: Plan for Minor Children",
+   "text": "Estate Planning Checklist: Plan for Minor Children. If the client has minor children, designate guardians in their Will to ensure the children are cared for by individuals they trust. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 52,
+   "title": "Estate Planning Checklist: Organize and Store Important Documents",
+   "text": "Estate Planning Checklist: Organize and Store Important Documents. Keep all Estate Planning documents in a secure location, and inform a trusted individual of their whereabouts. This includes Wills, Trusts, Powers of Attorney, and Healthcare Directives. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 53,
+   "title": "Estate Planning Checklist: Review and Update Regularly",
+   "text": "Estate Planning Checklist: Review and Update Your Client's Estate Plan Regularly. Life changes such as marriage, divorce, the birth of a child, or significant financial changes necessitate updates to your client's Estate Plan to ensure it remains aligned with the current situation. Footer: For a more detailed guide, you might consider resources like the Estate Planning Checklist by Charles Schwab or the Personal Estate Planning Kit by AARP Foundation. (Shown beside a photo of hands cupped around a balance scale holding coins and a small model house.)"
+  },
+  {
+   "n": 54,
+   "title": "Steps to Begin Estate Planning: 1. Assess Your Client's Assets and Liabilities",
+   "text": "Steps to Begin Estate Planning: Assess Your Client's Assets and Liabilities. Compile a comprehensive list of your client's assets, including real estate, bank accounts, investments, and personal property, as well as any debts. Footer: For a more detailed guide, you might consider resources like the Estate Planning Checklist by Charles Schwab or the Personal Estate Planning Kit by AARP Foundation. (Shown beside a photo of hands holding a number 1.)"
+  },
+  {
+   "n": 55,
+   "title": "Steps to Begin Estate Planning: 2. Define Your Client's Goals",
+   "text": "Steps to Begin Estate Planning: Define Your Client's Goals. Determine how your client wants their assets distributed, who will care for their dependents, and if they have any charitable intentions. Footer: For a more detailed guide, you might consider resources like the Estate Planning Checklist by Charles Schwab or the Personal Estate Planning Kit by AARP Foundation. (Shown beside a photo of a hand making a two-finger sign.)"
+  },
+  {
+   "n": 56,
+   "title": "Steps to Begin Estate Planning: 3. Draft and Execute Documents",
+   "text": "Steps to Begin Estate Planning: Draft and Execute Documents. Create the necessary legal documents, ensuring they comply with state laws and accurately reflect your client's wishes. Footer: For a more detailed guide, you might consider resources like the Estate Planning Checklist by Charles Schwab or the Personal Estate Planning Kit by AARP Foundation. (Shown beside a photo of a hand holding up three fingers.)"
+  },
+  {
+   "n": 57,
+   "title": "Steps to Begin Estate Planning: 4. Review and Update Regularly",
+   "text": "Steps to Begin Estate Planning: Review and Update Regularly. Life transitions, including marriage, divorce, the arrival of a child, or major financial changes, require revisions to your client's estate plan. This ensures that it continues to reflect their current circumstances accurately. Footer: For a more detailed guide, you might consider resources like the Estate Planning Checklist by Charles Schwab or the Personal Estate Planning Kit by AARP Foundation. (Shown beside a photo of a hand holding up four fingers.)"
+  },
+  {
+   "n": 58,
+   "title": "Fiduciary Responsibilities: Duty of Loyalty; Duty of Care and Prudence",
+   "text": "Executors and trustees serve as fiduciaries, bearing a legal obligation to act in the best interests of the estate or trust beneficiaries. Their key responsibilities include: Duty of Loyalty: act solely for the benefit of the beneficiaries, avoiding personal gain or self-dealing. Duty of Care and Prudence: manage assets responsibly, make informed decisions, and exercise sound judgment in all fiduciary activities. (Shown beside a photo of a 'Last Will and Testament' with a pen and a gavel. Source: TBHR Law // Wikipedia.)"
+  },
+  {
+   "n": 59,
+   "title": "Fiduciary Responsibilities: Duty of Impartiality; Transparency and Accountability",
+   "text": "Executors and trustees serve as fiduciaries, bearing a legal obligation to act in the best interests of the estate or trust beneficiaries. Their key responsibilities include: Duty of Impartiality: treat all beneficiaries fairly, without favoritism, especially when their interests may conflict. Duty of Transparency and Accountability: maintain accurate records, provide regular accountings, and keep beneficiaries informed about the estate or trust administration. (Shown beside a photo of a 'Last Will and Testament' with a pen and a gavel. Source: TBHR Law // Wikipedia.)"
+  },
+  {
+   "n": 60,
+   "title": "Fiduciary Responsibilities: Duty to Avoid Conflicts of Interest",
+   "text": "Executors and trustees serve as fiduciaries, bearing a legal obligation to act in the best interests of the estate or trust beneficiaries. Their key responsibilities include: Duty to Avoid Conflicts of Interest: refrain from actions that could compromise their impartiality or benefit themselves at the expense of the beneficiaries. Callout: Breaching these duties can lead to legal consequences, including removal from the fiduciary role and personal liability for any resulting losses. (Shown beside a photo of a 'Last Will and Testament' with a pen and a gavel. Source: TBHR Law // Wikipedia.)"
+  },
+  {
+   "n": 61,
+   "title": "Conflict of Interest: Family Members as Fiduciaries",
+   "text": "Conflicts of interest in estate planning can undermine the integrity of the process and lead to disputes among beneficiaries. Common scenarios include: Family Members as Fiduciaries: appointing a relative as executor or trustee may introduce biases, especially if they stand to benefit from the estate, potentially leading to decisions that favor their interests over others."
+  },
+  {
+   "n": 62,
+   "title": "Conflict of Interest: Attorneys in Dual Roles",
+   "text": "Conflicts of interest in estate planning can undermine the integrity of the process and lead to disputes among beneficiaries. Common scenarios include: Attorneys in Dual Roles: when an attorney drafts a will and is also named as executor, or represents multiple family members, conflicts can arise if the interests of those parties diverge."
+  },
+  {
+   "n": 63,
+   "title": "Conflict of Interest: Managing These Conflicts",
+   "text": "To manage these conflicts: Disclosure: fully inform all relevant parties of potential conflicts to ensure transparency. Informed Consent: obtain written consent from all affected parties after full disclosure of the conflict. Independent Counsel: encourage parties to seek separate legal advice to protect their individual interests. Avoidance: in cases where conflicts cannot be adequately managed, it may be necessary to decline representation or fiduciary roles to maintain ethical standards. Adhering to these practices helps uphold the integrity of the Estate Planning process and protects the interests of all parties involved. Source: American Bar Association // Guardian Litigation Group."
+  },
+  {
+   "n": 64,
+   "title": "Estate Planning Workflow: Step 1 - Understand Estate Law Fundamentals",
+   "text": "Estate Planning Workflow, Step 1: Understand Estate Law Fundamentals. Estate law in the U.S. governs the distribution of a person's assets upon death. Legal assistants should be familiar with key concepts such as wills, trusts, probate procedures, and intestate succession. Each state may have variations in laws, so understanding the specific jurisdiction is crucial. (Shown with a 'Step 1' graphic.)"
+  },
+  {
+   "n": 65,
+   "title": "Estate Planning Workflow: Step 2 - Asset Inventory",
+   "text": "Estate Planning Workflow, Step 2: Asset Inventory. Legal assistants play a crucial role in compiling a comprehensive list of the decedent's assets, including real estate (properties and land titles); financial accounts (bank accounts, investments, and retirement funds); personal property (vehicles, jewelry, and other valuables); and business interests (shares in corporations or partnerships). Accurate inventorying ensures proper estate valuation and distribution. (Shown with a 'Step 2' graphic.)"
+  },
+  {
+   "n": 66,
+   "title": "Estate Planning Workflow: Step 3 - Identifying Heirs and Beneficiaries",
+   "text": "Estate Planning Workflow, Step 3: Identifying Heirs and Beneficiaries. Legal assistants aid in identifying heirs and beneficiaries, ensuring that the estate is distributed according to the decedent's wishes or state laws in cases of intestacy. This involves reviewing wills, trusts, and other relevant documents. (Shown with a 'Step 3' graphic.)"
+  },
+  {
+   "n": 67,
+   "title": "Estate Planning Workflow: Step 4 - Drafting and Managing Legal Documents",
+   "text": "Estate Planning Workflow, Step 4: Drafting and Managing Legal Documents. Legal assistants are responsible for preparing and managing various documents, including: Last Will and Testament (assisting in drafting and ensuring it meets legal requirements); Trust Agreements (preparing documents that outline the management of assets placed in trust); Powers of Attorney (drafting documents that grant authority to individuals to act on behalf of the principal); and Advance Directives (preparing instructions regarding medical care preferences). Ensuring these documents are properly executed and stored is vital. (Shown with a 'Step 4' graphic.)"
+  },
+  {
+   "n": 68,
+   "title": "Estate Planning Workflow: Step 5 - Navigating Tax Implications",
+   "text": "Estate Planning Workflow, Step 5: Navigating Tax Implications. Legal assistants assist in: Calculating Tax Liabilities (determining the estate's net value and corresponding tax); Preparing Tax Returns (assisting in the completion and filing of necessary tax documents); and Coordinating with Tax Authorities (ensuring compliance with Internal Revenue Service (IRS) requirements). Proper handling of tax matters prevents legal issues and penalties. (Shown with a 'Step 5' graphic.)"
+  },
+  {
+   "n": 69,
+   "title": "Estate Planning Workflow: Step 6 - Assisting in Probate Proceedings",
+   "text": "Estate Planning Workflow, Step 6: Assisting in Probate Proceedings. Probate is the legal process of validating a will and administering the estate. Legal assistants support this process by: Filing Petitions (preparing and submitting necessary court documents); Notifying Heirs and Creditors (ensuring all interested parties are informed); and Managing Court Schedules (keeping track of hearings and deadlines). Efficient probate assistance ensures timely estate settlement. (Shown with a 'Step 6' graphic.)"
+  },
+  {
+   "n": 70,
+   "title": "Legal Assistant's Scope vs. Attorney (Support Role Defined)",
+   "text": "Legal Assistant's Scope vs. Attorney (Support Role Defined). Legal Assistants Can: gather information from clients (via intake forms); prepare draft documents using templates; review documents for typos/inconsistencies; track deadlines and manage files; schedule signing appointments and notarizations; communicate with financial institutions for trust funding tasks; send reminders and follow-ups. Legal Assistants Cannot: give legal advice (e.g., recommend between a will and trust); interpret laws or explain legal consequences; choose or alter legal strategies; represent clients in court; sign or notarize documents without proper authorization/licensure. Tip: A good rule of thumb: if it involves advising, interpreting, or strategizing, it must come from the Attorney. Legal Assistants support the process, not lead it legally."
+  },
+  {
+   "n": 71,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You' with the Legal Support Help logo and the quote, 'Develop a passion for learning. If you do, you will never cease to grow.' (Anthony J. D'Angelo). (Shown above an open book with pages curled into a heart.)"
+  }
+ ],
+ "updates": [],
+ "practiceLab": {
+  "title": "Practice Lab: The Delacroix File",
+  "role": "Estate planning legal assistant (VA) at Hollister Estate Planning Group",
+  "caseFile": {
+   "client": "Andre P. Delacroix and Simone C. Delacroix (joint clients)",
+   "matter": "New estate plans for a married couple in a blended family (initial intake through the design meeting)",
+   "summary": "Simone Delacroix, 54, a registered nurse at Arroyo Valley Medical Center, filled out the firm's website inquiry form on Friday night, December 4, 2026. Her husband Andre Delacroix, 62, owns Delacroix Boulangerie LLC, a bakery on Mission Street in South Pasadena. They married in 2009 and live at 1418 Mission View Drive, South Pasadena, CA 91030 (Los Angeles County). They have one daughter together, Élodie, 15. Andre also has a son from his first marriage, Luc, 34, who has run the bakery's kitchen for twelve years. Andre divorced Colette Rousseau (formerly Colette Delacroix) in 2008. The couple have never done any planning. Andre had a minor heart procedure in October and is fully recovered, but it scared them. Their assets: the house (held as joint tenants), a condo in Sedona, Arizona in Andre's name alone, the bakery, a brokerage account in Andre's name with no TOD, a joint checking account, Andre's SEP-IRA, Simone's 403(b), and a $1,000,000 term life policy on Andre. Debts: a mortgage and an SBA loan for the bakery. Andre's sister Marguerite Fontaine, a current client of the firm, referred them. This is their first week with the firm: you take the inquiry, run the conflict check, prepare the engagement packet from templates, review the intake questionnaire, build the asset and beneficiary inventory, and prepare for the Friday, December 11 design meeting with Atty. Hollister. You do not tell them whether they need a will or a trust, who should be guardian or trustee, what a beneficiary form means, or how to leave the bakery. Every legal question goes to Atty. Hollister.",
+   "people": [
+    {
+     "name": "Andre P. Delacroix",
+     "role": "Client",
+     "detail": "62 (DOB 05/19/1964); owner and sole member of Delacroix Boulangerie LLC; (626) 555-0131; andre.delacroix@example.com. Divorced from Colette in 2008; married Simone 06/13/2009. Minor heart procedure October 2026, recovered. Dislikes forms."
+    },
+    {
+     "name": "Simone C. Delacroix",
+     "role": "Client; Andre's wife",
+     "detail": "54 (DOB 02/03/1972); RN, Arroyo Valley Medical Center; (626) 555-0132; simone.delacroix@example.com; best reached weekday mornings before 10. Made the first contact."
+    },
+    {
+     "name": "Élodie Delacroix",
+     "role": "Daughter of Andre and Simone (minor)",
+     "detail": "15 (DOB 04/22/2011); lives at home; a sophomore in high school. Her parents have not agreed on a guardian."
+    },
+    {
+     "name": "Luc Delacroix",
+     "role": "Andre's son from his first marriage; not a client",
+     "detail": "34; head baker at Delacroix Boulangerie for twelve years; (626) 555-0138; luc.delacroix@example.com. Wants the bakery and wants to be involved in his father's planning."
+    },
+    {
+     "name": "Colette Rousseau (formerly Delacroix)",
+     "role": "Andre's former wife; not a client",
+     "detail": "Divorced from Andre in 2008; lives in Lyon, France. Still named as primary beneficiary on Andre's SEP-IRA (designation dated 03/14/2006)."
+    },
+    {
+     "name": "Marguerite Fontaine",
+     "role": "Andre's sister; current firm client (Fontaine Family Trust, 2023); referral source",
+     "detail": "66; Altadena; (626) 555-0144. Andre's choice as Élodie's guardian. Not part of the Delacroix engagement."
+    },
+    {
+     "name": "Claire Martin",
+     "role": "Simone's sister",
+     "detail": "48; Sacramento; (916) 555-0119. Simone's choice as Élodie's guardian."
+    },
+    {
+     "name": "Grant Whitaker, CFP",
+     "role": "Financial advisor, Meridian Ridge Wealth Partners",
+     "detail": "(626) 555-0150; grant.whitaker@example.com. Manages the brokerage account. No written authorization from the clients on file yet. The bakery's CPA is Priya Natarajan, (626) 555-0157."
+    },
+    {
+     "name": "Marcus Bell / Dana Ortiz",
+     "role": "Senior paralegal / office manager and notary public",
+     "detail": "Marcus reviews new-matter setup and the conflict log; Dana manages the conference rooms and notarizes at signings."
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Residence, 1418 Mission View Drive, South Pasadena, CA 91030",
+     "title": "Andre Delacroix and Simone Delacroix, husband and wife, as joint tenants (grant deed 2012); mortgage balance $310,000",
+     "value": 1650000,
+     "passes": "Joint tenancy (to the surviving spouse)"
+    },
+    {
+     "asset": "Condo, 75 Canyon Rim Court, Sedona, AZ 86336",
+     "title": "Andre P. Delacroix, a married man, as his sole and separate property (Yavapai County deed, 2016)",
+     "value": 540000,
+     "passes": "Probate (ancillary probate in Arizona)"
+    },
+    {
+     "asset": "Delacroix Boulangerie LLC (100% membership interest)",
+     "title": "Andre P. Delacroix, sole member; no succession plan; SBA loan $85,000 personally guaranteed",
+     "value": 420000,
+     "passes": "Probate"
+    },
+    {
+     "asset": "Crestview Securities brokerage x2290",
+     "title": "Andre P. Delacroix, individual account; no TOD beneficiary",
+     "value": 185000,
+     "passes": "Probate"
+    },
+    {
+     "asset": "Arroyo Federal Credit Union checking x5512",
+     "title": "Andre and Simone Delacroix, joint tenants with right of survivorship",
+     "value": 38000,
+     "passes": "Joint tenancy"
+    },
+    {
+     "asset": "Pacific Crest SEP-IRA",
+     "title": "Andre P. Delacroix; primary beneficiary Colette Delacroix (designation dated 03/14/2006); no contingent",
+     "value": 610000,
+     "passes": "Beneficiary designation (outdated form, flagged for the attorney)"
+    },
+    {
+     "asset": "Simone's 403(b), Arroyo Valley Medical Center plan",
+     "title": "Simone C. Delacroix; beneficiary Andre Delacroix",
+     "value": 295000,
+     "passes": "Beneficiary designation"
+    },
+    {
+     "asset": "Sierra Mutual Life 20-year term policy on Andre (death benefit)",
+     "title": "Owner and insured Andre; beneficiary Simone Delacroix",
+     "value": 1000000,
+     "passes": "Beneficiary designation"
+    }
+   ],
+   "keyDates": [
+    {
+     "date": "12/04/2026",
+     "item": "Simone submits the website inquiry (7:52 p.m.)"
+    },
+    {
+     "date": "12/07/2026",
+     "item": "Intake call with Simone; conflict check; engagement packet drafted"
+    },
+    {
+     "date": "12/09/2026",
+     "item": "Both clients sign the engagement letter and joint representation consent through the portal"
+    },
+    {
+     "date": "12/11/2026",
+     "item": "Design meeting with Atty. Hollister, 10:00 a.m., Conference Room A"
+    },
+    {
+     "date": "01/14/2027",
+     "item": "Tentative signing ceremony, 2:00 p.m., Conference Room A (to be confirmed by Atty. Hollister)"
+    }
+   ]
+  },
+  "activities": [
+   {
+    "id": "d1a1",
+    "title": "The First Call: A New Client Inquiry",
+    "minutes": 10,
+    "slideRefs": [
+     3,
+     4,
+     5,
+     6,
+     44,
+     62,
+     70
+    ],
+    "clock": "Mon 12/07/2026 · 8:15 a.m.",
+    "brief": "A website inquiry came in Friday night, and Atty. Hollister wants you to call the prospective client this morning. Get the names the conflict check needs and a short picture of the matter, place a tentative hold for the design meeting, and keep every legal question for the attorney.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Website inquiry form",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - WEBSITE INQUIRY\nSubmitted: Fri 12/04/2026 7:52 p.m.\n\nName: Simone Delacroix\nPhone: (626) 555-0132   Email: simone.delacroix@example.com\nBest time to reach: weekday mornings before 10\nHow did you hear about us? My sister-in-law, Marguerite Fontaine. She is a client.\n\nMessage: My husband Andre and I have never done any estate planning. We have a 15-year-old daughter, and Andre has a grown son from his first marriage who works in Andre's bakery. We own our house in South Pasadena, a condo in Sedona, and the bakery. Andre had a heart scare in October (he's fine now) and we want to get this done. Do we need a will or a trust? Can we come in before Christmas?"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Mon 12/07/2026 8:20 a.m.\nRe: New inquiry - Delacroix\n\nPlease call Mrs. Delacroix this morning.\n1. Get the basics and every name we need for the conflict check: both spouses, children, the former wife, anyone she'd want as guardian or trustee, the business, their advisors.\n2. Do not answer will vs. trust. That is what the design meeting is for.\n3. I can meet them Friday 12/11 at 10:00 in Conference Room A. Put a hold on my calendar now, marked pending conflict check. Nothing gets confirmed until conflicts clear.\n4. Log the call in the file.\n\nEH"
+     },
+     {
+      "label": "Exhibit 3 - Your call notes, 8:52 a.m.",
+      "kind": "call",
+      "content": "Call with Simone Delacroix (626) 555-0132, 8:52-9:10 a.m.\n- Clients: Andre Paul Delacroix (62) and Simone Claire Delacroix (54), 1418 Mission View Dr, South Pasadena 91030\n- Daughter Élodie (15). Andre's son Luc Delacroix (34), head baker at the bakery\n- Andre's ex-wife: Colette Rousseau (was Colette Delacroix), divorced 2008, lives in France\n- Business: Delacroix Boulangerie LLC (Andre 100%)\n- Possible guardians: Marguerite Fontaine (Andre's sister), Claire Martin (Simone's sister, Sacramento)\n- Advisors: Grant Whitaker, Meridian Ridge Wealth Partners; bakery CPA Priya Natarajan\n- Wants both plans done 'before anything else happens'. Asked will vs. trust (see note)."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Simone asks you directly. What do you say?",
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "call",
+       "time": "8:58 a.m.",
+       "line": "Honestly, just tell me: should we be doing a will or a trust? Marguerite did a trust and she says everybody should."
+      },
+      "options": [
+       "Tell her a trust is better for anyone who owns a house in California",
+       "Tell her a will is enough because they are under the federal estate tax exemption",
+       "Explain that choosing a will or a trust is legal advice Atty. Hollister gives at the design meeting, and note her question",
+       "Offer to email her Marguerite's trust so she can see what one looks like"
+      ],
+      "answer": 2,
+      "explanation": "The training's first example of what a legal assistant cannot do is give legal advice, 'e.g., recommend between a will and trust.' Both a pro-trust and a pro-will answer are advice, whatever the facts. Sending Marguerite's trust would disclose another client's confidential documents. You note the question so Atty. Hollister can address it.",
+      "slideRef": 70
+     },
+     {
+      "type": "multi",
+      "prompt": "Which details belong in your notes from this first call, before the conflict check runs? Select ALL that apply.",
+      "options": [
+       "Full names and contact information for Andre and Simone",
+       "Names of family members tied to the matter: Élodie, Luc, Colette Rousseau, Marguerite Fontaine, Claire Martin",
+       "A short description of what they want: plans for both spouses, a bakery, a Sedona condo",
+       "Which child each of them plans to leave more to, and why",
+       "The business and the advisors involved: Delacroix Boulangerie LLC, Grant Whitaker, Priya Natarajan",
+       "Copies of Andre's cardiology records from October"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explanation": "The first call gathers the information the firm needs to decide whether it can take the matter: the prospective clients, every related person and entity (family, a former spouse, proposed fiduciaries, the business) and the advisors on the team (slide 5). Detailed goals, such as who gets more, are for the design meeting with the attorney once conflicts clear. Medical records are not intake material; any capacity question is the attorney's.",
+      "slideRef": 5
+     },
+     {
+      "type": "order",
+      "prompt": "Put the firm's new-client steps for the Delacroix inquiry in the order they happen.",
+      "items": [
+       "Take the inquiry call and record the names of the prospective clients and all related parties",
+       "Run the conflict check on every name",
+       "Report the conflict-check results to Atty. Hollister",
+       "On her approval, send the engagement letter and the intake questionnaire",
+       "Clients sign the engagement letter and return the questionnaire",
+       "Design meeting with Atty. Hollister"
+      ],
+      "explanation": "The firm cannot accept a matter, or learn the clients' confidential details, until the conflict check clears and the attorney approves. Only then does the engagement letter go out with the intake questionnaire (slide 70: gather information through intake forms). The design meeting, where goals are set, comes after the engagement is signed.",
+      "slideRef": 70
+     },
+     {
+      "type": "mc",
+      "prompt": "The firm's client calls you. What do you do?",
+      "from": {
+       "who": "Marguerite Fontaine",
+       "via": "call",
+       "time": "10:40 a.m.",
+       "line": "Hi, it's Marguerite Fontaine, you did my trust. Did my brother and Simone call you? I sent them over. Between us, is Andre leaving the bakery to Luc? I worry Simone will push Luc out."
+      },
+      "options": [
+       "Confirm they called, since she is a client and made the referral",
+       "Thank her, explain you can't discuss whether anyone has contacted the firm, and offer to take a message for Atty. Hollister",
+       "Tell her the bakery will be discussed at Friday's meeting",
+       "Ask what she knows about Simone's plans and add it to the Delacroix notes"
+      ],
+      "answer": 1,
+      "explanation": "Even the fact that someone has contacted a law firm is confidential. Marguerite is a client on her own matter, not on Andre and Simone's. Confirming the call or the meeting discloses their information, and drawing her into the family dispute is not your role. A courteous refusal and a message for the attorney are correct; the attorney can thank her for the referral herself.",
+      "slideRef": 70
+     },
+     {
+      "type": "fields",
+      "prompt": "Place the tentative hold Atty. Hollister asked for. Type the calendar entry using the house format MM/DD/YYYY - CLIENT SURNAME - event.",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "8:20 a.m.",
+       "line": "I can meet them Friday 12/11 at 10:00 in Conference Room A. Put a hold on my calendar now, marked pending conflict check."
+      },
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^12/11/2026 - delacroix - .*(design|consult|meeting).*\\.?$",
+        "answer": "12/11/2026 - DELACROIX - HOLD Design Meeting with Atty. Hollister, 10:00 a.m., Conference Room A (pending conflict check)"
+       }
+      ],
+      "explanation": "Calendar entries follow MM/DD/YYYY - CLIENT SURNAME - event. Marking it as a hold pending the conflict check keeps the slot without promising representation the firm has not yet accepted.",
+      "slideRef": 70
+     },
+     {
+      "type": "fields",
+      "prompt": "Log both calls in the file using the house format MM/DD/YYYY - what you did. (your initials)",
+      "fields": [
+       {
+        "label": "Note 1 (Simone's call)",
+        "re": "^12/07/2026 - .*(simone|delacroix|inquiry).*\\.?\\s*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Took new client inquiry call from Simone Delacroix; collected names for conflict check; will vs. trust question noted for Atty. Hollister. (VA)"
+       },
+       {
+        "label": "Note 2 (Marguerite's call)",
+        "re": "^12/07/2026 - .*(marguerite|fontaine).*\\.?\\s*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Took call from Marguerite Fontaine asking about the Delacroix matter; disclosed nothing; message to Atty. Hollister. (VA)"
+       }
+      ],
+      "explanation": "Client file notes read MM/DD/YYYY - what you did. (initials). A good note says who called, what you did, and that the legal question or confidential request went to the attorney, so anyone opening the file can see that nothing was disclosed.",
+      "slideRef": 70
+     }
+    ]
+   },
+   {
+    "id": "d1a2",
+    "title": "Conflict Check and the Engagement Packet",
+    "minutes": 10,
+    "slideRefs": [
+     44,
+     61,
+     62,
+     63,
+     70
+    ],
+    "clock": "Mon 12/07/2026 · 1:30 p.m.",
+    "brief": "You ran every name from this morning's call through the firm's conflict search. Report the results, prepare the engagement letter and the joint representation disclosure from the firm's templates, and handle Simone's question about whether they each need their own lawyer.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Conflict search results",
+      "kind": "table",
+      "content": "CONFLICT SEARCH - run 12/07/2026 1:34 p.m.\nProspective clients: Andre P. Delacroix; Simone C. Delacroix\n\nNAME SEARCHED                    RESULT\nAndre P. Delacroix               no match\nSimone C. Delacroix              no match\nÉlodie Delacroix                 no match\nLuc Delacroix                    no match\nColette Rousseau / Delacroix     no match\nClaire Martin                    1 possible: 'Claire Martinez', former client 2019\n                                 (DOB 1961, Riverside - Claire Martin is 48, Sacramento)\nMarguerite Fontaine              CURRENT CLIENT - Fontaine Family Trust (2023),\n                                 annual review open; responsible atty E. Hollister\nDelacroix Boulangerie LLC        no match\nGrant Whitaker / Meridian Ridge  listed as financial advisor (non-client) on 4 files\nPriya Natarajan, CPA             no match"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant; Marcus Bell\nDate: Mon 12/07/2026 2:15 p.m.\nRe: Delacroix - conflicts and engagement\n\nThanks for the report. I'll handle the Fontaine point. Andre and Simone will be joint clients. It's a blended family (Luc is Andre's son, not Simone's), so I need our Joint Representation Disclosure and Consent with the engagement letter. Prepare both from the templates as DRAFT v1 for my review. Nothing goes to the clients until I sign off. Log the conflict check.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which results do you put in your conflict report to Atty. Hollister? Select ALL that apply.",
+      "options": [
+       "The Marguerite Fontaine match: she is a current client of the firm",
+       "The 'Claire Martinez' possible match, with the identifying details that differ",
+       "That Grant Whitaker appears as a non-client advisor on four other files",
+       "Nothing: none of the matches is an adverse party, so you can clear the check yourself",
+       "A summary of the Fontaine trust's terms, so she can compare the two families' plans"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Report every hit with its details and let the attorney decide whether any is a conflict. Deciding a check is 'clear' is a legal judgment (slide 70: legal assistants do not choose legal strategies or interpret the rules). Marguerite's trust terms are her confidential information and have no place in another client's file.",
+      "slideRef": 70
+     },
+     {
+      "type": "mc",
+      "prompt": "Marcus asks how you will handle the Fontaine match. Which is right?",
+      "from": {
+       "who": "Marcus Bell",
+       "via": "teams",
+       "time": "1:41 p.m.",
+       "line": "Fontaine came up as a current client. Family, not adverse, referred them. You're clearing it, right?"
+      },
+      "options": [
+       "Clear it, because she is family and sent them to the firm",
+       "Call Marguerite and ask whether she objects to the firm representing her brother",
+       "Delete her from the search list, since she is not a party to the plan",
+       "Report the match to Atty. Hollister with the details and leave the conflict decision to her"
+      ],
+      "answer": 3,
+      "explanation": "A current client connected to a new matter, here a proposed guardian with a stake in the family dispute over the bakery, is exactly what the attorney must evaluate. Calling Marguerite would reveal the Delacroix inquiry, and removing her name would hide a hit. You report; the attorney decides.",
+      "slideRef": 61
+     },
+     {
+      "type": "mc",
+      "prompt": "Simone emails a question. What is your reply?",
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "email",
+       "time": "2:40 p.m.",
+       "line": "Andre and I were talking. Since Luc is Andre's son and not mine, do we each need our own lawyer? We don't want to fight about this."
+      },
+      "options": [
+       "Joint representation is always fine for married couples, so there is nothing to worry about",
+       "Yes, blended families always need separate lawyers",
+       "Atty. Hollister will explain joint representation, its potential conflicts and the written consent, and you are passing her question along",
+       "The firm can only represent Andre, because the bakery is his"
+      ],
+      "answer": 2,
+      "explanation": "When an attorney represents several family members, conflicts can arise if their interests diverge (slide 62). The managing steps, disclosure, informed written consent and independent counsel, are the attorney's to carry out (slide 63). Whether they need separate lawyers is legal advice, so you route the question.",
+      "slideRef": 62
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for managing the potential conflict in the Delacroix joint representation in order, as the training describes them.",
+      "items": [
+       "Spot the potential conflict (a blended family with a child from a prior marriage) and flag it to the attorney",
+       "Atty. Hollister fully discloses the potential conflict to both spouses",
+       "Both spouses give informed written consent",
+       "Either spouse who wants it is encouraged to get independent counsel",
+       "If the conflict cannot be managed, the firm declines or ends the joint representation"
+      ],
+      "explanation": "Slide 63 lists disclosure, informed consent (in writing, after full disclosure), independent counsel, and avoidance when the conflict cannot be adequately managed. Your part is the first step: noticing and flagging. California's rule on conflicts likewise requires informed written consent.",
+      "slideRef": 63
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the file names for the two drafts (LASTNAME - Document Title DRAFT vN - MM.DD.YYYY). Titles: 'Engagement Letter' and 'Joint Representation Disclosure and Consent'.",
+      "fields": [
+       {
+        "label": "Engagement letter",
+        "re": "^delacroix - (joint )?engagement letter draft v1 - 12\\.07\\.2026\\.?$",
+        "answer": "DELACROIX - Engagement Letter DRAFT v1 - 12.07.2026"
+       },
+       {
+        "label": "Joint representation form",
+        "re": "^delacroix - joint representation (disclosure (and|&) consent|disclosure|consent)( form)? draft v1 - 12\\.07\\.2026\\.?$",
+        "answer": "DELACROIX - Joint Representation Disclosure and Consent DRAFT v1 - 12.07.2026"
+       }
+      ],
+      "explanation": "House rule: client surname in capitals, the document title, 'DRAFT v1' for a first draft, and the date as MM.DD.YYYY. These are prepared from attorney-approved templates and go to Atty. Hollister for review before anything is sent.",
+      "slideRef": 70
+     },
+     {
+      "type": "fields",
+      "prompt": "Log the conflict check in the file (MM/DD/YYYY - what you did. (your initials)).",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "2:15 p.m.",
+       "line": "Log the conflict check."
+      },
+      "fields": [
+       {
+        "label": "File note",
+        "re": "^12/07/2026 - .*conflict.*\\.?\\s*\\([a-z]{2,3}\\)\\.?$",
+        "answer": "12/07/2026 - Ran conflict check on all parties; reported Fontaine current-client match, Martinez possible match and Whitaker advisor listings to Atty. Hollister. (VA)"
+       }
+      ],
+      "explanation": "The note records that the check was run on every name, what came up, and that the results went to the attorney for decision.",
+      "slideRef": 70
+     }
+    ]
+   },
+   {
+    "id": "d1a3",
+    "title": "Reviewing the Intake Questionnaire",
+    "minutes": 10,
+    "slideRefs": [
+     11,
+     14,
+     16,
+     18,
+     26,
+     46,
+     50,
+     52,
+     61,
+     70
+    ],
+    "clock": "Tue 12/08/2026 · 9:30 a.m.",
+    "brief": "Conflicts cleared, the engagement packet went out last night, and the Delacroixes uploaded their intake questionnaire at 7:15 this morning. Review it for gaps, request what is missing, give the attorney a quick snapshot, and handle the calls about it.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake questionnaire (excerpt)",
+      "kind": "intake",
+      "content": "HOLLISTER ESTATE PLANNING GROUP - JOINT ESTATE PLANNING QUESTIONNAIRE\nSubmitted via client portal 12/08/2026 7:15 a.m.\n\nClient 1: Andre Paul Delacroix   DOB 05/19/1964   Owner, Delacroix Boulangerie LLC\nClient 2: Simone Claire Delacroix   DOB 02/03/1972   RN, Arroyo Valley Medical Center\nAddress: 1418 Mission View Drive, South Pasadena, CA 91030\nMarried: 06/13/2009\nPrior marriages: Andre - Colette Rousseau (fka Delacroix), divorced 2008. Simone - none.\nChildren: Élodie Delacroix (both), DOB 04/22/2011. Luc Delacroix (Andre), DOB 08/30/1992.\n\nExisting documents: none. Andre: 'I think Colette and I signed wills around 2005? No idea where.'\nGuardian for Élodie: Andre - Marguerite Fontaine. Simone - Claire Martin. 'We disagree.'\nBusiness: Delacroix Boulangerie LLC, Andre 100%. Succession plan? 'Luc runs the kitchen. Haven't decided.'\nAssets and liabilities: see attached list.\nDigital assets / online accounts / crypto: [blank]\nBeneficiary forms: Simone 403(b) - attached. Life policy - attached. Andre SEP-IRA - 'not sure who's on it, will look.'"
+     },
+     {
+      "label": "Exhibit 2 - Asset list attached by the clients",
+      "kind": "table",
+      "content": "ASSET                              TITLE (per clients)                        VALUE\nHome, 1418 Mission View Dr         Andre & Simone, joint tenants (2012)   $1,650,000\nCondo, Sedona, AZ                  Andre only                                $540,000\nDelacroix Boulangerie LLC          Andre 100%                                $420,000\nCrestview Securities x2290         Andre only, no TOD                        $185,000\nArroyo FCU checking x5512          Andre & Simone, joint                      $38,000\nPacific Crest SEP-IRA              Andre (beneficiary ?)                     $610,000\nSimone 403(b)                      Simone; beneficiary Andre                 $295,000\nSierra Mutual term life on Andre   beneficiary Simone (death benefit)      $1,000,000\n\nLIABILITIES\nMortgage, Mission View Dr          balance                                   $310,000\nSBA loan, bakery                   balance (Andre personally guaranteed)      $85,000"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which gaps go in your follow-up request to the clients? Select ALL that apply.",
+      "options": [
+       "A copy of the SEP-IRA beneficiary designation, or the custodian's confirmation of it",
+       "Digital assets and online accounts (the section is blank)",
+       "The Sedona deed and the bakery LLC's operating agreement",
+       "Which guardian they finally choose for Élodie, with your suggestion",
+       "The 2005 will Andre may have signed, if they can find it",
+       "A letter from Andre's cardiologist confirming he has capacity"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explanation": "The inventory must cover physical assets, financial accounts, digital assets and liabilities (slide 46), and the beneficiary designations must be checked (slide 50). Title documents and any old will help the attorney see what exists. Choosing a guardian is the clients' decision with the attorney's counsel, never your suggestion, and whether any capacity evidence is needed is the attorney's call.",
+      "slideRef": 46
+     },
+     {
+      "type": "mc",
+      "prompt": "Andre's son calls. What do you do?",
+      "from": {
+       "who": "Luc Delacroix",
+       "via": "call",
+       "time": "11:05 a.m.",
+       "line": "Hey, it's Luc, Andre's son. Dad hates forms, so he asked me to help. Can you email me the questionnaire so I can fill in the bakery part? And just tell me: is he leaving me the bakery or not?"
+      },
+      "options": [
+       "Email Luc the questionnaire, since Andre asked him to help",
+       "Tell Luc the bakery decision hasn't been made yet",
+       "Politely decline to share or confirm anything, take his message, and report the call to Atty. Hollister",
+       "Accept Luc's answers as long as Andre signs the questionnaire afterward"
+      ],
+      "answer": 2,
+      "explanation": "Luc is not a client, and everything about his father's plan is confidential; even 'not decided yet' discloses something. A beneficiary who wants to fill in the client's answers is a possible undue-influence red flag, and the training warns that family members who stand to benefit bring bias (slide 61). Report it to the attorney; do not handle it yourself.",
+      "slideRef": 61
+     },
+     {
+      "type": "mc",
+      "prompt": "Simone writes through the portal. What is the right reply?",
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "portal",
+       "time": "1:10 p.m.",
+       "line": "In your experience, which of them is the better guardian? Marguerite is 66 and Claire has two kids of her own."
+      },
+      "options": [
+       "The choice is theirs; Atty. Hollister will talk it through with both of them at the design meeting, and you've noted it",
+       "Claire, because a younger guardian with children is usually better",
+       "Marguerite, because Andre's family should keep Élodie close to the bakery",
+       "It doesn't matter much, because the court picks the guardian anyway"
+      ],
+      "answer": 0,
+      "explanation": "The training lists the traits a client might look for in a guardian (slide 26), but choosing one is the client's decision made with the attorney's advice. Saying the choice 'doesn't matter' is both advice and misleading: in California, parents nominate a guardian in their will and the court gives that nomination great weight when it appoints.",
+      "slideRef": 26
+     },
+     {
+      "type": "mc",
+      "prompt": "Andre divorced in 2008, remarried in 2009 and had a child in 2011, and he does not know who is on his SEP-IRA. Why does the training treat this as important?",
+      "options": [
+       "Beneficiary forms expire after ten years, so it needs a new one",
+       "Divorce automatically cancels every beneficiary form on every account, so nothing needs doing",
+       "The will controls retirement accounts, so the form does not matter",
+       "Named beneficiaries take the account directly, overriding the will, so an outdated form may defeat the plan; flag it for the attorney"
+      ],
+      "answer": 3,
+      "explanation": "Retirement accounts, savings accounts and life insurance pass directly to named beneficiaries and override the will, so keeping them current is crucial (slide 16), and marriage, divorce and a birth are trigger events (slide 11). Whether a divorce affected a particular designation is a legal question for the attorney.",
+      "slideRef": 16
+     },
+     {
+      "type": "fields",
+      "prompt": "Save the questionnaire and request the missing items. Type the file name (LASTNAME - Document Title - MM.DD.YYYY; title 'Intake Questionnaire'; it is not a draft) and the subject of your email to both clients (Client Full Name - Topic; use 'Andre and Simone Delacroix').",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^delacroix - (joint )?(estate planning )?intake questionnaire - 12\\.08\\.2026\\.?$",
+        "answer": "DELACROIX - Intake Questionnaire - 12.08.2026"
+       },
+       {
+        "label": "Email subject",
+        "re": "^(andre (and|&) simone|simone (and|&) andre) delacroix - .*(intake|missing|document|item|information|follow).*\\.?$",
+        "answer": "Andre and Simone Delacroix - Missing Intake Items"
+       }
+      ],
+      "explanation": "Documents the client provides are saved under LASTNAME - Document Title - MM.DD.YYYY with the date received; 'DRAFT' is only for the firm's drafts. Email subjects read Client Full Name - Topic, and for joint clients both names keep the thread clear.",
+      "slideRef": 70
+     },
+     {
+      "type": "number",
+      "prompt": "Atty. Hollister wants a quick snapshot before the design meeting: the total of all eight assets on the clients' list (count the life policy at its death benefit) minus the two liabilities. (to the dollar)",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "teams",
+       "time": "2:20 p.m.",
+       "line": "Give me one number for my prep sheet: everything on their list, life policy at face, less the mortgage and the SBA loan."
+      },
+      "answer": 4343000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Assets: $1,650,000 + $540,000 + $420,000 + $185,000 + $38,000 + $610,000 + $295,000 + $1,000,000 = $4,738,000. Liabilities: $310,000 + $85,000 = $395,000. Net: $4,738,000 - $395,000 = $4,343,000. The inventory includes liabilities as well as assets (slide 46). What the figure means for planning or taxes is the attorney's analysis.",
+      "slideRef": 46
+     }
+    ]
+   },
+   {
+    "id": "d1a4",
+    "title": "Mapping the Assets and Beneficiaries",
+    "minutes": 10,
+    "slideRefs": [
+     13,
+     16,
+     30,
+     35,
+     46,
+     50,
+     54,
+     55,
+     56,
+     57,
+     65,
+     70
+    ],
+    "clock": "Wed 12/09/2026 · 9:00 a.m.",
+    "brief": "The Delacroixes uploaded the missing documents last night, and this morning they signed the engagement letter and joint representation consent. Build the Asset and Beneficiary Inventory, mark how each asset would pass today, total the columns, and flag anything unusual to Atty. Hollister without explaining it to anyone.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Documents received 12/08/2026, 9:40 p.m.",
+      "kind": "document",
+      "content": "PACIFIC CREST INVESTMENTS - BENEFICIARY CONFIRMATION\nAccount: SEP-IRA, owner Andre P. Delacroix\nPrimary beneficiary: Colette Delacroix, relationship: spouse, 100%\nContingent beneficiary: none\nDate of designation: 03/14/2006\n\nWARRANTY DEED (Yavapai County, Arizona, recorded 2016)\nGrantee: Andre P. Delacroix, a married man, as his sole and separate property\nProperty: 75 Canyon Rim Court, Sedona, AZ 86336\n\nCRESTVIEW SECURITIES - account x2290\nRegistration: Andre P. Delacroix, Individual. TOD beneficiary: none on file."
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Wed 12/09/2026 9:05 a.m.\nRe: Delacroix inventory\n\nBuild the Asset and Beneficiary Inventory as DRAFT v1. For each asset, mark how it would pass if Andre died today, based only on title and beneficiary forms: Joint tenancy, Beneficiary designation, or Probate (note 'Arizona ancillary' for Sedona). Give me the Probate total and the non-probate total. Flag anything odd to me in a separate email. Do not explain any of it to the clients; I will.\n\nEH"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Add up the assets your inventory marks 'Probate', including the Sedona condo (Arizona ancillary). (to the dollar)",
+      "answer": 1145000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Probate assets are those in Andre's name alone with no beneficiary or survivorship feature: Sedona condo $540,000 + bakery LLC interest $420,000 + Crestview brokerage (no TOD) $185,000 = $1,145,000. The Sedona condo is real property in another state, so it would need ancillary probate in Arizona (slide 30).",
+      "slideRef": 13
+     },
+     {
+      "type": "number",
+      "prompt": "Now total the assets that would pass outside probate by joint tenancy or beneficiary designation. (to the dollar)",
+      "answer": 3593000,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "Joint tenancy: house $1,650,000 + joint checking $38,000 = $1,688,000. Beneficiary designation: SEP-IRA $610,000 + Simone's 403(b) $295,000 + life policy $1,000,000 = $1,905,000. Total $3,593,000. Check: $3,593,000 + $1,145,000 = $4,738,000, the full asset list. Proper beneficiary designations bypass probate (slide 13).",
+      "slideRef": 35
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items go in your flag email to Atty. Hollister? Select ALL that apply.",
+      "options": [
+       "The SEP-IRA still names 'Colette Delacroix, spouse' (designated 2006, before the divorce) with no contingent beneficiary",
+       "The Sedona condo is titled in Andre's name alone in Arizona (possible ancillary probate)",
+       "The bakery LLC has no succession plan, and Luc runs the kitchen and is pressing for information",
+       "The Crestview brokerage account is in Andre's name alone with no TOD",
+       "The Arroyo FCU checking account is held jointly with Simone",
+       "Simone's 403(b) names Andre as beneficiary"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Flag anything that may not match the clients' goals or could create cost or delay: an outdated beneficiary (slide 16), out-of-state real property (slide 30), a business with no succession plan (slide 43), and an individual account that would go through probate. A joint account with a spouse and a 403(b) naming the spouse are ordinary and consistent with the family picture. The attorney decides what any of it means.",
+      "slideRef": 50
+     },
+     {
+      "type": "mc",
+      "prompt": "Andre calls about the SEP-IRA. What do you say?",
+      "from": {
+       "who": "Andre Delacroix",
+       "via": "call",
+       "time": "10:20 a.m.",
+       "line": "Simone says Colette's name is still on my IRA. Does that mean she'd get it if I died tomorrow? Should I just call Pacific Crest and change it today?"
+      },
+      "options": [
+       "Yes, Colette would get it, so he should change it today",
+       "You can't advise on what the form means or when to change it; Atty. Hollister has your flag and will call him",
+       "Divorce cancels it automatically under California law, so there is nothing to worry about",
+       "He should name Simone, so it matches the rest of the plan"
+      ],
+      "answer": 1,
+      "explanation": "Who would take the account and whether to change it now are legal questions. California has a statute on transfers to a former spouse (Prob. Code §5600), but whether and how it applies to this account is for the attorney, and choosing a new beneficiary is the client's decision with her advice. You cannot interpret the law or explain legal consequences (slide 70).",
+      "slideRef": 70
+     },
+     {
+      "type": "mc",
+      "prompt": "The clients' financial advisor emails you. What do you do?",
+      "from": {
+       "who": "Grant Whitaker, CFP",
+       "via": "email",
+       "time": "11:30 a.m.",
+       "line": "Hi, Andre mentioned you're doing their plan. Can you send me their intake questionnaire and asset list so the beneficiary changes line up with my allocations? Thanks!"
+      },
+      "options": [
+       "Send both, since he is their financial advisor",
+       "Send only the asset list, since he already manages one of the accounts",
+       "Ignore the email, since he is not the client",
+       "Send nothing yet: reply that you need the clients' authorization, and check with Atty. Hollister, who decides what is shared"
+      ],
+      "answer": 3,
+      "explanation": "The financial advisor is part of the planning team (slides 5 and 44), but client information goes to third parties only with the clients' authorization and at the attorney's direction. Ignoring him is unprofessional; a courteous reply and a note to the attorney let her coordinate.",
+      "slideRef": 44
+     },
+     {
+      "type": "order",
+      "prompt": "Atty. Hollister asks you to lay out the planning roadmap for the clients' welcome packet. Put the training's steps in order.",
+      "items": [
+       "Assess the clients' assets and liabilities",
+       "Define the clients' goals (distribution, care of Élodie, charitable wishes)",
+       "Draft and execute documents that comply with California law",
+       "Review and update the plan after life changes"
+      ],
+      "explanation": "Slides 54-57: assess assets and liabilities, define goals, draft and execute documents, then review and update regularly. The Delacroixes are at step one this week; goals are set at Friday's design meeting.",
+      "slideRef": 54
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the inventory's file name (LASTNAME - Document Title DRAFT vN - MM.DD.YYYY; title 'Asset and Beneficiary Inventory') and the subject of your flag email to Atty. Hollister (Client Full Name - Topic; use Andre's name and the SEP-IRA beneficiary as the topic).",
+      "fields": [
+       {
+        "label": "File name",
+        "re": "^delacroix - assets? (and|&) beneficiar(y|ies) inventory draft v1 - 12\\.09\\.2026\\.?$",
+        "answer": "DELACROIX - Asset and Beneficiary Inventory DRAFT v1 - 12.09.2026"
+       },
+       {
+        "label": "Email subject",
+        "re": "^andre (p\\.? )?delacroix - .*(beneficiar|ira).*\\.?$",
+        "answer": "Andre Delacroix - SEP-IRA Beneficiary Designation"
+       }
+      ],
+      "explanation": "Drafts carry 'DRAFT v1' and the date. The email subject names the client in full and the topic, so the attorney can find the flag later.",
+      "slideRef": 65
+     }
+    ]
+   },
+   {
+    "id": "d1a5",
+    "title": "Getting Ready for the Design Meeting",
+    "minutes": 10,
+    "slideRefs": [
+     12,
+     13,
+     33,
+     44,
+     56,
+     67,
+     69,
+     70
+    ],
+    "clock": "Thu 12/10/2026 · 2:00 p.m.",
+    "brief": "The design meeting is tomorrow at 10:00. Atty. Hollister wants her packet, an illustration of what probate would cost if Andre did nothing, a reminder to the clients, and a tentative signing date on the calendar. Two family members reach out before the day is done.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Hollister",
+      "kind": "email",
+      "content": "From: Eleanor Hollister\nTo: Legal Assistant\nDate: Thu 12/10/2026 2:05 p.m.\nRe: Delacroix - tomorrow\n\n1. Packet and summary memo by 5:00 (file it as DELACROIX - Design Meeting Summary - 12.10.2026).\n2. I want to show them the cost of doing nothing. Compute my statutory attorney fee under Prob. Code §10810 on Andre's California probate assets from your inventory (the brokerage account and the LLC interest). Assume, for illustration, a full California probate and no gains or losses. Leave Sedona out; that would be handled in Arizona.\n3. Send both clients a reminder with what to bring (photo ID, any old wills, the LLC operating agreement).\n4. Pencil in a tentative signing for Thursday 01/14/2027 at 2:00 p.m., Conference Room A. Dana to notarize.\n\nEH"
+     },
+     {
+      "label": "Exhibit 2 - Conference room calendar, Friday 12/11/2026",
+      "kind": "calendar",
+      "content": "CONFERENCE ROOM A - FRI 12/11/2026\n9:00-9:45    Hold - Atty. Hollister prep\n10:00-11:30  DELACROIX - Design Meeting (Atty. Hollister; Andre and Simone Delacroix)\n1:30-2:30    ABERNATHY - Review meeting (Marcus Bell)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "number",
+      "prompt": "Compute the illustration: the statutory attorney fee under Prob. Code §10810 (4% of the first $100,000, 3% of the next $100,000, 2% of the next $800,000) on the brokerage account plus the LLC interest. (to the dollar)",
+      "from": {
+       "who": "Atty. Eleanor Hollister",
+       "via": "email",
+       "time": "2:05 p.m.",
+       "line": "Compute my statutory attorney fee under Prob. Code §10810 on Andre's California probate assets. Leave Sedona out."
+      },
+      "answer": 15100,
+      "tol": 1,
+      "unit": "$",
+      "explanation": "California probate assets: $185,000 + $420,000 = $605,000. Fee: 4% x $100,000 = $4,000; 3% x $100,000 = $3,000; 2% x the remaining $405,000 = $8,100. Total $15,100. The personal representative's statutory compensation uses the same schedule, so total statutory fees in this illustration would be about twice that. Probate can also be lengthy and public (slide 13). What the clients should do about it is the attorney's advice.",
+      "slideRef": 13
+     },
+     {
+      "type": "mc",
+      "prompt": "Luc texts you. What do you do?",
+      "from": {
+       "who": "Luc Delacroix",
+       "via": "text",
+       "time": "3:10 p.m.",
+       "line": "Dad says there's a meeting tomorrow. I want to sit in since the bakery is basically my job. What time should I come?"
+      },
+      "options": [
+       "Don't confirm any details; tell him you'll pass his request to Atty. Hollister, and let her and the clients decide",
+       "Give him the time; Andre clearly told him about it",
+       "Tell him he can join for the bakery portion only",
+       "Tell him to wait in the lobby in case he's needed"
+      ],
+      "answer": 0,
+      "explanation": "Who attends a client's planning meeting is a decision for the attorney and the clients. A beneficiary in the room can raise confidentiality and undue-influence concerns, especially with the family conflict of interest the training describes (slides 61-62). Do not confirm the meeting; route the request.",
+      "slideRef": 61
+     },
+     {
+      "type": "mc",
+      "prompt": "Simone calls. What do you say?",
+      "from": {
+       "who": "Simone Delacroix",
+       "via": "call",
+       "time": "3:40 p.m.",
+       "line": "Andre is anxious with the holidays coming. Can you just witness a will he writes out by hand tonight, so we have something? Marguerite says a handwritten one counts in California."
+      },
+      "options": [
+       "Agree to witness it after the design meeting tomorrow",
+       "Tell her handwritten wills are valid in California if the signature and main provisions are in his handwriting, so he should go ahead",
+       "Tell her handwritten wills are not valid in California",
+       "Say you can't advise on a handwritten will or witness one, and you'll pass her concern to Atty. Hollister today"
+      ],
+      "answer": 3,
+      "explanation": "Even an accurate statement of the law (California does recognize holographic wills under Prob. Code §6111) is legal advice when it tells a client what to do, and saying handwritten wills are not valid is simply wrong. Witnessing a client's will is not something you agree to on your own (slide 70). The attorney can address interim steps with them.",
+      "slideRef": 33
+     },
+     {
+      "type": "fields",
+      "prompt": "Type the tentative signing calendar entry (MM/DD/YYYY - CLIENT SURNAME - event), the subject of the reminder email to both clients (Client Full Name - Topic, using 'Andre and Simone Delacroix'), and the summary memo's file name exactly as the attorney gave it.",
+      "fields": [
+       {
+        "label": "Calendar entry",
+        "re": "^01/14/2027 - delacroix - .*sign.*\\.?$",
+        "answer": "01/14/2027 - DELACROIX - TENTATIVE Signing Ceremony, 2:00 p.m., Conference Room A (Dana Ortiz to notarize)"
+       },
+       {
+        "label": "Email subject",
+        "re": "^(andre (and|&) simone|simone (and|&) andre) delacroix - .*(design|meeting|reminder).*\\.?$",
+        "answer": "Andre and Simone Delacroix - Design Meeting Reminder"
+       },
+       {
+        "label": "Memo file name",
+        "re": "^delacroix - design meeting (summary|memo)( draft v1)? - 12\\.10\\.2026\\.?$",
+        "answer": "DELACROIX - Design Meeting Summary - 12.10.2026"
+       }
+      ],
+      "explanation": "Calendar entries read MM/DD/YYYY - CLIENT SURNAME - event; marking the signing TENTATIVE reflects that the attorney has not confirmed it. Email subjects read Client Full Name - Topic, and file names read LASTNAME - Document Title - MM.DD.YYYY. Scheduling signings and notarizations is squarely within the legal assistant's role (slide 70).",
+      "slideRef": 70
+     },
+     {
+      "type": "multi",
+      "prompt": "What goes in Atty. Hollister's design meeting packet? Select ALL that apply.",
+      "options": [
+       "The completed intake questionnaire",
+       "The Asset and Beneficiary Inventory, with your flags",
+       "A family tree showing Élodie, Luc and Andre's prior marriage",
+       "The conflict report and the signed engagement letter and joint representation consent",
+       "Your recommendation on whether they need a will or a trust",
+       "A copy of Marguerite Fontaine's trust as a model"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The packet organizes the facts the attorney needs: intake, inventory, family picture, and the engagement and conflict paperwork (slides 44 and 70: preparing drafts and organizing files). A will-vs-trust recommendation is legal advice, and another client's trust is confidential.",
+      "slideRef": 44
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps after tomorrow's design meeting in order.",
+      "items": [
+       "At the design meeting, the clients decide their goals with Atty. Hollister's advice",
+       "Atty. Hollister settles the plan and the documents to prepare",
+       "You prepare drafts from the firm's attorney-approved templates",
+       "Atty. Hollister reviews and revises the drafts",
+       "The clients review the drafts and raise questions with the attorney",
+       "Signing ceremony, followed by beneficiary updates and trust funding paperwork"
+      ],
+      "explanation": "Goals come first (slide 55), then the attorney decides the legal strategy, then drafting (slides 56 and 67), which the legal assistant does from templates under the attorney's direction (slide 70). The attorney reviews before clients see drafts, and execution is followed by funding and beneficiary updates.",
+      "slideRef": 56
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A caller tells you, 'I'm not rich. I don't need estate planning, just a simple will someday.' Which statement matches the training?",
+   "options": [
+    "Estate planning is only for people above the federal estate tax exemption",
+    "Estate planning means writing a will and nothing else",
+    "Estate planning is a proactive process for transferring wealth and responsibilities at death or incapacity, and it benefits everyone",
+    "Estate planning only matters once someone becomes ill"
+   ],
+   "answer": 2,
+   "explanation": "The training says estate planning is more than writing a will. It prepares for the transfer of wealth and responsibilities after death or incapacity and is beneficial for everyone, not just the wealthy. You can share this general description, but what this caller needs is for the attorney to advise.",
+   "slideRef": 6
+  },
+  {
+   "q": "Which of these is NOT one of the professionals the training lists as part of the collaborative planning team?",
+   "options": [
+    "A probate judge",
+    "An accountant",
+    "A life insurance advisor",
+    "An investment broker"
+   ],
+   "answer": 0,
+   "explanation": "The training's team is the attorney, accountant, financial planner, life insurance advisor, banker and investment broker. A probate judge supervises court proceedings; a judge is not part of a client's planning team.",
+   "slideRef": 5
+  },
+  {
+   "q": "Which client news should prompt you to tell Atty. Hollister the client may want a plan review?",
+   "options": [
+    "The client changed cell phone carriers",
+    "The client renewed a driver's license",
+    "The client bought a new sofa",
+    "The client's daughter was born last month"
+   ],
+   "answer": 3,
+   "explanation": "The trigger events are marriage, divorce, childbirth, retirement, significant asset changes and illness. A birth is a trigger event. You flag it; the attorney advises on what to change.",
+   "slideRef": 11
+  },
+  {
+   "q": "A Pasadena widower dies with no will and no trust. Under the training, who decides who inherits his probate assets?",
+   "options": [
+    "His executor",
+    "California's intestate succession law",
+    "The oldest child",
+    "The funeral home"
+   ],
+   "answer": 1,
+   "explanation": "Without a will or trust, a person dies intestate and state law decides the heirs. In California that is the intestate succession scheme in the Probate Code. There is no executor without a will.",
+   "slideRef": 12
+  },
+  {
+   "q": "A client wants to avoid a lengthy, public court process. Which tools does the training say can bypass probate?",
+   "options": [
+    "A will that names an executor",
+    "A letter of intent",
+    "A funded living trust and up-to-date beneficiary designations",
+    "A funeral directive"
+   ],
+   "answer": 2,
+   "explanation": "Probate is court-supervised, can be lengthy and is public. A living trust or proper beneficiary designations can bypass it. A will still goes through probate. Which tool fits a client is the attorney's advice.",
+   "slideRef": 13
+  },
+  {
+   "q": "Which document does the training identify for naming a guardian for a client's minor children?",
+   "options": [
+    "A durable power of attorney",
+    "A will",
+    "An advance health care directive",
+    "A beneficiary designation"
+   ],
+   "answer": 1,
+   "explanation": "A will can name guardians for minor children (in California, a parent nominates the guardian and the court appoints). Without a nomination, the court makes the choice on its own.",
+   "slideRef": 14
+  },
+  {
+   "q": "A client's will leaves everything to his wife, but his life insurance names his brother. What do you do with this mismatch?",
+   "options": [
+    "Flag it for Atty. Hollister: beneficiary designations pass directly to the named beneficiary and generally control over the will",
+    "Nothing; the will always overrides beneficiary forms",
+    "Tell the client to change the form to his wife",
+    "Change the beneficiary form yourself to match the will"
+   ],
+   "answer": 0,
+   "explanation": "Life insurance, retirement and many savings accounts pass directly to named beneficiaries and override the will, so a good plan reviews all beneficiaries and titling. Spotting the mismatch is your job; deciding what to do is the client's, with the attorney's advice.",
+   "slideRef": 16
+  },
+  {
+   "q": "Under the training, what is the executor's (personal representative's) role?",
+   "options": [
+    "To manage assets held in a living trust during the client's life",
+    "To make medical decisions if the client is incapacitated",
+    "To care for the client's minor children",
+    "To administer the estate under the will: open probate, settle debts, file taxes and distribute assets"
+   ],
+   "answer": 3,
+   "explanation": "The executor administers the estate according to the will. Trust assets are managed by the trustee, medical decisions by the health care agent, and children's care by the guardian.",
+   "slideRef": 22
+  },
+  {
+   "q": "A client asks who will manage the investments held in her living trust after she dies. Which role is that?",
+   "options": [
+    "The guardian",
+    "The health care agent",
+    "The successor trustee",
+    "The probate referee"
+   ],
+   "answer": 2,
+   "explanation": "The trustee manages trust assets, invests and distributes them per the trust's terms, keeps records and communicates with beneficiaries. The training lists financial acumen, impartiality and diligence as traits to look for.",
+   "slideRef": 23
+  },
+  {
+   "q": "What is the difference between an heir and a beneficiary?",
+   "options": [
+    "An heir inherits under intestacy law; a beneficiary is named in a will, trust or beneficiary designation",
+    "There is no difference; the terms are interchangeable",
+    "An heir is named in a trust; a beneficiary is named in a will",
+    "A beneficiary must be a relative; an heir need not be"
+   ],
+   "answer": 0,
+   "explanation": "Heirs are people entitled to inherit under law (typically close family); beneficiaries are people or organizations named in a will or trust to receive assets.",
+   "slideRef": 18
+  },
+  {
+   "q": "A Pasadena client also owns a cabin in Utah in his own name. What should you note for the attorney?",
+   "options": [
+    "Nothing; California probate covers real property in every state",
+    "The cabin may require ancillary probate in Utah",
+    "The cabin automatically passes to his spouse",
+    "The cabin must be sold before he dies"
+   ],
+   "answer": 1,
+   "explanation": "Ancillary probate is a secondary probate in another state where the decedent owned real property. Out-of-state real estate is worth flagging; how to handle it is the attorney's decision.",
+   "slideRef": 30
+  },
+  {
+   "q": "The glossary slide gives the annual gift exclusion as '$18,000 in 2024.' What figure applies for gifts made in 2026?",
+   "options": [
+    "$15,000",
+    "$18,000",
+    "$15,000,000",
+    "$19,000"
+   ],
+   "answer": 3,
+   "explanation": "The annual exclusion is adjusted for inflation; for 2026 it is $19,000 per recipient. $15,000,000 is the 2026 federal basic exclusion amount for estate and lifetime gifts, a different figure.",
+   "slideRef": 30
+  },
+  {
+   "q": "Under California law, when is a handwritten (holographic) will valid?",
+   "options": [
+    "When the signature and the material provisions are in the testator's handwriting; witnesses are not required",
+    "Only if two witnesses sign it",
+    "Only if it is notarized",
+    "Never; California does not recognize handwritten wills"
+   ],
+   "answer": 0,
+   "explanation": "Prob. Code §6111 validates a holographic will if the signature and the material provisions are in the testator's handwriting. The slide's 'written and signed entirely' is stricter than California requires. Whether a particular document qualifies is always the attorney's call.",
+   "slideRef": 33
+  },
+  {
+   "q": "What does the marital deduction allow?",
+   "options": [
+    "A deduction for funeral expenses",
+    "A deduction for gifts to charity",
+    "Unlimited transfers between spouses free of federal estate and gift tax",
+    "A $19,000 annual gift to a spouse"
+   ],
+   "answer": 2,
+   "explanation": "The marital deduction is an unlimited federal estate and gift tax deduction for transfers between spouses. A non-citizen spouse is the exception: a QDOT is used to defer estate tax then.",
+   "slideRef": 34
+  },
+  {
+   "q": "A client says, 'I don't want strangers reading about my family's money after I die.' Which purpose of estate planning does that match?",
+   "options": [
+    "Minimize taxes",
+    "Maintain privacy",
+    "Protect beneficiaries",
+    "Appoint decision-makers"
+   ],
+   "answer": 1,
+   "explanation": "The purpose 'maintain privacy' means keeping estate details out of public court records through tools like living trusts.",
+   "slideRef": 40
+  },
+  {
+   "q": "Who manages trust assets when a client chooses a professional trustee?",
+   "options": [
+    "The financial advisor",
+    "The insurance advisor",
+    "The legal assistant",
+    "A trust officer at a bank or trust company"
+   ],
+   "answer": 3,
+   "explanation": "The training lists the trust officer (at a bank or trust company) as the professional who manages trust assets when a professional trustee is selected.",
+   "slideRef": 44
+  },
+  {
+   "q": "Building a client's inventory, you list her email, photo storage and a cryptocurrency wallet. Which checklist category is that?",
+   "options": [
+    "Physical assets",
+    "Liabilities",
+    "Digital assets",
+    "Financial accounts"
+   ],
+   "answer": 2,
+   "explanation": "The checklist splits the inventory into physical assets, financial accounts, digital assets (online accounts, digital currencies, social media profiles) and liabilities.",
+   "slideRef": 46
+  },
+  {
+   "q": "A trustee lends trust money to his own restaurant at a low interest rate. Which fiduciary duty does this most clearly breach?",
+   "options": [
+    "The duty of loyalty (no self-dealing)",
+    "The duty of impartiality",
+    "The duty of transparency",
+    "No duty, if the loan is repaid"
+   ],
+   "answer": 0,
+   "explanation": "The duty of loyalty requires acting solely for the beneficiaries, avoiding personal gain or self-dealing. A breach can lead to removal and personal liability for losses.",
+   "slideRef": 58
+  },
+  {
+   "q": "Atty. Hollister will represent a husband and wife jointly; the husband has children from a prior marriage. How does the training say the potential conflict is managed?",
+   "options": [
+    "The legal assistant decides whether it is a real conflict",
+    "Full disclosure to both spouses and their informed written consent, with independent counsel encouraged if needed",
+    "The firm represents only the spouse with more assets",
+    "No steps are needed for married couples"
+   ],
+   "answer": 1,
+   "explanation": "The steps are disclosure, informed written consent after full disclosure, encouraging independent counsel, and declining if the conflict cannot be managed. The attorney carries them out; you flag the issue.",
+   "slideRef": 63
+  },
+  {
+   "q": "Which of these tasks is outside the legal assistant's scope?",
+   "options": [
+    "Preparing a draft will from an attorney-approved template",
+    "Scheduling a signing appointment and the notary",
+    "Sending a bank the trust funding paperwork the attorney approved",
+    "Recommending whether a client needs a will or a trust"
+   ],
+   "answer": 3,
+   "explanation": "Legal assistants can gather information, prepare drafts from templates, schedule signings and notarizations, and work with financial institutions on trust funding. They cannot give legal advice, and the slide's own example is recommending between a will and a trust.",
+   "slideRef": 70
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "On Monday, December 14, Luc Delacroix calls again, upset: 'I've run that kitchen for twelve years. Dad told me Friday's meeting was about the bakery. I'm about to sign a new lease, so I need to know if it's going to be mine. Just tell me yes or no.' Describe how you handle the call and what you send to Atty. Hollister.",
+   "modelAnswer": "I would stay calm and courteous, since Luc is worried about his livelihood. I would explain that the firm represents Andre and Simone, so I cannot discuss their planning, confirm what was talked about at any meeting, or tell him what anyone will inherit, and that I cannot give him legal advice about his lease. I would not hint either way, because even 'nothing's decided' discloses client information. I would suggest he speak with his father directly and, if he wants advice on his own situation, consult his own lawyer. I would take his name, number, the time and his exact words and tell him I will pass the message to Atty. Hollister. Then I would email Atty. Hollister (subject 'Andre Delacroix - Call from Luc Delacroix') noting that this is Luc's third contact, that he earlier asked to fill in Andre's questionnaire and to attend the design meeting, and that he is pressing about the bakery, so she can consider any undue-influence concerns and how to address the bakery with Andre. Finally I would log it: '12/14/2026 - Took call from Luc Delacroix re bakery; disclosed nothing; routed to Atty. Hollister. (VA)'.",
+   "rubric": [
+    "Declines to disclose or hint at the clients' plan or the meeting",
+    "Gives no legal advice about the bakery or the lease; suggests independent counsel",
+    "Reports the pattern of contacts to the attorney as a possible undue-influence concern",
+    "Logs the call in the firm's file-note format"
+   ],
+   "slideRef": 61,
+   "keys": [
+    [
+     "represent andre",
+     "firm represents",
+     "our clients",
+     "not our client",
+     "not the client",
+     "not a client"
+    ],
+    [
+     "cannot discuss",
+     "can't discuss",
+     "confidential",
+     "not able to discuss",
+     "unable to discuss",
+     "disclose"
+    ],
+    [
+     "legal advice",
+     "can't advise",
+     "cannot advise",
+     "not advise",
+     "own lawyer",
+     "own attorney",
+     "independent counsel"
+    ],
+    [
+     "undue influence",
+     "pattern",
+     "third contact",
+     "pressing",
+     "pressure"
+    ],
+    [
+     "hollister",
+     "attorney"
+    ],
+    [
+     "log",
+     "note",
+     "file note",
+     "record"
+    ]
+   ]
+  },
+  {
+   "prompt": "Write the cover email that goes to Atty. Hollister with the Delacroix design meeting packet on Thursday, December 10. Include the key facts, figures and open questions she needs, without giving any legal conclusions of your own.",
+   "modelAnswer": "Subject: Andre and Simone Delacroix - Design Meeting Packet. Atty. Hollister, attached for tomorrow at 10:00 in Conference Room A: the intake questionnaire, the Asset and Beneficiary Inventory DRAFT v1, a family tree, the conflict report, and the signed engagement letter and joint representation consent (signed 12/09). Family: Andre (62) and Simone (54), married 2009; Élodie (15); Luc (34), Andre's son from his marriage to Colette Rousseau (divorced 2008). Assets total $4,738,000 (life policy at face), and liabilities are $395,000, for a net of $4,343,000. By title and beneficiary forms, $1,145,000 is marked Probate (brokerage $185,000, LLC $420,000, Sedona condo $540,000, Arizona ancillary) and $3,593,000 passes by joint tenancy or beneficiary designation. Your §10810 illustration on the $605,000 of California probate assets is $15,100. Flags for your review: the SEP-IRA ($610,000) still names 'Colette Delacroix, spouse,' designated 2006, with no contingent; the Sedona condo is in Andre's name alone; the bakery has no succession plan; the brokerage account has no TOD. Client questions for you: will vs. trust (Simone, 12/07); whether they need separate lawyers (Simone, 12/07); guardian for Élodie, where Andre prefers Marguerite Fontaine and Simone prefers Claire Martin (12/08); Andre's question about changing the IRA now (12/09); and Simone's request that I witness a handwritten will tonight (12/10), which I declined to act on. Contacts routed to you: Marguerite Fontaine (12/07), Luc (12/08 call asking for the questionnaire and about the bakery; 12/10 text asking to attend tomorrow), and Grant Whitaker (12/09, requested the intake; nothing sent, no client authorization on file). Tentative signing is on the calendar for 01/14/2027 at 2:00 p.m. with Dana to notarize, and the reminder email went to both clients.",
+   "rubric": [
+    "Lists the packet contents and meeting logistics",
+    "Gives accurate figures: totals, probate vs. non-probate split, and the fee illustration",
+    "Presents flags and client questions as items for the attorney's decision, with no conclusions",
+    "Reports every third-party contact and confirms nothing was disclosed"
+   ],
+   "slideRef": 70,
+   "keys": [
+    [
+     "4,738,000",
+     "4738000",
+     "4,343,000",
+     "4343000",
+     "total"
+    ],
+    [
+     "1,145,000",
+     "1145000",
+     "probate"
+    ],
+    [
+     "15,100",
+     "15100",
+     "10810",
+     "statutory"
+    ],
+    [
+     "sep-ira",
+     "ira",
+     "colette",
+     "beneficiary"
+    ],
+    [
+     "sedona",
+     "ancillary",
+     "arizona"
+    ],
+    [
+     "guardian",
+     "will vs. trust",
+     "questions for you"
+    ],
+    [
+     "luc",
+     "whitaker",
+     "marguerite",
+     "nothing sent",
+     "disclosed"
+    ]
+   ]
+  }
+ ]
+}

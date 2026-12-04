@@ -1,0 +1,58 @@
+## Day 3
+- Slide 32: "No contributions past age 70½" is outdated. Since 2020 (SECURE Act) there is no age limit on traditional IRA contributions for anyone with earned income.
+- Slide 38: "RMDs beginning at 72" is outdated. Under SECURE 2.0, RMDs start at 73 (75 for people born in 1960 or later). The loan limit is the lesser of $50,000 or 50% of the vested balance.
+- Slide 31: Add that the RMD age becomes 75 for people born in 1960 or later.
+- Slide 33: The Roth IRA income phase-outs are 2025 figures. Confirm the 2026 figures against the IRS release.
+- Slide 35: The 401(k) limits are 2025 figures. Confirm the 2026 limits, the SECURE 2.0 catch-up for ages 60-63, and the Roth catch-up rule for high earners against the IRS release.
+- Slide 41: The 10-year rule needs the exceptions for eligible designated beneficiaries. If the owner died on or after the required beginning date, annual RMDs are also due in years 1-9.
+- Slides 7, 24, 25: Registered domestic partners have spousal rights in California (Fam. Code §297.5).
+- Slide 26: Prob. Code §6454 lets a stepchild inherit in narrow cases.
+- Slide 24: California has no elective share. It is a community property state, and the omitted-spouse rules apply.
+- Slide 8: The UPC split is not California law. See Prob. Code §6401.
+- Slides 14 and 23: The two slides give different counts of UPC states. California is not a UPC state.
+- Slide 21: The Article VII line repeats Article VI's line about POD accounts and TOD deeds.
+- Slide 50: "Mental Health Treatment Preference Declaration" is not a California document. In California these preferences go in an Advance Health Care Directive.
+- Slides 51-52: A California POLST is signed by the patient and a physician, NP or PA. An AHCD needs two qualified witnesses or a notary (§§4673-4675), plus an ombudsman or patient advocate witness in a skilled nursing facility.
+- Slide 40: Updating beneficiary designations is the attorney's advice to give. Prob. Code §5040 revokes nonprobate transfers to a former spouse, but ERISA can preempt it.
+## Day 4
+- Slide 7: "Only a will can designate guardianship". In California a parent can also nominate a guardian in another signed writing (Prob. Code §§1500-1502). The court makes the appointment.
+- Slides 20, 24: The slides say California allows remote execution under RON. California's online notarization law (SB 696) is not yet operative. There is no remote witnessing and no electronic wills. NY EO 202.14 has expired.
+- Slides 20, 23, 28, 83, 95: The slides describe California self-proving affidavits. California wills are not notarized. The attestation clause signed under penalty of perjury makes a will self-proving (Prob. Code §§6240, 8220).
+- Slide 94: A self-proving affidavit is optional in FL and TX, not required.
+- Slides 22, 82: In California an interested witness raises a rebuttable presumption of undue influence (Prob. Code §6112). There is no rule against relatives as witnesses.
+- Slides 23, 97: A California durable POA needs a notary OR two qualified witnesses (Prob. Code §4121). A notary is needed only if the POA will be recorded.
+- Slide 98: A California AHCD needs two witnesses OR a notary (Prob. Code §§4673-4675). The slide repeats the POA headings.
+- Slides 23, 27: A certification of trust does not have to be notarized (Prob. Code §18100.5). Banks often ask for it.
+- Slides 33, 37, 38, 65, 66, 68: In California, guardianship is for minors only. Adults need a conservatorship (Prob. Code §1800 et seq.).
+- Slides 62-63: The 90-day emergency guardianship is Florida practice. California temporary guardianships follow Prob. Code §2250 et seq.
+- Slides 69-74, 80: Guardian advocates, fingerprinting and credit checks for all guardians, and the 8-hour/4-hour training are Florida concepts.
+- Slides 76-77: In California the inventory is due within 90 days (Prob. Code §2610). The first account is due at 1 year, then at least every 2 years (§2620).
+- Slides 31, 84: California has not adopted electronic wills. It has a limited harmless-error rule (Prob. Code §6110(c)(2)).
+## Day 5
+- Slide 11: Only means-tested benefits are at risk (SSI and Medi-Cal). SSDI and Social Security retirement are not.
+- Slides 12, 14: A first-party SNT needs a Medicaid payback provision (42 U.S.C. §1396p(d)(4)(A)). Since 2016 the individual can establish it personally. Slide 14 repeats the SNT content under the "Blended Families" heading.
+- Slides 17-19: California intestacy follows Prob. Code §6401. A minor's inheritance goes to a guardian of the estate or a CUTMA custodian.
+- Slide 20: Registered domestic partners have the same intestate rights as spouses (Fam. Code §297.5). California has no common-law marriage.
+- Slides 5, 23, 42, 60, 65: These slides use Maryland rules. In California, adults need a conservatorship (Prob. Code §1800 et seq.).
+- Slide 43: California has no estate or inheritance tax, and the 2026 federal exclusion is $15M. "Matching goals to tools" is the attorney's role.
+- Slide 47: The firm's confidentiality duty comes from CA RPC 1.6 and Bus. & Prof. Code §6068(e), not HIPAA.
+- Slide 49: For related clients, California requires informed written consent (Rule 1.7), not a "waiver". Prenups require independent counsel or a waiver, plus 7 days before signing (Fam. Code §1615(c)).
+- Slide 50: Some conflicts can be consented to under Rule 1.7. Declining is the attorney's decision.
+- Slide 8: Real property passes under the law of the state where it is located.
+- Slide 45: The file-naming example differs from the firm's house rule.
+## Day 2
+- Slide 10: In California, creditor claims are due by the later of 4 months after letters issue or 60 days after notice is mailed to the creditor (Prob. Code §9100).
+- Slides 23, 37, 40: The 50/50 splits apply only to separate property. Under Prob. Code §6401 the spouse takes all community and quasi-community property.
+- Slide 23: Stepchildren can inherit in some cases under Prob. Code §6454.
+- Slide 24: Registered domestic partners inherit as spouses (Prob. Code §37; Fam. Code §297.5).
+- Slide 31: California has no "Affidavit of Heirship". Heirship is proved through the probate petition or a §11700 petition.
+- Slides 45, 48, 61: California wills need no notary. The attestation clause makes the will self-proving (Prob. Code §§6110, 6240, 8220).
+- Slide 42: The slide cites Florida statutes. The California sources are Prob. Code §6110 and Division 9.
+- Slides 50, 52, 57, 64: "Health care surrogate" is a Florida term. California uses an AHCD (Prob. Code §4701), the named agent may not witness it (§4674), and adult protection is by conservatorship.
+- Slide 56: California has not adopted the UPOAA. Third-party acceptance rules are in the Probate Code (e.g. §4406). Verify the section.
+- Slide 54: The Illinois statutory short-form POA requires both a notary and a witness. Verify.
+- Slide 67: POAs, directives and HIPAA authorizations do not "avoid probate". They transfer no property.
+- Slide 43: California statutory fees follow Prob. Code §§10800 and 10810.
+- Slide 8: Notice must be mailed at least 15 days before the hearing (Prob. Code §8110).
+- Slide 66: Control of remains is governed by Health & Safety Code §7100.
+- Slide 76: The file-naming example differs from the firm's house rule.
