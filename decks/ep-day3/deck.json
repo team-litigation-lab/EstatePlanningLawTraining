@@ -58,7 +58,7 @@
   ],
   [
    59,
-   60,
+   59,
    "Document Automation Tools and Close"
   ]
  ],
@@ -298,10 +298,6 @@
   {
    "src": "ep-day3",
    "n": 59
-  },
-  {
-   "src": "ep-day3",
-   "n": 60
   }
  ],
  "titles": [
@@ -363,8 +359,7 @@
   "Trust Funding: Remember",
   "Common Assets to Retitle into a Trust",
   "Assets Typically Not Retitled",
-  "Contract Automation and Document Generation Tools",
-  "Thank You"
+  "Contract Automation and Document Generation Tools"
  ],
  "handouts": {
   "ep-day3": "/handouts/ep-day3.pdf"

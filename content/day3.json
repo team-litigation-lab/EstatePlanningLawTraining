@@ -151,7 +151,7 @@
   {
    "title": "Document Automation Tools and Close",
    "start": 59,
-   "end": 60,
+   "end": 59,
    "summary": "A table of common document automation platforms used by firms, and the closing slide.",
    "keyPoints": [
     "HotDocs, Lawyaw, Gavel, Woodpecker, DocuSign CLM and Smokeball / Clio Grow automate drafting and workflows.",
@@ -552,11 +552,6 @@
    "n": 59,
    "title": "Contract Automation and Document Generation Tools",
    "text": "Contract Automation & Document Generation Tools: Overview of common tools and platforms (table: tool, purpose, features, notes). HotDocs: complex document automation; logical if-then rules, custom scripts; often used in estate planning and corporate work. Lawyaw: legal form automation; client intake to document flow; great for state-specific forms. Gavel.io (formerly Documate): document workflow builder; public-facing forms, APIs; good for firms with client portals. Woodpecker: MS Word plug-in; fillable fields, clause insertion; lightweight for Word-heavy firms. DocuSign CLM: contract lifecycle plus e-signature; workflow approval, redlining, signatures; best for midsize to large firms. Smokeball / Clio Grow: case management plus document generation; integrates with practice management; small to midsize firms. (Shown with a photo of people applauding in an office.)"
-  },
-  {
-   "n": 60,
-   "title": "Thank You",
-   "text": "Closing slide: hands holding up a sign reading 'Thank You!' with the Legal Support Help logo."
   }
  ],
  "updates": [],

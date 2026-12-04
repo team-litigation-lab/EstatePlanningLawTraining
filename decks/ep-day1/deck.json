@@ -68,7 +68,7 @@
   ],
   [
    70,
-   71,
+   70,
    "Legal Assistant's Scope vs. Attorney"
   ]
  ],
@@ -352,10 +352,6 @@
   {
    "src": "ep-day1",
    "n": 70
-  },
-  {
-   "src": "ep-day1",
-   "n": 71
   }
  ],
  "titles": [
@@ -428,8 +424,7 @@
   "Estate Planning Workflow: Step 4 - Drafting and Managing Legal Documents",
   "Estate Planning Workflow: Step 5 - Navigating Tax Implications",
   "Estate Planning Workflow: Step 6 - Assisting in Probate Proceedings",
-  "Legal Assistant's Scope vs. Attorney (Support Role Defined)",
-  "Thank You"
+  "Legal Assistant's Scope vs. Attorney (Support Role Defined)"
  ],
  "handouts": {
   "ep-day1": "/handouts/ep-day1.pdf"
