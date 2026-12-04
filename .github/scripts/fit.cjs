@@ -8,17 +8,24 @@ const crypto = require('node:crypto');
 const BASE = process.argv[2] || 'http://localhost:8787/';
 const b64u = (b) => Buffer.from(b).toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(crypto.createHmac('sha256', 'portal-sso:ci-portal').update(p).digest())}`; };
+// One screen, no scrolling: no reading or work container may need a scrollbar (js/lsh-fit.js pages or shrinks them).
+const INNER = '.stage-body, .np-body, .dk-doc, .dk-work-body, .qa-list, .tools-grid, .done-box, .vcards';
+const inner = (p) => p.evaluate((sel) => [...document.querySelectorAll(sel)].filter((c) => c.offsetParent && c.scrollHeight > c.clientHeight + 2)
+  .map((c) => `.${c.className.split(' ')[0]} needs ${c.scrollHeight - c.clientHeight}px more`), INNER);
+const settle = async (p) => { await p.waitForTimeout(120); await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => requestAnimationFrame(r))))); };
 const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundingClientRect().bottom, sel);
 
 (async () => {
   const browser = await chromium.launch();
   const fail = [];
-  for (const vp of [{ width: 1366, height: 768 }, { width: 1920, height: 1080 }, { width: 1280, height: 720 }]) {
+  // FIT_VP=1280x720 and FIT_DAYS=4,5 narrow a local run; CI checks everything.
+  const VPS = [{ width: 1366, height: 768 }, { width: 1920, height: 1080 }, { width: 1280, height: 720 }].filter((v) => !process.env.FIT_VP || process.env.FIT_VP === `${v.width}x${v.height}`);
+  for (const vp of VPS) {
     const p = await browser.newPage({ viewport: vp });
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Fit', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
-    for (const n of await p.$$eval('.day-card', (els) => els.map((e) => e.id.replace('day-', '')))) {
+    for (const n of (await p.$$eval('.day-card', (els) => els.map((e) => e.id.replace('day-', '')))).filter((n) => !process.env.FIT_DAYS || process.env.FIT_DAYS.split(',').includes(n))) {
       await p.click(`#day-${n} .module-start-btn`);
       await p.waitForSelector('.obj-list');
       if ((await bottom(p, '.stage-bar')) > vp.height) fail.push(`${vp.width}×${vp.height} Day ${n} Objectives: the Start bar is below the window`);
@@ -30,6 +37,8 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
         const fillW = await p.evaluate(() => document.querySelector('.stage').getBoundingClientRect().width / window.innerWidth);
         const gap = vp.height - (await bottom(p, '.player-bar'));
         if (fillW < 0.7) fail.push(`${vp.width}×${vp.height} Day ${n} step ${i}: the stage is only ${Math.round(fillW * 100)}% of the window's width`);
+        await settle(p);
+        for (const x of await inner(p)) fail.push(`${vp.width}×${vp.height} Day ${n} step ${i}: ${x} (it should be paged or fit)`);
         if (gap > 70) fail.push(`${vp.width}×${vp.height} Day ${n} step ${i}: ${Math.round(gap)}px left empty under the player (it should fill the window)`);
         // 🗂 the Practice Lab desk: start the shift, then its first task and its feedback must fit too, with no page scroll
         if (await p.$('.dk-intro')) {
@@ -42,11 +51,12 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
             if (r.bar > vp.height) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the Previous / Next bar is below the window`);
             if (r.desk > r.top + 1) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the desk runs under the Previous / Next bar`);
             if (r.scroll > 1) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the page scrolls by ${r.scroll}px`);
+            await settle(p);
+            for (const x of await inner(p)) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): ${x}`);
           };
           await deskFits('first task');
           const tabs = await p.$$eval('.dk-tab', (t) => t.length);
-          for (let k = 0; k < tabs; k++) await p.click(`.dk-tab >> nth=${k}`);
-          await deskFits('client file open');
+          for (let k = 0; k < tabs; k++) { await p.click(`.dk-tab >> nth=${k}`); await deskFits(`desk tab ${k + 1}`); }
           if (await p.$('.dk-work .px-opt')) { await p.click('.dk-work .px-opt'); await deskFits('feedback'); }
         }
         if (i < total) await p.click('.next-btn');
@@ -54,9 +64,26 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
       await p.click('.nav button:has-text("Dashboard")');
       await p.waitForSelector('.day-card');
     }
+    // 🗂 the Case Profile: every day's file, every one of its 12 tabs, on one screen
+    if (await p.$('.nav button:has-text("Case Profile")')) {
+      await p.click('.nav button:has-text("Case Profile")');
+      await p.waitForSelector('.np-tab');
+      for (let d = 0; d < await p.$$eval('.np-day', (x) => x.length); d++) {
+        await p.click(`.np-day >> nth=${d}`);
+        for (let k = 0; k < 12; k++) {
+          await p.click(`.np-tab >> nth=${k}`); await settle(p);
+          const sc = await p.evaluate(() => document.scrollingElement.scrollHeight - window.innerHeight);
+          if (sc > 1) fail.push(`${vp.width}×${vp.height} Case Profile file ${d + 1} tab ${k + 1}: the page scrolls by ${sc}px`);
+          for (const x of await inner(p)) fail.push(`${vp.width}×${vp.height} Case Profile file ${d + 1} tab ${k + 1}: ${x}`);
+          // every page of a paged tab fits too
+          while (await p.$('.nx-pager .nx-more:not([disabled])')) { await p.click('.nx-pager .nx-more'); await settle(p);
+            for (const x of await inner(p)) fail.push(`${vp.width}×${vp.height} Case Profile file ${d + 1} tab ${k + 1} (${await p.textContent('.nx-pg')}): ${x}`); }
+        }
+      }
+    }
     await p.close();
   }
   await browser.close();
   if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
-  console.log('OK: every step fits on one screen.');
+  console.log('OK: every step, every desk tab and every Case Profile tab fits on one screen with no scrolling.');
 })().catch((e) => { console.error(e); process.exit(1); });

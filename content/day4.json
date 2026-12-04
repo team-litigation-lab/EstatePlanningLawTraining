@@ -892,7 +892,34 @@
      "date": "12/13/2027",
      "item": "Annual estate plan review (to be calendared)"
     }
-   ]
+   ],
+   "profile": {
+    "emblem": "✍️",
+    "epithet": "Joint Trust Plan · Minor Children · Signing Before Travel 12/11",
+    "complexity": [
+     "Two minor children: the pour-over wills nominate Ruth's sister Claire as guardian, and Claire is also an alternate trustee and a contingent beneficiary.",
+     "Daniel leaves the country on 12/12, so the drafts, proofing, signing and funding all fall in one week.",
+     "The Flagstaff cabin is in Arizona, so its deed is handled with Arizona counsel.",
+     "Ruth's mother Margaret has dementia and is not a client, which creates pressure to 'just prepare a POA'."
+    ],
+    "rules": [
+     "Drafts go to the clients only after Atty. Hollister has reviewed them.",
+     "Wills are signed in person before two qualified adult witnesses; no Zoom signings and no beneficiary witnesses.",
+     "The document package is exactly what the attorney's design memo lists, with nothing added or dropped."
+    ],
+    "dos": [
+     "Proofread every draft against the design memo and the intake: names, fiduciaries, dates.",
+     "Organize the signing: the room, two qualified witnesses, the notary, the originals and the checklist.",
+     "Build the funding package and Schedule A from the asset inventory.",
+     "Calendar the annual plan review and any funding follow-ups."
+    ],
+    "donts": [
+     "Don't tell Ruth which guardian to choose.",
+     "Don't send an unreviewed draft early, even if Daniel asks.",
+     "Don't let Claire witness the wills or sit in on the signing.",
+     "Don't prepare documents for Margaret Hale or book a notary for her."
+    ]
+   }
   },
   "activities": [
    {

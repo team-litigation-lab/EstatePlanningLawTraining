@@ -788,7 +788,34 @@
      "date": "02/04/2027",
      "item": "Hearing on the petition, 8:30 a.m. (set by the court at filing)"
     }
-   ]
+   ],
+   "profile": {
+    "emblem": "⚖️",
+    "epithet": "Intestate Probate · Contested Feelings · Non-Probate Assets",
+    "complexity": [
+     "Kevin died without a will, so his heirs come from intestate succession: Siobhan, Patrick, and by representation Liam and Nora.",
+     "His partner Denise was never married to him or registered as his domestic partner, but she lives in the house and is the named 401(k) beneficiary.",
+     "The estate mixes probate assets (house, checking, truck, belongings, a life policy payable to the estate) and non-probate assets (POD savings, joint brokerage, 401(k)).",
+     "Liam is holding back his bond waiver, and Patrick wants Kevin's truck before the court appoints anyone."
+    ],
+    "rules": [
+     "The firm represents Siobhan as proposed administrator, not the heirs or Denise.",
+     "No estate property is distributed or released before Letters issue and Atty. Hollister directs it.",
+     "The 02/04/2027 hearing and every notice deadline before it are calendared and double-checked."
+    ],
+    "dos": [
+     "Build the family tree and heirship worksheet from documents, not memory.",
+     "Sort every asset into probate or non-probate by how it is titled or who it names.",
+     "Preserve any writing that looks like a will (such as Denise's note) and escalate it at once.",
+     "Take full contact details and exact questions from anyone who calls, then pass them to Atty. Hollister."
+    ],
+    "donts": [
+     "Don't tell Denise, Patrick, Liam or Nora what they will inherit.",
+     "Don't send the inventory or any file document to a non-client.",
+     "Don't let anyone take estate property before the court appoints the administrator.",
+     "Don't let a named agent in Siobhan's own plan witness her documents."
+    ]
+   }
   },
   "activities": [
    {

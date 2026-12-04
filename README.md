@@ -1,15 +1,21 @@
 # LSH Estate Planning Law Track
 
 Estate Planning Law Training (5 days) runs on the standard LSH course engine, in the same format as the Business Law, Real Estate Law, Family Law, CM and EA / PA courses:
-- the Elite dashboard design, over a light "legacy oak" page background (`img/legacy-tree-light.webp`, drawn by `tools/make_bg.py`);
+- the **LSH Nexus** design standard (`css/lsh-nexus.css`, loaded last; visual only): the midnight navy top bar with the gold track title, gold pill buttons, the light canvas with a faint U.S. flag and scales of justice watermark (`img/lsh-nexus-watermark.webp`, drawn by `tools/make_bg.py`), Plus Jakarta Sans with Merriweather headings, and the LSH Legal VA instructor emblem in the corner of the lesson slides;
 - big and bold type (`css/ep-bold.css`);
 - the standard EA PA Scorecard and Admin shell;
 - standard routing: trainees sign in once on the LSH Training Portal and open the course from there;
-- the one-screen rule: every step fits the window with no page scrolling (`.github/scripts/fit.cjs` checks it, including the Practice Lab desk).
+- the one-screen rule: every view fits the window with no scrolling, the page or any panel in it. Long reading content (Case Profile tabs, desk exhibits and the client file, the Written Response, Know Your Tools, the agenda, Day complete) is split into **PAGE X OF Y** pages sized to the window; interactive panes (the desk's task side, the Knowledge Check) set their type a little smaller until they fit (`js/lsh-fit.js`). `.github/scripts/fit.cjs` checks every step, every desk tab and every Case Profile tab at 1366×768, 1920×1080 and 1280×720.
 
 Inside the course, a trainee goes from the Day cards to the day's **Before you start** objectives page, then through the day's steps one at a time. Each slide of the deck is a step, followed by the Practice Lab, the Knowledge Check and the Handouts. The course also has Presenter view with speaker's notes, the 🏅 Scorecard and the Admin batch scorecard.
 
-DAY_TABLE
+| Day | Title | Slides | Practice Lab |
+|---|---|---|---|
+| 1 | Foundations of Estate Planning and the Legal Assistant's Role | 70 | The Delacroix File |
+| 2 | Probate, Intestacy, Wills, Trusts and Incapacity Documents | 77 | The Brennan File |
+| 3 | Succession Planning, Diverse Families, Retirement Accounts, Elder Law and Trust Funding | 59 | The Takeda File |
+| 4 | Wills, Trusts, Execution Formalities and Guardianship | 100 | The Abernathy File |
+| 5 | Client Intake, Matter Management and Client Coordination | 97 | The Montoya File |
 
 ## The Practice Lab: the role at its desk
 Each day's Practice Lab simulates a shift as the estate planning legal assistant (VA) at the fictional **Hollister Estate Planning Group** in Pasadena, California, supervised by **Atty. Eleanor Hollister**, with senior paralegal Marcus Bell and office manager / notary Dana Ortiz. It plays on the **Desk** (`js/cs-practice.js`, `sim.desk`; styled by `css/ep-desk.css`):
@@ -22,6 +28,9 @@ Each day's Practice Lab simulates a shift as the estate planning legal assistant
 The **Knowledge Check** has 20 questions a day with feedback on every answer, scored out of 100.
 
 The **Written Response** has two real situations a day from the lab's client file (a relative calling for confidential information, a status memo for the attorney, a beneficiary offering to witness). The trainee writes what they would say and do.
+
+## 🗂 Case Profile
+The top bar's **🗂 Case Profile** (also opened from the desk's Client File tab) shows each day's client file as a dossier (`js/ep-case-profile.js`): a hero with the client and the file's epithet, 12 tabs (Read This First, Case Snapshot, Non-Negotiables & Deadlines, Why This Case Is Complex, Parties & Counsel Directory, Standing Case Instructions, Family & Goals, Planning Timeline, Assets & Titling, How Each Asset Passes, Key Documents & Exhibits, Do's and Don'ts). It is generated from the same `practiceLab.caseFile` as the desk (`js/ep-profiles.js`), so the profile and the exercises never disagree.
 
 ## Autograders (automatic, no trainer action)
 Every graded piece scores itself and lands on the 🏅 Scorecard and the Admin batch scorecard as the trainee works:

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Merriweather:wght@700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">   <!-- 🎨 LSH Nexus type: UI, editorial serif, numerics -->
 <style>
 /* The base tokens and building blocks are the CM course's (Case-Management-Training/index.html), so the two
    programs look the same; the classes keep their names there (.topbar, .card, .module-card, .page-hero). */
@@ -650,11 +651,15 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
 <link rel="stylesheet" href="/css/ep-bold.css?v=2026.12.03a">   <!-- 🔠 big and bold: the LSH type standard -->
-<link rel="stylesheet" href="/css/ep-desk.css?v=2026.12.03a">   <!-- 🗂 the Practice Lab desk: the role simulated at its workstation -->
+<link rel="stylesheet" href="/css/ep-desk.css?v=2026.12.04a">   <!-- 🗂 the Practice Lab desk: the role simulated at its workstation -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04a">   <!-- 🎨 LSH Nexus design standard (visual layer only), loaded last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
-<script src="/js/ep-practice.js?v=2026.12.03a"></script>
+<script src="/js/ep-practice.js?v=2026.12.04a"></script>
+<script src="/js/ep-profiles.js?v=2026.12.04a"></script>
+<script src="/js/ep-case-profile.js?v=2026.12.04a"></script>
+<script src="/js/lsh-fit.js?v=2026.12.04a"></script>   <!-- 📄 one screen, no scrolling: long pages are paged, interactive panes shrink to fit -->
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
@@ -887,6 +892,7 @@ function topbar(){
   const nav = [];
   if(state.isAdmin || state.traineeId){
     nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
+    if(window.EPProfile) nav.push(`<button class="${state.view === "profile" ? "active" : ""}" onclick="goto('profile')">🗂 Case Profile</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
     if(state.isAdmin) nav.push(`<button class="${state.view === "admin" ? "active" : ""}" onclick="goto('admin')">🛡 Admin</button>`);
@@ -1164,10 +1170,21 @@ function viewPlayer(){
         <span class="mono step-count">Step ${i + 1} of ${steps.length}</span>
         <button class="btn btn-ghost pb-full" onclick="stageFullScreen()">⛶ Full screen</button>
         <button class="btn btn-ghost pb-pres" onclick="openPresenter()">🖥 Presenter view</button>
+        ${nexusDock(steps, i)}
         ${i < steps.length - 1 ? `<button class="btn btn-primary next-btn" onclick="stepTo(${i + 1})">Next →</button>` : `<button class="btn btn-primary next-btn" onclick="goto('dashboard')">Finish →</button>`}
       </div>
     </div>
   </div>`;
+}
+// 🎨 LSH Nexus dock (visual only): progress dots around the current step and a NEXT UP preview of the following step.
+function nexusDock(steps, i){
+  try{
+    const titleOf = (s) => !s ? "" : s.type === "agenda" ? "Training Agenda" : s.type === "module" ? (s.slide != null && deckOf(s.module) && deckOf(s.module).slides[s.slide] ? deckOf(s.module).slides[s.slide].title : s.module.title) : "Day Complete";
+    const lo = Math.max(0, Math.min(i - 3, steps.length - 7)), dots = [];
+    for(let k = lo; k < Math.min(steps.length, lo + 7); k++) dots.push(`<span class="nx-dot${k === i ? " on" : k < i ? " past" : ""}"></span>`);
+    const nx = steps[i + 1];
+    return `<span class="nx-dots" aria-hidden="true">${dots.join("")}</span>${nx ? `<span class="nx-next" title="${esc(titleOf(nx))}"><small>NEXT UP</small><b>${esc(titleOf(nx))}</b></span>` : ""}`;
+  }catch(e){ return ""; }
 }
 // What a module's step shows, by its kind.
 function frameNote(text, page){ return `<p class="frame-note">${esc(text)} ${page ? `<a href="${esc(page)}" target="_blank" rel="noopener">Open in a new tab ↗</a>` : ""}</p>`; }
@@ -1234,7 +1251,7 @@ function moduleBody(m){
     return `<div class="qa-head"><span>Answer each question in your own words. ${state.isAdmin ? "" : "Your answers save to your account as you type."} Name your document <b class="mono">${esc(m.naming)}</b>.</span>
         ${state.isAdmin ? "" : `<span class="qa-count">${n}/${m.questions.length} answered</span><button class="btn btn-sm btn-primary" onclick="checkAnswers('${m.id}')">🏅 Check my answers</button><button class="btn btn-sm btn-orange" onclick="copyAnswers('${m.id}')">⧉ Copy all answers</button>`}</div>
       ${!state.isAdmin && ((state.progress || {}).answerGrades || {})[m.id] ? (() => { const g = state.progress.answerGrades[m.id]; return `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · ${g.covered} of ${g.total} key concepts covered · checked ${esc(new Date(g.at).toLocaleString())}</div>`; })() : ""}
-      <ol class="qa-list">${m.questions.map((q, j) => `<li><p>${q.core ? '<span class="core-tag">★ Core</span> ' : ""}${esc(q.q)}</p>${qaFeedback(m, j)}${state.isAdmin ? "" : `<textarea rows="3" aria-label="Your answer to question ${j + 1}" oninput="saveAnswer('${m.id}',${j},this.value)">${esc(a[j] || "")}</textarea>`}</li>`).join("")}</ol>`;
+      <ol class="qa-list">${m.questions.map((q, j) => `<li><p>${q.core ? '<span class="core-tag">★ Core</span> ' : ""}${esc(q.q)}</p>${qaFeedback(m, j)}${state.isAdmin ? "" : `<textarea rows="3" placeholder="Your answer, in complete sentences." aria-label="Your answer to question ${j + 1}" oninput="saveAnswer('${m.id}',${j},this.value)">${esc(a[j] || "")}</textarea>`}</li>`).join("")}</ol>`;
   }
   if(m.kind === "guide"){
     return `<div class="guide">${m.sections.map((g, gi) => `<section class="guide-sec"><h3>${esc(g.h)}</h3>
@@ -1496,6 +1513,7 @@ function render(){
   else if(state.view === "day" && dayByNum(state.dayNum)) main = viewDay();
   else if(state.view === "player" && dayByNum(state.dayNum)) main = viewPlayer();
   else if(state.view === "desk") main = LNDesk.view();
+  else if(state.view === "profile" && window.EPProfile) main = EPProfile.view();
   else if(state.view === "scorecards" && state.isAdmin) main = CSScore.adminView();
   else if(state.view === "scorecard" && !state.isAdmin) main = CSScore.view();
   else { state.view = "dashboard"; main = viewDashboard(); }

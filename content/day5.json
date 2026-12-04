@@ -883,7 +883,34 @@
      "date": "01/12/2027",
      "item": "Rafael's hip replacement surgery"
     }
-   ]
+   ],
+   "profile": {
+    "emblem": "🗂",
+    "epithet": "New Matter Intake · Special Needs · Conflict Match",
+    "complexity": [
+     "Gabriel (27) has Down syndrome and receives SSI and Medi-Cal, so any inheritance planning for him is a legal judgment for the attorney.",
+     "Rafael's 2004 401(k) beneficiary form still names his former wife Lorena, who is a current firm client, so the conflict check comes back with a match.",
+     "This is a second marriage for both clients, with children from earlier marriages on each side.",
+     "The Big Bear cabin is held in joint tenancy with Rafael's brother, and Rafael's hip surgery on 01/12/2027 sets the deadline."
+    ],
+    "rules": [
+     "No consultation is confirmed until Atty. Hollister clears the conflict check.",
+     "Only Rafael and Teresa may receive information about the matter; the engagement agreement names no one else.",
+     "Every lead, call and appointment change is entered in the matter system the same day."
+    ],
+    "dos": [
+     "Create the lead and matter with complete, correctly spelled details.",
+     "Run the conflict check on every party, including former spouses and family members.",
+     "Confirm, reschedule or cancel appointments following the firm's SOPs, in writing.",
+     "Convert the matter, set up the folders and tasks, and send the invoice once they hire the firm."
+    ],
+    "donts": [
+     "Don't advise on special needs trusts, SSI or Medi-Cal.",
+     "Don't confirm to Isabel, Daniel or anyone else that the Montoyas are clients.",
+     "Don't send documents to the financial advisor without written consent.",
+     "Don't tell Rafael that his verbal beneficiary change 'counts'."
+    ]
+   }
   },
   "activities": [
    {

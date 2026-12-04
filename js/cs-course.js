@@ -24,8 +24,8 @@ window.LN_COURSE = {
   {
    "day": 1,
    "title": "Foundations of Estate Planning and the Legal Assistant's Role",
-   "theme": "Entities, Formation, Intake & Due Diligence",
-   "icon": "💼",
+   "theme": "Foundations, the Legal Assistant's Role & Intake",
+   "icon": "🏛️",
    "objectives": [
     "Explain what estate planning is, why it is more than writing a will, and why it matters for clients who are not wealthy",
     "Define the core estate planning vocabulary, including will, trust, executor, trustee, heir, beneficiary, probate, ancillary probate and non-probate asset",
@@ -286,8 +286,8 @@ window.LN_COURSE = {
   {
    "day": 2,
    "title": "Probate, Intestacy, Wills, Trusts and Incapacity Documents",
-   "theme": "Governance Records, IP & Apostilles",
-   "icon": "🏛️",
+   "theme": "Probate, Intestacy, Wills, Trusts & Incapacity",
+   "icon": "📜",
    "objectives": [
     "Distinguish probate assets from non-probate assets and explain how each type passes at death",
     "Describe the steps of the probate process and the legal assistant's role at each step",
@@ -493,8 +493,8 @@ window.LN_COURSE = {
   {
    "day": 3,
    "title": "Succession Planning, Diverse Families, Retirement Accounts, Elder Law and Trust Funding",
-   "theme": "Contracts, E-Signatures & Bankruptcy",
-   "icon": "✍️",
+   "theme": "Succession, Diverse Families, Retirement Accounts & Trust Funding",
+   "icon": "🧭",
    "objectives": [
     "Explain what happens when a person dies intestate and outline the general order of inheritance, noting who intestacy leaves out",
     "Describe the purpose and articles of the Uniform Probate Code and why California practice follows the California Probate Code instead",
@@ -681,8 +681,8 @@ window.LN_COURSE = {
   {
    "day": 4,
    "title": "Wills, Trusts, Execution Formalities and Guardianship",
-   "theme": "Litigation, Compliance, M&A & Cap Tables",
-   "icon": "⚖️",
+   "theme": "Wills, Trusts, Execution & Guardianship",
+   "icon": "✍️",
    "objectives": [
     "Identify the core components of a valid will and the key people named in it",
     "Explain how a pour-over will works with a revocable living trust and why it does not avoid probate",
@@ -879,7 +879,7 @@ window.LN_COURSE = {
   {
    "day": 5,
    "title": "Client Intake, Matter Management and Client Coordination",
-   "theme": "Legal Tech, Calendars & Case Management",
+   "theme": "Client Intake, Matter Management & Coordination",
    "icon": "🗂️",
    "objectives": [
     "Explain how estate planning goals differ for families with children, families with special needs members, blended families, and single or unmarried clients",

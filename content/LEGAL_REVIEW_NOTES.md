@@ -56,3 +56,14 @@
 - Slide 8: Notice must be mailed at least 15 days before the hearing (Prob. Code §8110).
 - Slide 66: Control of remains is governed by Health & Safety Code §7100.
 - Slide 76: The file-naming example differs from the firm's house rule.
+## Day 1
+- Slide 30: The annual gift tax exclusion is $19,000 for 2026, not $18,000.
+- Slide 33: California accepts holographic wills; the signature and material provisions must be in the testator's handwriting (Prob. Code §6111).
+- Slide 36: California wills are not notarized. A will is self-proving through the attestation clause signed under penalty of perjury (Prob. Code §8220).
+- Slide 32: California has no elective share. It is a community property state, and the omitted-spouse rules apply.
+- Slide 34: California enforces no-contest clauses only in the narrow cases of Prob. Code §21311.
+- Slides 18, 20: A revocable trust gives no protection from the settlor's creditors (Prob. Code §§18200, 15304).
+- Slides 14, 17, 26, 41, 45, 51: A will nominates a guardian for minor children; the court makes the appointment.
+- Slide 49: In California the health care document is the Advance Health Care Directive (Prob. Code §4701 form).
+- Slides 15, 19, 25: A springing power of attorney is an option, not the default; most California durable POAs take effect at signing.
+- Slide 35: California's default intestate distribution is per capita at each generation (Prob. Code §240).
