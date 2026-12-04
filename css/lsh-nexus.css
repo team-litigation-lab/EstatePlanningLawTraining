@@ -184,3 +184,21 @@ html:root body:not(#nx1):not(#nx2) .topbar .who{color:var(--nx-on-dark-2) !impor
 /* a pager on a white pane (the desk) inside the dark stage keeps the navy-on-white pill */
 .stage .dk-pane .nx-pager .nx-pg{background:#FFFFFF;color:var(--nx-navy);border-color:var(--nx-navy);}
 .stage .dk-pane .nx-pager button.nx-prev{background:var(--nx-navy);color:#FFFFFF;}
+
+/* ---------- 🔤 the lesson content's standard font: League Spartan ----------
+   Everything a trainee reads and answers inside a lesson (the stage, its title, every step's content, the Practice
+   Lab desk, the Knowledge Check, the Written Response and the day's Objectives page) is set in League Spartan.
+   Numerics, clocks and the desk's exhibit papers (emails, deeds, forms) keep their monospace, as documents do. */
+:root{ --nx-lesson:'League Spartan', 'Plus Jakarta Sans', system-ui, sans-serif; }
+html:root body:not(#nxL1):not(#nxL2) .stage,html:root body:not(#nxL1):not(#nxL2) .stage *,html:root body:not(#nxL1):not(#nxL2) .di-card,html:root body:not(#nxL1):not(#nxL2) .di-card *,html:root body:not(#nxL1):not(#nxL2) .obj-wrap,html:root body:not(#nxL1):not(#nxL2) .obj-wrap *{font-family:var(--nx-lesson) !important;}
+html:root body:not(#nxL1):not(#nxL2) .stage .mono,html:root body:not(#nxL1):not(#nxL2) .stage .num,html:root body:not(#nxL1):not(#nxL2) .stage .step-count,html:root body:not(#nxL1):not(#nxL2) .stage .dk-status,html:root body:not(#nxL1):not(#nxL2) .stage .dk-status *,
+html:root body:not(#nxL1):not(#nxL2) .stage .dk-paper,html:root body:not(#nxL1):not(#nxL2) .stage .dk-paper *,html:root body:not(#nxL1):not(#nxL2) .stage .nx-pg,html:root body:not(#nxL1):not(#nxL2) .stage .dk-when,html:root body:not(#nxL1):not(#nxL2) .stage .np-time .num,
+html:root body:not(#nxL1):not(#nxL2) .stage .stage-banner,html:root body:not(#nxL1):not(#nxL2) .stage code,html:root body:not(#nxL1):not(#nxL2) .di-card .mono{font-family:var(--nx-mono) !important;}
+/* tight, confident headings */
+html:root body:not(#nxL1):not(#nxL2) .stage .stage-title,html:root body:not(#nxL1):not(#nxL2) .stage h2,html:root body:not(#nxL1):not(#nxL2) .stage h3,html:root body:not(#nxL1):not(#nxL2) .stage h4,html:root body:not(#nxL1):not(#nxL2) .di-card h1,html:root body:not(#nxL1):not(#nxL2) .di-card h2{letter-spacing:-.005em;}
+
+/* League Spartan is embedded in the platform (fonts/, SIL Open Font License), so the lesson font never depends on Google Fonts */
+@font-face{font-family:'League Spartan';font-style:normal;font-display:swap;font-weight:100 900;src:url("/fonts/league-spartan-latin-wght-normal.woff2") format("woff2-variations"),url("/fonts/league-spartan-latin-wght-normal.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'League Spartan';font-style:normal;font-display:swap;font-weight:100 900;src:url("/fonts/league-spartan-latin-ext-wght-normal.woff2") format("woff2-variations"),url("/fonts/league-spartan-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}

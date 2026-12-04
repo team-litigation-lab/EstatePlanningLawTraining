@@ -101,7 +101,9 @@ function page(c, sel, i){
   pg.querySelector(".nx-more").onclick = () => guard(() => show(pageOf.get(key) + 1));
   // a focused answer box (Tab key) brings its page into view
   c.addEventListener("focusin", (e) => { const k = units.findIndex((u) => u.contains(e.target)); if(k < 0) return; const p = pages.findIndex(([a, b]) => k >= a && k < b); if(p >= 0 && p !== pageOf.get(key)) guard(() => show(p)); });
-  show(pageOf.has(key) ? pageOf.get(key) : 0);
+  // the box being typed in never goes out of view: its page is the one shown
+  const fk = units.findIndex((u) => u.contains(document.activeElement)), fp = fk < 0 ? -1 : pages.findIndex(([a, b]) => fk >= a && fk < b);
+  show(fp >= 0 ? fp : pageOf.has(key) ? pageOf.get(key) : 0);
 }
 
 function shrink(c){
