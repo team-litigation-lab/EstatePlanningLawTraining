@@ -9,7 +9,7 @@ const BASE = process.argv[2] || 'http://localhost:8787/';
 const b64u = (b) => Buffer.from(b).toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(crypto.createHmac('sha256', 'portal-sso:ci-portal').update(p).digest())}`; };
 // One screen, no scrolling: no reading or work container may need a scrollbar (js/lsh-fit.js pages or shrinks them).
-const INNER = '.stage-body, .np-body, .dk-doc, .dk-work-body, .qa-list, .tools-grid, .done-box, .vcards';
+const INNER = '.stage-body, .np-body, .dk-doc, .dk-work-body, .qa-list, .tools-grid, .done-box, .vcards, .ag-focus, .ag-list, .nx-acts, .nx-grid';
 const inner = (p) => p.evaluate((sel) => [...document.querySelectorAll(sel)].filter((c) => c.offsetParent && c.scrollHeight > c.clientHeight + 2)
   .map((c) => `.${c.className.split(' ')[0]} needs ${c.scrollHeight - c.clientHeight}px more`), INNER);
 const settle = async (p) => { await p.waitForTimeout(120); await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => requestAnimationFrame(r))))); };
