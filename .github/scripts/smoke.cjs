@@ -42,7 +42,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     // The Portal sign-in's "Opening your training…" cover is lifted as soon as the dashboard is drawn (not after its 10 s fallback).
     await p.waitForFunction(() => ![].some.call(document.documentElement.children, (el) => el.style && el.style.zIndex === '2147483000'), null, { timeout: 2000 });
     // The banner, as in the CM course: the completion ribbon and the title (no Roadmap button).
-    assert.match(await p.textContent('.dash-top h1'), /Estate Planning Law Professional Training Workshop/);
+    assert.match(await p.textContent('.nx-hero h1'), /Estate Planning Law Professional Training Workshop/);
     assert.match(await p.getAttribute('.completion-ribbon', 'aria-label'), /^0% /);
     assert.equal(await p.locator('.dash-roadmap-btn').count(), 0, 'the banner has no Roadmap button');
     assert.deepEqual(await p.$$eval('.day-card .mh-day', (els) => els.map((e) => e.textContent.trim())), ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5'], 'the dashboard is Day cards');

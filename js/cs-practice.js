@@ -440,27 +440,53 @@ window.CS_PRACTICE = {
       ${assets.length ? `<h5>🏠 Assets</h5><table class="dk-t"><thead><tr><th>Asset</th><th>Titled / owner</th><th class="num">Value</th><th>Passes by</th></tr></thead><tbody>${assets.map((a) => `<tr><td>${E(a.asset)}</td><td>${E(a.title || "")}</td><td class="num">${usd(a.value)}</td><td>${E(a.passes || "")}</td></tr>`).join("")}<tr class="dk-tot"><td colspan="2">Total</td><td class="num">${usd(total)}</td><td></td></tr></tbody></table>` : ""}
       ${(F.keyDates || []).length ? `<h5>📅 Key dates</h5><ul class="dk-dates">${F.keyDates.map((k) => `<li><b>${E(k.date)}</b> ${E(k.item)}</li>`).join("")}</ul>` : ""}`;
   }
+  // 🧪 LSH Academy View 4, the Practice Lab: a breadcrumb bar, the day's activities (25%) and the activity's stage (75%):
+  // its header (title, SKILL ACTIVITY, Your Task, 💡 Tips), the desk (the assignment, exhibits and client file in tabs)
+  // beside the task, and the tool buttons. Grading, saving and every tab work as before.
+  const MONO = (t) => E(t).replace(/(\b\d{1,2}\/\d{1,2}\/\d{2,4}\b|\b\d{1,2}:\d{2}\s*[ap]\.m\.|\$[\d,]+(?:\.\d+)?|§+\s?[\d.()a-z]+|\b[A-Z]{2,}(?: - [A-Za-z .]+)+ - MM\.DD\.YYYY\b)/g, '<span class="dk-mono">$1</span>');
   function deskHtml(m, sim, r, all, cur){
-    const id = m.id, D = sim.desk, sc = sim.scenarios[cur.si], st = cur.st, ex = sc.exhibits || [];
+    const id = m.id, D = sim.desk, sc = sim.scenarios[cur.si], st = cur.st, ex = sc.exhibits || [], F = D.file || {};
+    const dn = Number((String(m.sim).match(/(\d+)/) || [])[1]);
     const tab = r.tab || "brief";
     const tabs = [["brief", "📋 Assignment", "The assignment"]].concat(ex.map((x, i) => ["x" + i, (KIND[x.kind] || "📎") + " " + (String(x.label).split(/\s+[-–—:]\s+/)[0] || "Exhibit " + (i + 1)), x.label]), [["file", "🗂 Client File", "The client file"]]);
     let doc;
-    if(tab === "file"){ const dn = Number((String(m.sim).match(/(\d+)/) || [])[1]); doc = fileHtml(D.file || {}) + (window.EPProfile && dn ? `<p class="dk-hint"><button class="btn btn-sm btn-ghost" type="button" onclick="EPProfile.open(${dn})">🗂 Open the full Case Profile ↗</button></p>` : ""); }
+    if(tab === "file"){ doc = fileHtml(F) + (window.EPProfile && dn ? `<p class="dk-hint"><button class="btn btn-sm btn-ghost" type="button" onclick="EPProfile.open(${dn})">🗂 Open the full Case Profile ↗</button></p>` : ""); }
     else if(tab[0] === "x" && ex[+tab.slice(1)]){ const x = ex[+tab.slice(1)]; doc = `<h4>${KIND[x.kind] || "📎"} ${E(x.label)}</h4><div class="dk-paper dk-k-${E(x.kind || "document")}">${E(x.content)}</div>`; }
-    else doc = `<h4>📋 ${E(sc.title)}</h4>${sc.clock ? `<p class="dk-when">🕘 ${E(sc.clock)}</p>` : ""}${(sc.brief || []).map((b) => `<p>${E(b)}</p>`).join("")}
+    else doc = `<div class="nx-case"><span class="nx-case-ic" aria-hidden="true">📁</span><div><small>YOUR CASE</small><b>${E(F.client || sc.title)}</b>${F.matter ? `<span>${E(F.matter)}</span>` : ""}</div></div>
+      <h5 class="nx-wtd">What to do${sc.clock ? ` <span class="dk-mono">🕘 ${E(sc.clock)}</span>` : ""}</h5>
+      <ol class="nx-steps">${(sc.brief || []).map((b) => `<li>${MONO(b)}</li>`).join("")}</ol>
       ${ex.length ? `<p class="dk-hint">📎 Read ${ex.length === 1 ? "the exhibit" : `the ${ex.length} exhibits`} in the tabs above, and check the 🗂 Client File whenever you need a name, an asset or a date.</p>` : ""}`;
     const scStart = all.findIndex((x) => x.si === cur.si), inSc = r.at - scStart + 1;
-    return `<div class="dk-desk">
-      <aside class="dk-pane" aria-label="Your desk: the assignment, exhibits and client file">
-        <div class="dk-tabs" role="tablist">${tabs.map((t) => `<button type="button" role="tab" aria-selected="${t[0] === tab}" class="dk-tab${t[0] === tab ? " on" : ""}" title="${E(t[2])}" onclick="CSPractice.tab('${id}', '${t[0]}')">${E(t[1])}</button>`).join("")}</div>
-        <div class="dk-doc" tabindex="0">${doc}</div>
-      </aside>
-      <section class="dk-work" aria-label="Your task">
-        <div class="dk-work-head"><div class="dk-status"><span>🕘 ${E(clockAt(sc, all, r.at))}</span><span>Activity ${cur.si + 1} of ${sim.scenarios.length} · Task ${inSc} of ${sc.steps.length}</span><span>Score ${scoreOf(r)}</span></div>
-        <div class="dk-act"><b>${E(sc.title)}</b></div></div>
-        <div class="dk-work-body">${st.from ? msgHtml(st.from) : st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
-        <div class="px-step dk-step"><p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>
+    const acts = byActivity(sim, r);
+    return `<div class="dk-desk nx-lab">
+      <nav class="nx-crumbs" aria-label="Where you are">${dn ? `<button type="button" class="nx-back" onclick="goto('day',${dn})">← Back to Day ${dn}</button>` : ""}
+        <span class="nx-trail">PRACTICE LAB · DAY ${dn || ""} · ACTIVITY ${cur.si + 1} OF ${sim.scenarios.length} · <b>${E(sc.title)}</b></span></nav>
+      <aside class="nx-acts" aria-label="Day ${dn}'s activities"><h4>Day ${dn}'s Activities</h4>
+        <ol>${sim.scenarios.map((x, k) => `<li class="${k < cur.si ? "ok" : k === cur.si ? "on" : ""}"><span class="nx-an">${k < cur.si ? "✓" : k + 1}</span><span class="nx-at"><b>${E(x.title)}</b>${x.clock ? `<small class="dk-mono">${E(x.clock)}</small>` : ""}</span>${k < cur.si ? `<em class="${acts[k].s >= 80 ? "good" : "low"}">${acts[k].s}</em>` : ""}</li>`).join("")}</ol></aside>
+      <section class="nx-lstage" aria-label="The activity">
+        <header class="nx-lhead"><div class="nx-lh-t"><h3>${E(sc.title)}</h3><span class="nx-skill">Skill Activity</span>
+          <p class="dk-status"><span>Your Task: ${inSc} of ${sc.steps.length}</span><span>🕘 ${E(clockAt(sc, all, r.at))}</span><span>Score ${scoreOf(r)}</span></p></div>
+          <button type="button" class="nx-tips" onclick="CSPractice.tips(${dn || 0})">💡 Tips</button></header>
+        <div class="nx-lbody">
+          <aside class="dk-pane" aria-label="Your desk: the assignment, exhibits and client file">
+            <div class="dk-tabs" role="tablist">${tabs.map((t) => `<button type="button" role="tab" aria-selected="${t[0] === tab}" class="dk-tab${t[0] === tab ? " on" : ""}" title="${E(t[2])}" onclick="CSPractice.tab('${id}', '${t[0]}')">${E(t[1])}</button>`).join("")}</div>
+            <div class="dk-doc" tabindex="0">${doc}</div>
+          </aside>
+          <section class="dk-work" aria-label="Your task">
+            <div class="dk-work-body">${st.from ? msgHtml(st.from) : st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
+            <div class="px-step dk-step"><p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>
+          </section>
+        </div>
+        <footer class="nx-lfoot">${window.EPProfile && dn ? `<button type="button" onclick="EPProfile.open(${dn})">🗂 Case Profile</button>` : ""}<button type="button" onclick="CSPractice.tab('${id}', 'file')">📂 Client File</button><button type="button" onclick="CSPractice.tab('${id}', 'brief')">📋 Assignment</button></footer>
       </section></div>`;
+  }
+  // 💡 Tips: the day's file rules, do's and don'ts (from the Case Profile, the single source of truth) and the house formats.
+  function tips(dn){
+    const P = ((window.EP_PROFILES || {}).profiles || []).find((x) => x.day === dn), pr = (P && P.file && P.file.profile) || {};
+    const li = (xs) => (xs || []).map((x) => `<li>${E(x)}</li>`).join("");
+    window.overlay(`<div class="mh-day">💡 Tips · Day ${dn}${P ? " · " + E(P.lab.replace(/^Practice Lab:\s*/, "")) : ""}</div><div class="mh-title">Before you answer</div>`,
+      `<div class="nx-exp">${pr.rules ? `<section><h4>⛔ Non-negotiables</h4><ul>${li(pr.rules)}</ul></section>` : ""}${pr.dos ? `<section><h4>✅ Do</h4><ul>${li(pr.dos)}</ul></section>` : ""}${pr.donts ? `<section><h4>🚫 Don't</h4><ul>${li(pr.donts)}</ul></section>` : ""}
+      ${!pr.rules && !pr.dos ? `<section><h4>Every task</h4><ul><li>Read the assignment and every exhibit before you answer.</li><li>Legal questions go to the attorney.</li></ul></section>` : ""}</div>`);
   }
   // The sim clock: the activity's start time, moved on by each message that has arrived since (an earlier message waited in the inbox).
   const minsOf = (t) => { const m = /(\d{1,2}):(\d{2})\s*([ap])\.?m/i.exec(t || ""); return m ? (+m[1] % 12 + (/p/i.test(m[3]) ? 12 : 0)) * 60 + +m[2] : null; };
@@ -532,6 +558,7 @@ window.CS_PRACTICE = {
       if(r.pick.length === st.items.length){ r.input = r.pick; record(id, st, r.pick.filter((x, j) => x === j).length); }
       redraw(id); },
     unpick(id){ const r = run(id); r.pick = (r.pick || []).slice(0, -1); redraw(id); },
+    tips,
     tab(id, t){ run(id).tab = t; const el = document.getElementById("px-" + id), m = window.moduleById(id); if(el && m) el.innerHTML = html(m); },
     next(id){ const r = run(id), m = window.moduleById(id), all = steps(simOf(m)), n = all.length;
       if(all[r.at + 1] && all[r.at] && all[r.at + 1].si !== all[r.at].si) r.tab = null;   // a new activity opens on its assignment
