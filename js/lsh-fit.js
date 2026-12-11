@@ -34,7 +34,7 @@ function unitsOf(c){
   const walk = (el) => {
     [].forEach.call(el.children, (k) => {
       if(k.classList.contains("nx-pager")) return;
-      if(k.classList.contains("dk-paper")){ splitPaper(k); out.push(...k.children); return; }
+      if(k.classList.contains("dk-paper")){ if(k.children.length && !k.dataset.nxSplit){ walk(k); return; } splitPaper(k); out.push(...k.children); return; }   // a sheet with its own headings, lists and tables pages by those
       if((/^(UL|OL)$/.test(k.tagName) || k.classList.contains("agenda-grid")) && c !== k){ out.push(...k.children); return; }
       if(k.tagName === "TABLE"){ [].forEach.call(k.tBodies, (b) => out.push(...b.rows)); return; }
       out.push(k);
@@ -46,7 +46,7 @@ function unitsOf(c){
 }
 // A list, table or paper whose items are all hidden is hidden too, so its heading row does not show alone.
 function tidyGroups(c){
-  c.querySelectorAll("ul,ol,table,.dk-paper,.agenda-grid").forEach((g) => {
+  [...c.querySelectorAll("ul,ol,table,.dk-paper,.agenda-grid")].reverse().forEach((g) => {   // inner groups first, so a sheet whose lists are all hidden hides too
     const items = g.tagName === "TABLE" ? [].concat(...[].map.call(g.tBodies, (b) => [...b.rows])) : [...g.children];
     g.classList.toggle("nx-hide", items.length > 0 && items.every((x) => x.classList.contains("nx-hide")));
   });
