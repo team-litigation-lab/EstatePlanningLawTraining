@@ -45,11 +45,13 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
           await p.click('.dk-intro .btn-primary');
           await p.waitForSelector('.dk-desk');
           const deskFits = async (when) => {
-            const r = await p.evaluate(() => ({ bar: document.querySelector('.player-bar').getBoundingClientRect().bottom,
-              desk: document.querySelector('.dk-desk').getBoundingClientRect().bottom, top: document.querySelector('.player-bar').getBoundingClientRect().top,
-              scroll: document.scrollingElement.scrollHeight - window.innerHeight }));
+            // while a shift is open the Previous / Next bar steps aside and the lab runs to the foot of the window
+            const r = await p.evaluate(() => { const b = document.querySelector('.player-bar'), shown = b && b.offsetParent !== null, foot = document.querySelector('.lsh-foot');
+              const lim = shown ? b.getBoundingClientRect().top : (foot ? foot.getBoundingClientRect().top : innerHeight); return { bar: shown ? b.getBoundingClientRect().bottom : 0,
+              desk: document.querySelector('.dk-desk').getBoundingClientRect().bottom, top: lim,
+              scroll: document.scrollingElement.scrollHeight - window.innerHeight }; });
             if (r.bar > vp.height) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the Previous / Next bar is below the window`);
-            if (r.desk > r.top + 1) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the desk runs under the Previous / Next bar`);
+            if (r.desk > r.top + 1) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the desk runs under the Previous / Next bar or the window's foot`);
             if (r.scroll > 1) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): the page scrolls by ${r.scroll}px`);
             await settle(p);
             for (const x of await inner(p)) fail.push(`${vp.width}×${vp.height} Day ${n} Practice Lab desk (${when}): ${x}`);
@@ -59,7 +61,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
           for (let k = 0; k < tabs; k++) { await p.click(`.dk-tab >> nth=${k}`); await deskFits(`desk tab ${k + 1}`); }
           if (await p.$('.dk-work .px-opt')) { await p.click('.dk-work .px-opt'); await deskFits('feedback'); }
         }
-        if (i < total) await p.click('.next-btn');
+        if (i < total) { if (await p.isVisible('.next-btn')) await p.click('.next-btn'); else await p.$eval('.next-btn', (b) => b.click()); }
       }
       await p.click('.nav button:has-text("Dashboard")');
       await p.waitForSelector('.day-card');
