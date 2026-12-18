@@ -883,7 +883,6 @@ function dayProg(d, rec){ const dp = ((rec || state.trainee) || {}).dayProgress 
 function moduleDone(m, rec){ const p = dayProg(dayByNum(m.day), rec); return !!(p.modules && p.modules[m.id]); }
 function dayCount(d, rec){ return d.modules.filter((m) => moduleDone(Object.assign({ day: d.day }, m), rec)).length; }
 function dayStatus(d, rec){ const p = dayProg(d, rec); return p.done ? "done" : (dayCount(d, rec) || p.step) ? "open" : "new"; }
-function pillFor(st){ return st === "done" ? '<span class="pill pill-done">✓ Completed</span>' : st === "open" ? '<span class="pill pill-open">In progress</span>' : '<span class="pill pill-new">Not started</span>'; }
 // The trainee's place in a day, and what moving on from a step records: a module is complete once they go past it,
 // the day once they finish its last step. A trainer moves freely and nothing is recorded.
 function recordStep(d, from, to){
@@ -976,7 +975,6 @@ function completionRibbonSvg(pct){
     <text x="${cx}" y="${cy + 16}" text-anchor="middle" font-family="IBM Plex Mono" font-weight="700" font-size="7" letter-spacing=".4" fill="#3A2A05" opacity=".85">${pct >= 100 ? "DONE" : "COMPLETE"}</text>
   </svg>`;
 }
-const SPARK = (lead) => `<svg class="hero-spark${lead ? " hero-spark-lead" : ""}" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 L24.5 15.5 L38 20 L24.5 24.5 L20 38 L15.5 24.5 L2 20 L15.5 15.5 Z" fill="#F0C08A"/><path d="M33 3 L34.6 7.4 L39 9 L34.6 10.6 L33 15 L31.4 10.6 L27 9 L31.4 7.4 Z" fill="#fff"/><circle cx="6" cy="33" r="2.4" fill="#B5651F"/></svg>`;
 // Where the trainee left off: the first day that isn't done and has been started, at its saved step.
 function resumeTarget(){
   if(state.isAdmin) return null;
@@ -986,32 +984,12 @@ function resumeTarget(){
   return { day: d.day, step: i, label: `Day ${d.day} · ${steps[i].title}` };
 }
 function resumeDay(){ const r = resumeTarget(); if(r){ state.dayNum = r.day; state.step = r.step; goto("player"); } }
-function dashBanner(){
-  const done = state.isAdmin ? 0 : COURSE.days.filter((d) => dayProg(d).done).length;
-  const pct = Math.round(done / COURSE.days.length * 100), r = resumeTarget();
-  // the EA / PA Track's hero: the LSH logo, the track as an eyebrow pill, the headline between sparks and its strapline, the completion seal
-  return `<div class="dash-top">
-    <div class="dash-hero has-lsh-logo"><img class="lsh-hero-logo" alt="Legal Support Help" src="/js/lsh-logo-dark.png">
-      <div class="dash-hero-text">
-        <p class="eyebrow">${esc((COURSE.track || "").toUpperCase())}</p>
-        <h1><span class="hl">${SPARK(true)}${esc(COURSE.headline || "")}${SPARK(false)}</span></h1>
-        ${COURSE.strapline ? `<p>${esc(COURSE.strapline)}</p>` : ""}
-      </div>
-      <div class="dash-hero-ribbon">${completionRibbonSvg(pct)}</div>
-    </div>
-    ${r ? `<div class="dash-hero-row"><button type="button" class="dash-resume-btn" onclick="resumeDay()" title="Back to ${esc(r.label)}">▶ Continue where you left off<span>${esc(r.label)}</span></button></div>` : ""}
-  </div>`;
-}
-// The dashboard, in the CM course's standard: the banner, 🧰 Know Your Tools, one framed Day card per day (Day n · title in
-// the head; the icon, the theme and the day's status in the middle; Start / Review over ☰ Topics and 🏅 Scorecard; the day's
-// recorded class at the foot), then the stats band (progress, scores and My Score Card) under the cards.
 function openModule(day, id){
   const d = dayByNum(day); if(!d) return;
   // the module's first step (a slide deck is one step per slide, so a module's step is looked up, not counted)
   const i = stepsOf(d).findIndex((s) => s.type === "module" && s.module.id === id); if(i < 0) return;
   state.dayNum = day; state.step = i; goto("player");
 }
-function footModule(d){ return d.modules.find((m) => m.kind === "video") || d.modules.find((m) => m.kind === "practice"); }
 function dayStatusLine(d, st, sc){
   if(state.isAdmin) return `<b>${d.modules.length}</b> modules · <b>${d.topics.length}</b> topics`;
   const x = sc && sc.days.find((y) => y.day === d.day);
@@ -1019,36 +997,6 @@ function dayStatusLine(d, st, sc){
   if(st === "open") return `<b>${dayCount(d)}/${d.modules.length}</b> modules done`;
   if(st === "done") return "✓ Completed";
   return "";
-}
-function ktBanner(){
-  const d = COURSE.days.find((x) => x.modules.some((m) => m.kind === "tools")); if(!d) return "";
-  const m = d.modules.find((x) => x.kind === "tools");
-  return `<div class="kt-card"><span class="kt-card-ic" aria-hidden="true">🧰</span><div><b>Know Your Tools</b><small>Every tool the ${esc(COURSE.role || "legal assistant")} uses, and where to find each one.</small></div>
-    <button type="button" class="btn btn-ghost" onclick="openModule(${d.day},'${m.id}')">Review</button></div>`;
-}
-function statsBand(sc){
-  // the EA / PA Track's stats: white-on-navy tiles in the side band under the Day cards
-  const n = COURSE.days.length, tile = (num, lbl, sub, click) => `<div class="card stat${click ? " stat-link" : ""}"${click ? ` role="button" tabindex="0" onclick="${click}"` : ""}><div class="num">${num}</div><div class="lbl">${lbl}${sub ? `<span class="stat-sub" style="display:block;font-weight:400;margin-top:2px;">${sub}</span>` : ""}</div></div>`;
-  if(state.isAdmin){
-    const mods = COURSE.days.reduce((a, d) => a + d.modules.length, 0), px = COURSE.days.reduce((a, d) => a + d.modules.filter((m) => m.kind === "practice").length, 0);
-    return `<aside class="dash-side" aria-label="Course at a glance"><div class="dash-side-inner">
-      ${tile(n, "Training days")}${tile(mods, "Modules")}${tile(px, "Practice Labs &amp; Knowledge Checks")}${tile(CSScore.PASS + "%", "Pass mark", "On every graded piece")}
-      ${tile("🏅", "Scorecards", "Each trainee's day scores and result →", "CSScore.openAdmin()")}
-    </div></aside>`;
-  }
-  const all = sc.days.flatMap((x) => x.pieces);
-  const isKc = (p) => /knowledge check/i.test(p.title || "");
-  const avgList = (l) => { const v = l.filter((p) => typeof p.score === "number").map((p) => p.score); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
-  const px = all.filter((p) => p.kind === "practice" && !isKc(p)), kcs = all.filter((p) => p.kind === "practice" && isKc(p));
-  const pct = Math.round(sc.daysDone / n * 100), pc = (v) => v == null ? "0%" : v + "%";
-  return `<aside class="dash-side" aria-label="Your progress"><div class="dash-side-inner">
-    ${tile(pct + "%", "Program complete")}
-    ${tile(pc(sc.average), "Average day score", `Pass mark ${CSScore.PASS}%`)}
-    ${tile(pc(avgList(kcs)), "Knowledge Checks", `${kcs.filter((p) => typeof p.score === "number").length} of ${kcs.length} taken · best scores`)}
-    ${tile(sc.daysDone + " / " + n, "Days completed")}
-    ${tile(pc(avgList(px)), "Practice Labs", `${px.filter((p) => typeof p.score === "number").length} of ${px.length} run · best scores`)}
-    ${tile(pc(sc.average), "🏅 My Score Card", `${esc(sc.result)} · ${sc.piecesPassed}/${sc.piecesTotal} graded pieces passed →`, "goto('scorecard')")}
-  </div></aside>`;
 }
 /* 🏛 LSH ACADEMY COURSE WORKSHOP DASHBOARD: the locked 4-tier hub.
    Tier 1 the navy hero (logo, ✨ workshop title ✨, one-line subtitle) · Tier 2 the utility cards (Training Expectations,
@@ -1294,7 +1242,6 @@ function nexusDock(steps, i){
   }catch(e){ return ""; }
 }
 // What a module's step shows, by its kind.
-function frameNote(text, page){ return `<p class="frame-note">${esc(text)} ${page ? `<a href="${esc(page)}" target="_blank" rel="noopener">Open in a new tab ↗</a>` : ""}</p>`; }
 function moduleBody(m){
   if(m.kind === "lab"){
     const c = LNDesk.caseOf(), list = LNDesk.tasks(m.stage), done = list.filter((t) => t.ok).length;
@@ -1458,11 +1405,6 @@ function slideGo(id, delta){
   if(!t || t.type !== "module" || t.module.id !== id) return false;
   stepTo(j); return true;
 }
-function slideText(id){
-  const m = moduleById(id), deck = m && deckOf(m); if(!deck) return;
-  const sl = deck.slides[slideAt(m)];
-  overlay(`<div class="mh-day">📝 Slide ${sl.n} of ${deck.slides.length}${sl.section ? " · " + esc(sl.section) : ""}</div><div class="mh-title">${esc(sl.title)}</div>`, (sl.text.length ? `<ul class="slide-text">${sl.text.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : `<p>This slide is a picture with no text of its own.</p>`) + (sl.from ? `<p style="margin-top:10px;font-size:13px">From <b>${esc(sl.from)}</b>${sl.handout ? ` · <a href="${esc(sl.handout)}" target="_blank" rel="noopener">open the full deck ↗</a>` : ""}</p>` : ""));
-}
 // ✎ A slide revised in the legal review: what changed, why, and the sources (the slide itself already shows the corrected wording).
 function slideUpdate(id){
   const m = moduleById(id), deck = m && deckOf(m); if(!deck) return;
@@ -1509,15 +1451,13 @@ async function loadAdmin(){
   state.admin.loading = false; render();
 }
 const QUESTION_MODULES = ALL_MODULES.filter((m) => m.kind === "questions");
-// 🎯 A trainee's practice sessions (progress:<id> practice), best score per day: "🎯 D1 90 · D3 100".
+// 🎯 A trainee's practice sessions (progress:<id> practice), listed in Admin → a trainee's ✍️ Answers tab (answersHtml).
 const PRACTICE_MODULES = ALL_MODULES.filter((m) => m.kind === "practice");
-function practiceLine(p){ const px = (p || {}).practice || {}; const got = PRACTICE_MODULES.filter((m) => px[m.id]); return got.length ? "🎯 " + got.map((m) => `D${m.day} ${px[m.id].best}`).join(" · ") : ""; }
 function answersHtml(id){
   const r = (state.admin.rows || []).find((x) => x.id === id), p = (state.admin.progress || {})[id], px = (p || {}).practice || {};
   const prac = PRACTICE_MODULES.filter((m) => px[m.id]).map((m) => `<li><b>Day ${m.day} · ${esc(m.title)}</b>: best ${px[m.id].best}/100, last ${px[m.id].last}/100 · ${px[m.id].runs} run${px[m.id].runs === 1 ? "" : "s"}</li>`).join("");
   return (prac ? `<h3 style="margin:4px 0 8px;color:var(--navy)">🎯 Practice sessions & simulations</h3><ul class="topic-list">${prac}</ul>` : "") + QUESTION_MODULES.map((m) => `<h3 style="margin:4px 0 8px;color:var(--navy)">Day ${m.day} · ${esc(m.title)}${p && p.answerGrades && p.answerGrades[m.id] ? ` · 🏅 ${p.answerGrades[m.id].score}/100` : ""}</h3><ol class="topic-list">${m.questions.map((q, j) => `<li><b>${q.core ? "★ " : ""}${esc(q.q)}</b><div class="ans">${esc((answersOf(m.id, p)[j] || "").trim() || "(no answer)")}</div></li>`).join("")}</ol>`).join("");
 }
-function showAnswers(id){ openTrainee(id, "answers"); }
 async function assignCase(id, caseId){
   const a = Object.assign({}, (state.admin.assign || {})[id] || {}, { caseId });
   try{ await kvSet("assign:" + id, a); state.admin.assign[id] = a; toast(caseId ? "Case assigned." : "Assignment cleared: the trainee gets their own case."); }catch(e){ toast(e.message); }
@@ -1583,8 +1523,6 @@ function viewAdmin(){
       </div>`
   });
 }
-function adminFilter(v){ state.admin.filter = state.admin.filter === v ? "" : v; render(); }
-function adminBatch(v){ state.admin.batch = v; render(); }
 function adminSearch(v){ state.admin.q = v; clearTimeout(adminSearch.t); adminSearch.t = setTimeout(() => { render(); const i = document.querySelector(".ad-q"); if(i){ i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); }
 // One trainee, in one panel: 🏅 Scorecard · 🗂 Lien Desk · ✍️ Answers · 🔑 Access (tabs, one shown at a time).
 function openTrainee(id, tab){
