@@ -13,3 +13,5 @@ decks/*.py
 decks/*/text.json
 decks/*/notes.json
 decks/*/deck.json
+scripts
+.gitignore
