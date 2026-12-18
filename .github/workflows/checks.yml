@@ -40,4 +40,5 @@ jobs:
           node .github/scripts/smoke.cjs http://localhost:8787/
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/desk.cjs http://localhost:8787/
+          node .github/scripts/load-fail.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/

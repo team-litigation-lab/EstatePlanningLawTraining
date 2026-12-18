@@ -804,13 +804,20 @@ function resumeWhereLeftOff(){
 /* ---------- the trainee's record ----------
    trainee:<id> carries dayProgress, the field the Portal's program-progress and attendance read for every course:
    { "<day>": { done, doneAt, step, modules: { <module id>: true } } }, plus lastActive (see recordStep). */
+// Never save over a record that couldn't be read: one failed read (a 500, a network blip) used to save an empty record
+// over the trainee's real one, wiping their finished days and work (the Lien Negotiator course's fix, platform QA 2026-11-19).
+let loadedOk = false;
 async function loadTrainee(){
   if(!state.traineeId) return;
-  try{ state.trainee = await kvGet("trainee:" + state.traineeId); }catch(e){ state.trainee = null; }
+  loadedOk = false;
+  try{ state.trainee = await kvGet("trainee:" + state.traineeId); }
+  catch(e){ toast("Couldn't load your progress. Reload the page before you go on: nothing is saved until it loads."); state.trainee = state.trainee || { id: state.traineeId, name: state.traineeId, dayProgress: {} }; state.progress = state.progress || {}; return; }
   if(!state.trainee) state.trainee = { id: state.traineeId, name: state.traineeId, dayProgress: {} };
   state.trainee.dayProgress = state.trainee.dayProgress || {};
   state.trainee.lastActive = new Date().toISOString();
-  try{ state.progress = (await kvGet("progress:" + state.traineeId)) || {}; }catch(e){ state.progress = {}; }
+  try{ state.progress = (await kvGet("progress:" + state.traineeId)) || {}; }
+  catch(e){ toast("Couldn't load your work. Reload the page before you go on: nothing is saved until it loads."); state.progress = state.progress || {}; return; }
+  loadedOk = true;
   // the Lien Desk: the case a trainer assigned (assign:<id>), and a fully executed release they uploaded (release:<id>)
   try{
     const a = (await kvGet("assign:" + state.traineeId)) || {};
@@ -824,7 +831,7 @@ async function loadTrainee(){
 }
 let saveTimer = null;
 function saveTrainee(){
-  if(!state.traineeId || !state.trainee) return;
+  if(!state.traineeId || !state.trainee || !loadedOk) return;
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => { kvSet("trainee:" + state.traineeId, state.trainee).catch(() => toast("Couldn't save your progress. Check your connection.")); }, 300);
 }
@@ -1371,7 +1378,7 @@ function answersOf(id, rec){ const a = ((rec || state.progress) || {}).answers |
 // progress:<id> (the process-question answers and the Lien Desk), saved a moment after the last change.
 let progressTimer = null;
 function saveProgress(){
-  if(state.isAdmin || !state.traineeId || !state.progress) return;
+  if(state.isAdmin || !state.traineeId || !state.progress || !loadedOk) return;
   clearTimeout(progressTimer);
   progressTimer = setTimeout(() => { kvSet("progress:" + state.traineeId, state.progress).catch(() => toast("Couldn't save your work. Check your connection.")); }, 600);
 }
