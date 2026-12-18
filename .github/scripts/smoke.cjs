@@ -2,7 +2,8 @@
 // PORTAL_SSO_SECRET=ci-portal: a trainee arriving from the Portal lands on the dashboard (the banner, with its completion ribbon, over the Day cards); a day opens on its
 // Objectives page; Start plays the day's steps (Training Agenda, each module's Canva deck or Drive video, Day complete);
 // finishing the steps completes the day and is saved; the Topics pop-up and the Slide Map work;
-// a direct visit shows the admin sign-in; the admin password opens Admin with the trainee listed. Every view at desktop and
+// a direct visit shows the admin sign-in; the admin password opens Admin with the trainee listed; a Portal link it refuses
+// (expired, another program's) says why on the sign-in screen. Every view at desktop and
 // phone width, with no page error and no sideways scroll. The deck and video frames are stubbed (no Canva or Google in CI).
 // Usage: node .github/scripts/smoke.cjs http://localhost:8787/
 const { chromium } = require('playwright');
@@ -187,6 +188,17 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   await a2.evaluate(() => { const t = localStorage.getItem('ln.adminToken').split('.'); t[2] = String(Date.now() - 60 * 1000); localStorage.setItem('ln.adminToken', t.join('.')); });
   await a2.reload();
   await a2.waitForSelector('#gate-apass');
+
+  // A Portal link this program refuses says why on the sign-in screen (the reason isn't lost to a second draw of the page):
+  // one that has expired, and one made for another program.
+  for (const [t, why] of [[{ first: 'Ex', last: 'Pired', b: 'B100926', exp: Date.now() - 1000 }, /expired/],
+    [{ first: 'Ot', last: 'Her', b: 'B100926', p: 'ANOTHER PROGRAM', exp: Date.now() + 5 * 60 * 1000 }, /another program/]]) {
+    const g = await page({ width: 1366, height: 768 });
+    await g.goto(BASE + '?ticket=' + encodeURIComponent(ticket(t)));
+    await g.waitForSelector('#gate-box p.err');
+    assert.match(await g.textContent('#gate-box p.err'), why, 'a refused Portal link says why');
+    await g.context().close();
+  }
 
   await browser.close();
   if (errors.length) { console.error('Page errors:\n' + errors.join('\n')); process.exit(1); }

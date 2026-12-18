@@ -760,7 +760,12 @@ async function authStatus(){
   }catch(e){ /* offline: keep the defaults */ }
 }
 function tokenSubject(tok){ const p = String(tok || "").split("."); return p.length === 4 ? decodeURIComponent(p[1]) : ""; }
-function setAdminToken(tok){ state.adminToken = tok || ""; state.isAdmin = !!tok; store(TOKEN_KEYS.admin, state.adminToken); }
+function setAdminToken(tok){
+  state.adminToken = tok || ""; state.isAdmin = !!tok; store(TOKEN_KEYS.admin, state.adminToken);
+  // a trainer who signs in with the admin password on this page: the course links weren't readable before (no token), so read
+  // them now (as the Lien Negotiator course does)
+  if(tok && state.view === "login") loadCourseLinks().then(render);
+}
 function setTraineeToken(tok){ state.authToken = tok || ""; state.traineeId = tokenSubject(tok); store(TOKEN_KEYS.trainee, state.authToken); }
 async function logout(){
   setAdminToken(""); setTraineeToken("");
@@ -1645,7 +1650,9 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
   await renewSession();   // a token that ran out (8 hours with no activity) signs out here, before the dashboard is drawn
   // Open mode (no MASTER_ADMIN_PASSWORD on the Worker yet): the Worker treats every request as an admin's.
   if(!state.secure && !state.traineeId){ state.isAdmin = true; }
-  await loadCourseLinks();
+  // Signed out, there is nothing to read yet (setAdminToken reads the links once a trainer signs in). Reading anyway was refused
+  // (401), which signed the page out and drew the sign-in card a second time, losing the reason a Portal link was refused.
+  if(state.adminToken || state.authToken || !state.secure) await loadCourseLinks();
   if(state.traineeId && !state.isAdmin){
     await loadTrainee();
     if(traineeBlocked()) state.view = "pendingApproval";
