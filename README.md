@@ -63,14 +63,14 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Re-render:** `python3 tools/revise_slides.py [N:K ...]`. This needs Node with Playwright, plus Pillow. Then add the change to the day's `updates` and run `tools/build_platform.py`.
 
 ## Hosting
-- **Worker:** the Cloudflare Worker is `estateplanninglawtraining` (`wrangler.json`). Workers Builds deploys every push to `main`.
+- **Worker:** the Cloudflare Worker is `estateplanninglawtraining` (`wrangler.json`). The repo has no `main` branch (the default branch is `claude/keen-lovelace-e2svar`), so Workers Builds has to be connected to the branch that goes live, with `npx wrangler deploy` as the deploy command. Set both secrets below before the first deploy: without `MASTER_ADMIN_PASSWORD` the Worker runs in open mode and treats every visitor as an admin.
 - **Storage:** the shared `LSH_KV` namespace, under the `ep:` prefix.
 - **Portal tickets:** only tickets for the Portal topic `ESTATE PLANNING` are accepted.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit and contrast tests. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
+`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser tests: smoke, fit, the Practice Lab desk (`desk.cjs`), a failed read never saving over a record (`load-fail.cjs`) and contrast. To run them locally, start a fresh server for each run (it keeps trainee records in memory):
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
