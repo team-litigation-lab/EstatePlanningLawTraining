@@ -378,10 +378,11 @@ window.CS_PRACTICE = {
       <p class="px-meta">${sim.scenarios.length} activities · ${all.length} tasks · messages, calls and documents arrive as they would at the desk · scored out of 100${prev ? ` · your best so far: <b>${prev.best}</b>` : ""}</p>
       <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start your shift →</button></div>`;
     if(r.at === 0 && !r.started) return `<div class="px-card px-intro"><h3>🎯 ${E(sim.title)}</h3><p>${E(sim.intro)}</p>
-      <p class="px-meta">${sim.scenarios.length} scenario${sim.scenarios.length === 1 ? "" : "s"} · ${all.length} step${all.length === 1 ? "" : "s"} · scored out of 100${prev ? ` · your best so far: <b>${prev.best}</b>` : ""}</p>
-      <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start the practice →</button></div>`;
+      <p class="px-meta">${all.length} question${all.length === 1 ? "" : "s"} · scored out of 100 · pass mark 80${prev ? ` · your best so far: <b>${prev.best}</b>` : ""}</p>
+      <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start the check →</button></div>`;
     const cur = all[r.at], sc = sim.scenarios[cur.si], st = cur.st;
     if(sim.desk) return deskHtml(m, sim, r, all, cur);
+    if(window.LN_COURSE) return kcHtml(m, sim, r, all, cur);   // a Knowledge Check plays in the lab frame too
     return `<div class="px-head"><span class="mono">Scenario ${cur.si + 1} of ${sim.scenarios.length} · Step ${r.at + 1} of ${all.length}</span><span class="mono">Score so far: ${scoreOf(r)}</span></div>
       <div class="px-card px-brief"><b>${E(sc.title)}</b><ul>${sc.brief.map((b) => `<li>${E(b)}</li>`).join("")}</ul></div>
       <div class="px-card px-step">${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
@@ -493,6 +494,39 @@ window.CS_PRACTICE = {
                 <div class="nx-win-rec"><span><b>${E(F.client || "")}</b></span><span class="dk-mono">${E(clockAt(sc, all, r.at))}</span><span>Task ${inSc} of ${sc.steps.length}</span></div>
                 ${st.from ? msgHtml(st.from) : st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
                 <div class="px-step dk-step"><small class="nx-move">YOUR MOVE</small><p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>
+            </div>
+          </section>
+        </div>
+      </section></div>`;
+  }
+  // ✅ The Knowledge Check, in the same lab frame: the question grid (25%) and the check's stage (75%), where each question
+  // is answered in the LSH assessment window. Grading and saving work as before.
+  function kcHtml(m, sim, r, all, cur){
+    const id = m.id, st = cur.st, dn = Number((String(m.sim).match(/(\d+)/) || [])[1]), n = all.length, k = r.at + 1;
+    const right = r.got.filter((g) => g && g[0] === g[1]).length, wrong = r.got.filter((g) => g && g[0] !== g[1]).length;
+    const topic = String(sim.scenarios[0].title || "").replace(/^Day \d+\s*·\s*/, "");
+    const cell = (i) => { const g = r.got[i], cls = i === r.at ? "on" : g ? (g[0] === g[1] ? "ok" : "bad") : ""; return `<li class="${cls}" title="Question ${i + 1}">${g && i !== r.at ? (g[0] === g[1] ? "✓" : "✗") : i + 1}</li>`; };
+    return `<div class="dk-desk nx-lab nx-kc">
+      <nav class="nx-crumbs" aria-label="Where you are"><button type="button" class="nx-back" onclick="CSPractice.hub()">← Back to the Practice Lab</button>
+        <span class="nx-trail">PRACTICE LAB · DAY ${dn || ""} · KNOWLEDGE CHECK · <b>Question ${k} of ${n}</b></span>
+        ${dn ? `<button type="button" class="nx-ret" onclick="goto('day',${dn})">Return to Day ${dn}</button>` : ""}</nav>
+      <aside class="nx-acts" aria-label="The check's questions"><h4>Day ${dn}'s Questions</h4>
+        <ol class="nx-qgrid">${all.map((_, i) => cell(i)).join("")}</ol>
+        <div class="nx-qsum"><span class="ok">✓ <b>${right}</b> right</span><span class="bad">✗ <b>${wrong}</b> to review</span><span><b>${n - right - wrong}</b> to go</span></div>
+        <p class="nx-qnote">${E(sim.intro || "")}</p>
+        <button type="button" class="nx-every" onclick="CSPractice.hub()">🧪 Every activity</button></aside>
+      <section class="nx-lstage" aria-label="The Knowledge Check">
+        <header class="nx-lhead"><h3>${E(sim.title)}</h3>
+          <p class="dk-status"><span class="nx-chip">📝 Question ${k} of ${n} <span class="nx-kbar" aria-hidden="true"><i style="width:${Math.round(100 * r.at / n)}%"></i></span></span><span class="nx-chip">Score so far: ${scoreOf(r)}</span></p>
+          <button type="button" class="nx-tips" onclick="CSPractice.tips(${dn || 0})">💡 Tips</button></header>
+        <div class="nx-lbody nx-kbody">
+          <section class="dk-work nx-win" aria-label="The question, in the LSH assessment window">
+            <div class="nx-win-bar"><span class="nx-tl" aria-hidden="true"><i></i><i></i><i></i></span><span class="nx-url">🔒 https://assess.lsh-training.example/day-${dn}/question-${k}</span></div>
+            <div class="nx-win-sim">✏️ Training assessment · Your answers are scored and saved to your training record only</div>
+            <div class="nx-win-brand"><span class="nx-win-logo">LSH</span><div><b>ASSESS</b><small>Knowledge Check · Day ${dn} · ${E(topic)}</small></div><span class="nx-win-user">🎯 Pass mark 80</span></div>
+            <div class="nx-win-main nx-kmain">
+              <div class="dk-work-body">${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
+                <div class="px-step dk-step"><small class="nx-move">QUESTION ${k}</small><p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>
             </div>
           </section>
         </div>

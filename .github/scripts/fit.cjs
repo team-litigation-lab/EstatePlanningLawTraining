@@ -61,6 +61,19 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
           for (let k = 0; k < tabs; k++) { await p.click(`.dk-tab >> nth=${k}`); await deskFits(`desk tab ${k + 1}`); }
           if (await p.$('.dk-work .px-opt')) { await p.click('.dk-work .px-opt'); await deskFits('feedback'); }
         }
+        // ✅ the Knowledge Check plays in the lab frame too: its first question and its feedback fit with no page scroll
+        else if (await p.$('.px-intro:not(.dk-intro)')) {
+          await p.click('.px-intro .btn-primary');
+          await p.waitForSelector('.nx-kc');
+          for (const when of ['first question', 'feedback']) {
+            if (when === 'feedback') await p.click('.nx-kc .px-opt');
+            await settle(p);
+            const r = await p.evaluate(() => ({ desk: document.querySelector('.dk-desk').getBoundingClientRect().bottom, foot: document.querySelector('.lsh-foot').getBoundingClientRect().top, scroll: document.scrollingElement.scrollHeight - innerHeight }));
+            if (r.desk > r.foot + 1) fail.push(`${vp.width}×${vp.height} Day ${n} Knowledge Check (${when}): it runs under the window's foot`);
+            if (r.scroll > 1) fail.push(`${vp.width}×${vp.height} Day ${n} Knowledge Check (${when}): the page scrolls by ${r.scroll}px`);
+            for (const x of await inner(p)) fail.push(`${vp.width}×${vp.height} Day ${n} Knowledge Check (${when}): ${x}`);
+          }
+        }
         if (i < total) { if (await p.isVisible('.next-btn')) await p.click('.next-btn'); else await p.$eval('.next-btn', (b) => b.click()); }
       }
       await p.click('.nav button:has-text("Dashboard")');
