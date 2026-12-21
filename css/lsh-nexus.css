@@ -484,3 +484,19 @@ html:root body:not(#nx1):not(#nx2) .nx-win .px-opts:has(.px-opt.ok[disabled]) .p
 html:root body:not(#nx1):not(#nx2) .nx-win .dk-work-body:has(.px-next) > .dk-msg,html:root body:not(#nx1):not(#nx2) .nx-win .dk-work-body:has(.px-next) > .px-line,html:root body:not(#nx1):not(#nx2) .nx-win .dk-work-body:has(.px-next) > .nx-win-t,html:root body:not(#nx1):not(#nx2) .nx-win .dk-work-body:has(.px-next) > .nx-win-rec{display:none !important;}
 html:root body:not(#nx1):not(#nx2) .nx-wtd .dk-mono{white-space:nowrap;}
 html:root body:not(#nx1):not(#nx2) .nx-lbody .dk-paper:not(.nx-sheet){font-size:clamp(13px,.3vw + 9.5px,15px) !important;line-height:1.45 !important;color:#0F172A !important;}
+/* ✅ the Knowledge Check in the lab frame: a question grid and one full-width assessment window */
+.nx-qgrid{list-style:none;margin:0;padding:0;display:grid !important;grid-template-columns:repeat(5,1fr);gap:6px !important;flex:0 0 auto !important;}
+html:root body:not(#nx1):not(#nx2) .nx-qgrid li{display:grid !important;place-items:center;aspect-ratio:1;max-height:44px;padding:0 !important;border-radius:9px;border:1px solid #CBD5E1;background:#FFFFFF;font:800 14px var(--nx-mono);color:#475569;}
+html:root body:not(#nx1):not(#nx2) .nx-qgrid li.ok{background:#ECFDF5;border-color:#10B981;color:#047857;}
+html:root body:not(#nx1):not(#nx2) .nx-qgrid li.bad{background:#FEF2F2;border-color:#EF4444;color:#B91C1C;}
+html:root body:not(#nx1):not(#nx2) .nx-qgrid li.on{background:#0F172A;border-color:#0F172A;color:#F59E0B;animation:nxPulse 1.6s ease-in-out infinite;}
+.nx-qsum{display:flex;flex-wrap:wrap;gap:6px 12px;margin:12px 0 0;font:600 13px var(--nx-ui);color:#475569;}
+.nx-qsum .ok b{color:#047857;} .nx-qsum .bad b{color:#B91C1C;} .nx-qsum b{font-family:var(--nx-mono);}
+.nx-qnote{margin:10px 0 0;font:600 13px/1.45 var(--nx-ui);color:#64748B;flex:1;min-height:0;overflow:hidden;}
+.nx-kbar{display:inline-block;width:90px;height:6px;border-radius:9999px;background:#E2E8F0;overflow:hidden;vertical-align:middle;} .nx-kbar i{display:block;height:100%;background:linear-gradient(90deg,#F59E0B,#D97706);}
+html:root body:not(#nx1):not(#nx2) .nx-lbody.nx-kbody{grid-template-columns:minmax(0,1fr) !important;}
+html:root body:not(#nx1):not(#nx2) .nx-kmain{grid-template-columns:minmax(0,1fr) !important;}
+html:root body:not(#nx1):not(#nx2) .nx-kc .dk-work-body{padding:14px clamp(16px,4vw,64px) !important;justify-content:center;}
+html:root body:not(#nx1):not(#nx2) .nx-kc .px-q{font-size:clamp(17px,.6vw + 11px,23px) !important;}
+html:root body:not(#nx1):not(#nx2) .nx-kc .px-opt{font-size:clamp(14.5px,.35vw + 10.5px,17px) !important;padding:10px 14px !important;}
+@media (max-height:800px) and (min-width:900px){ .nx-kc .nx-win-sim{display:block;} .nx-qnote{display:none;} }
