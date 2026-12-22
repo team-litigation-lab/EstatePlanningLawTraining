@@ -29,8 +29,8 @@ jobs:
         run: node .github/scripts/check-site.mjs
       - name: Single sign-on and storage rules (the Portal is the only way a trainee gets in; a trainee touches only their own records)
         run: node .github/scripts/sso.cjs
-      - name: The Worker builds (nothing is deployed)
-        run: npx --yes wrangler@4 deploy --dry-run --outdir=/tmp/wrangler-out
+      - name: The Worker builds with its dependencies (the Anthropic SDK; nothing is deployed)
+        run: npm ci --no-audit --no-fund && npx --yes wrangler@4 deploy --dry-run --outdir=/tmp/wrangler-out
       - name: Smoke test in a browser, every step fits on one screen, and colour contrast clears WCAG AA
         run: |
           npm install --no-save playwright@1

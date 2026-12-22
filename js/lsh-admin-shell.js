@@ -210,7 +210,7 @@ function adminHtml(parts){
   const T = { files: ["🗂 Trainee Files", "One trainee's answers, case work and access, in one place."],
     videos: ["🎬 Videos", "Unlock a recorded session for a trainee or a batch."],
     links: ["⚙ Course Links", "Replace a module's deck or video without a deploy."] }[tab];
-  return `<div class="eash-page eash-amc">${banner(E(T[0]), E(T[1]), tab === "files" ? `<button class="btn btn-sm eash-b" onclick="loadAdmin()">🔄 Refresh</button>` : "", true)}
+  return `<div class="eash-page eash-amc">${banner(E(T[0]), E(T[1]), (tab === "files" ? `<button class="btn btn-sm eash-b" onclick="loadAdmin()">🔄 Refresh</button>` : "") + `<button class="btn btn-sm eash-b" onclick="aiCheck()" title="Does Claude grade the Written Responses on this site?">🤖 AI check</button>`, true)}
     ${strip(AMC, tab, "amc")}<section class="eash-part eash-amc-body">${parts[tab] || ""}</section></div>`;
 }
 

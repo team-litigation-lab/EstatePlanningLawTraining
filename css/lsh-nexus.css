@@ -500,3 +500,9 @@ html:root body:not(#nx1):not(#nx2) .nx-kc .dk-work-body{padding:14px clamp(16px,
 html:root body:not(#nx1):not(#nx2) .nx-kc .px-q{font-size:clamp(17px,.6vw + 11px,23px) !important;}
 html:root body:not(#nx1):not(#nx2) .nx-kc .px-opt{font-size:clamp(14.5px,.35vw + 10.5px,17px) !important;padding:10px 14px !important;}
 @media (max-height:800px) and (min-width:900px){ .nx-kc .nx-win-sim{display:block;} .nx-qnote{display:none;} }
+
+/* 🤖 Claude's feedback on a Written Response (index.html qaFeedback) */
+html:root body:not(#nx1):not(#nx2) .qa-fb.qa-ai{font-size:15px !important;line-height:1.5 !important;font-weight:600 !important;color:#1E293B !important;}
+html:root body:not(#nx1):not(#nx2) .qa-fb.qa-ai b{font-size:15.5px;}
+html:root body:not(#nx1):not(#nx2) .qa-ai-l{font-size:14px !important;font-weight:700 !important;}
+html:root body:not(#nx1):not(#nx2) .qa-ai-sum{font-size:15px !important;}

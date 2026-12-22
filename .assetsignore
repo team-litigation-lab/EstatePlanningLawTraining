@@ -13,3 +13,7 @@ decks/*.py
 decks/*/text.json
 decks/*/notes.json
 decks/*/deck.json
+worker-*.js
+package.json
+package-lock.json
+node_modules

@@ -22,6 +22,8 @@
  */
 /* ---------- KV with the "ep:" namespace prefix ---------- */
 const KV_PREFIX = "ep:";
+import { gradeWithClaude, checkClaude, claudeOn, claudeModel } from "./worker-ai.js";   // 🤖 Claude grades the Written Responses when ANTHROPIC_API_KEY is set
+
 function kvOf(env) {
   const raw = env.LSH_KV;
   if (!raw) return null;
@@ -290,7 +292,7 @@ export default {
         const html = await page.text();
         const m = html.match(/APP_BUILD = "([^"]+)"/);
         const deployment = (env.CF_VERSION_METADATA && env.CF_VERSION_METADATA.id) || "unknown";
-        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
+        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\nAI grading (Claude): ${claudeOn(env) ? "on, " + claudeModel(env) : "off (no ANTHROPIC_API_KEY)"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
       }
       if (!path.startsWith("/api/")) {
         const res = await env.ASSETS.fetch(request);
@@ -411,6 +413,10 @@ export default {
         if (!id) return json({ ok: false, error: "Trainees only" }, 403);
         return json(await checkIn(kv, id, b.training));
       }
+
+      /* ---------- 🤖 Claude grades a Written Response (worker-ai.js); the AI check is for trainers ---------- */
+      if (path === "/api/ai/grade") return gradeWithClaude(env, kv, tok, await request.json().catch(() => ({})));
+      if (path === "/api/ai/check") return tok.role === "a" ? checkClaude(env) : json({ error: "Trainers only" }, 403);
 
       /* ---------- storage ---------- */
       const body = await request.json().catch(() => ({}));

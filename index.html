@@ -415,6 +415,10 @@ main.main-wide{max-width:1600px;}
 .qa-grade{background:#fff;color:var(--navy);border-radius:10px;padding:8px 12px;margin:0 0 8px;font-size:15px;font-weight:700;}
 .qa-fb{font-size:13.5px;font-weight:700;color:#8F4A12;margin:0 0 6px;}
 .qa-fb.ok{color:var(--success);}
+.qa-fb.qa-ai{display:flex;flex-direction:column;gap:3px;background:#F8FAFC;border:1px solid #CBD5E1;border-left:4px solid #F59E0B;border-radius:8px;padding:7px 10px;color:#1E293B;font-weight:600;line-height:1.45;}
+.qa-fb.qa-ai.ok{border-left-color:#10B981;color:#1E293B;}
+.qa-ai-l{font-size:13px;color:#B91C1C;} .qa-ai-l.ok{color:#047857;}
+.qa-ai-sum{display:block;margin-top:3px;font-weight:600;font-size:14px;color:#334155;}
 /* a light card on the dark stage (the embedded Net Sheet, the score card) takes dark text, not the stage's white */
 .stage .ld-card,.stage .ld-grade,.stage .tool-card{color:var(--ink);}
 /* the gold buttons carry dark navy text, hovered too */
@@ -653,20 +657,20 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/ep-bold.css?v=2026.12.03a">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/ep-desk.css?v=2026.12.04a">   <!-- 🗂 the Practice Lab desk: the role simulated at its workstation -->
 <link rel="preload" href="/fonts/league-spartan-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.21a">   <!-- 🎨 LSH Nexus design standard (visual layer only), loaded last -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.22a">   <!-- 🎨 LSH Nexus design standard (visual layer only), loaded last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/ep-practice.js?v=2026.12.04a"></script>
 <script src="/js/ep-profiles.js?v=2026.12.04a"></script>
 <script src="/js/ep-case-profile.js?v=2026.12.04a"></script>
-<script src="/js/lsh-fit.js?v=2026.12.21a"></script>   <!-- 📄 one screen, no scrolling: long pages are paged, interactive panes shrink to fit -->
+<script src="/js/lsh-fit.js?v=2026.12.22a"></script>   <!-- 📄 one screen, no scrolling: long pages are paged, interactive panes shrink to fit -->
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
 <script src="/js/cs-course.js?v=2026.12.03a"></script>
 <script src="/js/lsh-scorecard.js?v=2026.12.03-blue"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
-<script src="/js/lsh-admin-shell.js?v=2026.12.03a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
+<script src="/js/lsh-admin-shell.js?v=2026.12.22a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
 <script src="/js/cs-scorecard-setup.js?v=2026.12.03-cmfeat"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
@@ -1344,8 +1348,8 @@ function moduleBody(m){
     const a = answersOf(m.id);
     const n = m.questions.filter((q, j) => (a[j] || "").trim()).length;
     return `<div class="qa-head"><span>Answer each question in your own words. ${state.isAdmin ? "" : "Your answers save to your account as you type."} Name your document <b class="mono">${esc(m.naming)}</b>.</span>
-        ${state.isAdmin ? "" : `<span class="qa-count">${n}/${m.questions.length} answered</span><button class="btn btn-sm btn-primary" onclick="checkAnswers('${m.id}')">🏅 Check my answers</button><button class="btn btn-sm btn-orange" onclick="copyAnswers('${m.id}')">⧉ Copy all answers</button>`}</div>
-      ${!state.isAdmin && ((state.progress || {}).answerGrades || {})[m.id] ? (() => { const g = state.progress.answerGrades[m.id]; return `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · ${g.covered} of ${g.total} key concepts covered · checked ${esc(new Date(g.at).toLocaleString())}</div>`; })() : ""}
+        ${state.isAdmin ? "" : `<span class="qa-count">${n}/${m.questions.length} answered</span><button class="btn btn-sm btn-primary qa-ai-btn" onclick="checkAnswers('${m.id}')">🏅 Check my answers</button><button class="btn btn-sm btn-orange" onclick="copyAnswers('${m.id}')">⧉ Copy all answers</button>`}</div>
+      ${!state.isAdmin && ((state.progress || {}).answerGrades || {})[m.id] ? (() => { const g = state.progress.answerGrades[m.id]; return g.ai ? `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · 🤖 graded by Claude · ${esc(new Date(g.at).toLocaleString())}${g.ai.summary ? `<span class="qa-ai-sum">${esc(g.ai.summary)}</span>` : ""}</div>` : `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · ${g.covered} of ${g.total} key concepts covered · checked ${esc(new Date(g.at).toLocaleString())}</div>`; })() : ""}
       <ol class="qa-list">${m.questions.map((q, j) => `<li><p>${q.core ? '<span class="core-tag">★ Core</span> ' : ""}${esc(q.q)}</p>${qaFeedback(m, j)}${state.isAdmin ? "" : `<textarea rows="3" placeholder="Your answer, in complete sentences." aria-label="Your answer to question ${j + 1}" oninput="saveAnswer('${m.id}',${j},this.value)">${esc(a[j] || "")}</textarea>`}</li>`).join("")}</ol>`;
   }
   if(m.kind === "guide"){
@@ -1409,13 +1413,35 @@ function gradeAnswer(q, text){
   const hit = keys.map((g) => g.some((w) => t.includes(String(w).toLowerCase())));
   return { hit, covered: hit.filter(Boolean).length, total: keys.length, words: String(text || "").trim().split(/\s+/).filter(Boolean).length };
 }
-function checkAnswers(id){
-  const m = moduleById(id), a = answersOf(id); if(!m) return;
+// 🏅 Check my answers: Claude grades them on the Worker (worker-ai.js, when ANTHROPIC_API_KEY is set) with a score and feedback
+// for each answer; when it can't (not set up, busy, today's gradings used up), the key-concept grader above grades instead.
+let aiGrading = false;
+async function checkAnswers(id){
+  const m = moduleById(id), a = answersOf(id); if(!m || aiGrading) return;
   clearTimeout(autoGradeTimers[id]);
   const g = gradeOf(m, a);
+  const line = document.querySelector(".qa-grade"), btn = document.querySelector(".qa-ai-btn");
+  aiGrading = true; if(btn) btn.disabled = true;
+  const busy = `<b>🤖 Claude is grading your answers…</b> This takes up to a minute.`;
+  if(line) line.innerHTML = busy; else { const h = document.querySelector(".qa-head"); if(h) h.insertAdjacentHTML("afterend", `<div class="qa-grade">${busy}</div>`); }
+  let why = "";
+  try{
+    const r = await api("/api/ai/grade", { title: m.title, questions: m.questions.map((q) => ({ q: q.q, keys: q.keys || [] })), answers: m.questions.map((q, j) => a[j] || "") });
+    g.score = r.score; g.auto = false; g.ai = { model: r.model, summary: r.summary, per: r.questions };
+  }catch(e){ why = String(e && e.message || e); }
+  aiGrading = false;
   state.progress = state.progress || {}; state.progress.answerGrades = state.progress.answerGrades || {};
   state.progress.answerGrades[id] = g;
-  saveProgress(); render(); toast(`Your answers: ${g.score}/100.`);
+  saveProgress(); render();
+  toast(g.ai ? `Claude graded your answers: ${g.score}/100.` : `Your answers: ${g.score}/100 (graded by key concepts${why ? ": AI grading unavailable" : ""}).`);
+}
+// 🤖 the AI check (Admin): does Claude answer with this site's key?
+async function aiCheck(){
+  toast("🤖 Asking Claude…");
+  let r; try{ r = await api("/api/ai/check", {}); }catch(e){ r = { ok: false, error: String(e && e.message || e) }; }
+  overlay(`<div class="mh-day">🤖 AI check</div><div class="mh-title">${r.ok ? "AI grading works" : "AI grading isn't working"}</div>`,
+    r.ok ? `<p>✅ Claude (<span class="mono">${esc(r.model)}</span>) answered in ${(r.ms / 1000).toFixed(1)} s. Written Responses are graded by Claude, with feedback on each answer.</p>`
+      : `<p>❌ ${esc(r.error || "No answer")}${r.model ? ` (model <span class="mono">${esc(r.model)}</span>)` : ""}.</p><p>${r.code === "off" ? "Add the secret <b>ANTHROPIC_API_KEY</b> to this site's Worker (Cloudflare → <b>estateplanninglawtraining</b> → Settings → Variables and Secrets), then run the check again." : /refused/.test(r.error || "") ? "The key was refused: check it in the Claude Console, then replace the secret <b>ANTHROPIC_API_KEY</b> on this site's Worker." : "Try again in a minute. Until it works, Written Responses are graded by their key concepts."}</p>`);
 }
 function gradeOf(m, a){
   const per = m.questions.map((q, j) => gradeAnswer(q, a[j]));
@@ -1426,6 +1452,8 @@ function gradeOf(m, a){
 }
 function qaFeedback(m, j){
   const g = ((state.progress || {}).answerGrades || {})[m.id]; if(!g || state.isAdmin) return "";
+  const x = g.ai && g.ai.per && g.ai.per[j];
+  if(x) return `<div class="qa-fb qa-ai ${x.score >= 80 ? "ok" : ""}"><b>🤖 ${x.score}/100</b><span>${esc(x.feedback)}</span>${x.covered.length ? `<span class="qa-ai-l ok">✓ ${x.covered.map(esc).join(" · ")}</span>` : ""}${x.missing.length ? `<span class="qa-ai-l">✗ ${x.missing.map(esc).join(" · ")}</span>` : ""}</div>`;
   const q = m.questions[j], r = gradeAnswer(q, answersOf(m.id)[j]);
   const miss = (q.keys || []).filter((_, k) => !r.hit[k]).map((grp) => grp[0]);
   return `<div class="qa-fb ${r.covered === r.total && r.words >= 25 ? "ok" : ""}">${r.covered}/${r.total} key concepts${r.words < 25 ? " · add more detail (25 words or more)" : ""}${miss.length ? ` · think about: ${esc(miss.join(", "))}` : ""}</div>`;

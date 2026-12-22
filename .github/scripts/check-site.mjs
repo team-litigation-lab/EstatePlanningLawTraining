@@ -9,7 +9,7 @@ const ROOT = process.cwd();
 const fail = [];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.name === '.git' || e.name === 'node_modules' ? [] : e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 for (const f of walk(ROOT).filter((f) => /\.(c?js)$/.test(f))) {
-  try { new vm.Script(fs.readFileSync(f, 'utf8').replace(/^export default/m, 'const __x =').replace(/^export /gm, ''), { filename: f }); }
+  try { new vm.Script(fs.readFileSync(f, 'utf8').replace(/^export default/m, 'const __x =').replace(/^export /gm, '').replace(/^import [^;]* from [^;]*;/gm, ''), { filename: f }); }
   catch (e) { fail.push(`${path.relative(ROOT, f)}: ${e.message}`); }
 }
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
