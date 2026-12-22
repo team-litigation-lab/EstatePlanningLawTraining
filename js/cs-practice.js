@@ -470,6 +470,7 @@ window.CS_PRACTICE = {
     return `<div class="dk-desk nx-lab">
       <nav class="nx-crumbs" aria-label="Where you are"><button type="button" class="nx-back" onclick="CSPractice.hub()">← Back to the Practice Lab</button>
         <span class="nx-trail">PRACTICE LAB · DAY ${dn || ""} · ACTIVITY ${cur.si + 1} OF ${sim.scenarios.length} · <b>${E(sc.title)}</b></span>
+        ${dn && window.EPCalls ? `<button type="button" class="nx-ret nx-call" onclick="EPCalls.open(${dn})" title="Answer a phone call from this file's client, played by AI">📞 Client call</button>` : ""}
         ${dn ? `<button type="button" class="nx-ret" onclick="goto('day',${dn})">Return to Day ${dn}</button>` : ""}</nav>
       <aside class="nx-acts" aria-label="Day ${dn}'s activities"><h4>Day ${dn}'s Activities</h4>
         <ol>${sim.scenarios.map((x, k) => `<li class="${k < cur.si ? "ok" : k === cur.si ? "on" : ""}"><span class="nx-an">${k < cur.si ? "✓" : k + 1}</span><span class="nx-at"><b>${E(x.title)}</b><small>${k < cur.si ? `Done · score <span class="${acts[k].s >= 80 ? "good" : "low"}">${acts[k].s}</span>` : k === cur.si ? "In progress" : "Not started"}</small></span></li>`).join("")}</ol>
@@ -532,12 +533,15 @@ window.CS_PRACTICE = {
         </div>
       </section></div>`;
   }
-  // 🧪 Every activity: each day's Practice Lab and Knowledge Check, one click away.
+  // 📞 the day's AI client call (js/ep-calls.js), under its Practice Lab and Knowledge Check
+  const callLi = (dn) => { if(!window.EPCalls) return ""; const s = window.EPCalls.savedOf("call-d" + dn);
+    return `<li><button type="button" class="nx-hub-b" onclick="EPCalls.open(${dn})"><b>📞 Client call</b><small>The caller is played by AI${s ? ` · best <span class="dk-mono">${s.best}</span>` : " · not tried"}</small></button></li>`; };
+  // 🧪 Every activity: each day's Practice Lab, Knowledge Check and client call, one click away.
   function hub(){
     const C = window.LN_COURSE || { days: [] };
     const rows = C.days.map((d) => { const ms = d.modules.filter((m) => m.kind === "practice"); if(!ms.length) return "";
       return `<section><h4>Day ${d.day} · ${E(d.title)}</h4><ul>${ms.map((m) => { const s = saved(m.id), sim = simOf(m) || {};
-        return `<li><button type="button" class="nx-hub-b" onclick="closeOverlay(); openModule(${d.day},'${m.id}')"><b>${sim.desk ? "🧪" : "✅"} ${E(m.title)}</b><small>${(sim.scenarios || []).length} activit${(sim.scenarios || []).length === 1 ? "y" : "ies"}${s ? ` · best <span class="dk-mono">${s.best}</span>` : " · not started"}</small></button></li>`; }).join("")}</ul></section>`; }).join("");
+        return `<li><button type="button" class="nx-hub-b" onclick="closeOverlay(); openModule(${d.day},'${m.id}')"><b>${sim.desk ? "🧪" : "✅"} ${E(m.title)}</b><small>${(sim.scenarios || []).length} activit${(sim.scenarios || []).length === 1 ? "y" : "ies"}${s ? ` · best <span class="dk-mono">${s.best}</span>` : " · not started"}</small></button></li>`; }).join("")}${callLi(d.day)}</ul></section>`; }).join("");
     window.overlay(`<div class="mh-day">🧪 Practice Lab</div><div class="mh-title">Every activity</div>`, `<div class="nx-exp nx-hub">${rows}</div>`);
   }
   // 💡 Tips: the day's file rules, do's and don'ts (from the Case Profile, the single source of truth) and the house formats.

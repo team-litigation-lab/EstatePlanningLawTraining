@@ -20,7 +20,7 @@ let sdk = null;
 const loadSdk = () => sdk || (sdk = import("@anthropic-ai/sdk").then((m) => m.default, (e) => { sdk = null; throw e; }));
 
 export const CLAUDE_DEFAULT_MODEL = "claude-opus-5-6";
-const FALLBACK_BETA = "server-side-fallback-2026-07-01";
+export const FALLBACK_BETA = "server-side-fallback-2026-07-01";
 const keyOf = (env) => String((env && env.ANTHROPIC_API_KEY) || "").trim();
 export const claudeOn = (env) => !!keyOf(env);
 export const claudeModel = (env) => String((env && env.ANTHROPIC_MODEL) || "").trim() || CLAUDE_DEFAULT_MODEL;
@@ -100,7 +100,7 @@ function promptOf(req) {
 }
 
 // Claude's grade, or {error, status} when it can't give one (the page then grades with its own grader)
-async function ask(env, params, timeout) {
+export async function ask(env, params, timeout) {
   let Anthropic, msg;
   try { Anthropic = await loadSdk(); }
   catch (e) { console.error("The Anthropic SDK could not be loaded (run npm ci):", e && e.message || e); return { status: 500, error: "the Anthropic SDK isn't installed on this Worker" }; }
@@ -108,7 +108,7 @@ async function ask(env, params, timeout) {
     msg = await clientFor(Anthropic, env).beta.messages.create(params, { timeout });
   } catch (e) {
     // most specific first
-    if (e instanceof Anthropic.BadRequestError) { console.error("Claude refused the request as malformed (400), a bug in worker-ai.js:", e.message); return { status: 400, error: "bad request (400)" }; }
+    if (e instanceof Anthropic.BadRequestError) { console.error("Claude refused the request as malformed (400), a bug in worker-ai.js or worker-calls.js:", e.message); return { status: 400, error: "bad request (400)" }; }
     if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) { console.error(`Claude refused ANTHROPIC_API_KEY (${e.status})`); return { status: e.status, error: `the API key was refused (${e.status})` }; }
     if (e instanceof Anthropic.NotFoundError) { console.error("Claude: model not found:", params.model); return { status: 404, error: `model ${params.model} not found` }; }
     if (e instanceof Anthropic.RateLimitError) { console.warn("Claude rate limit (429)"); return { status: 429, error: "rate limit (429)" }; }
@@ -124,10 +124,11 @@ async function ask(env, params, timeout) {
 }
 
 const today = () => new Date().toISOString().slice(0, 10);
-async function underLimit(kv, tok) {
-  const key = `ai:use:${tok.role === "a" ? "admin" : tok.id}:${today()}`;
+// one allowance per feature (bucket) per person per day
+export async function underLimit(kv, tok, bucket = "use", limits = DAILY_LIMIT) {
+  const key = `ai:${bucket}:${tok.role === "a" ? "admin" : tok.id}:${today()}`;
   const n = Number(await kv.get(key)) || 0;
-  if (n >= (DAILY_LIMIT[tok.role] || DAILY_LIMIT.t)) return false;
+  if (n >= (limits[tok.role] || limits.t)) return false;
   await kv.put(key, String(n + 1), { expirationTtl: 2 * 86400 });
   return true;
 }

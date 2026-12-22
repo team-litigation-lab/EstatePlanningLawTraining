@@ -506,3 +506,7 @@ html:root body:not(#nx1):not(#nx2) .qa-fb.qa-ai{font-size:15px !important;line-h
 html:root body:not(#nx1):not(#nx2) .qa-fb.qa-ai b{font-size:15.5px;}
 html:root body:not(#nx1):not(#nx2) .qa-ai-l{font-size:14px !important;font-weight:700 !important;}
 html:root body:not(#nx1):not(#nx2) .qa-ai-sum{font-size:15px !important;}
+/* 🧪 Every activity: three entries a day (lab, check, 📞 client call) still fit on one screen */
+.nx-hub{gap:10px;} .nx-hub section{padding:10px 12px;} .nx-hub li{margin:0 !important;} .nx-hub section ul{gap:5px;}
+html:root body:not(#nx1):not(#nx2) .nx-hub-b{padding:6px 10px;}
+@media (max-height:760px){ .nx-hub h4{font-size:14.5px !important;margin:0 0 4px !important;} html:root body:not(#nx1):not(#nx2) .nx-hub-b{padding:5px 10px;} }
