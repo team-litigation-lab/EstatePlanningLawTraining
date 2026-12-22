@@ -22,7 +22,8 @@
  */
 /* ---------- KV with the "ep:" namespace prefix ---------- */
 const KV_PREFIX = "ep:";
-import { gradeWithClaude, checkClaude, claudeOn, claudeModel } from "./worker-ai.js";   // 🤖 Claude grades the Written Responses when ANTHROPIC_API_KEY is set
+import { gradeWithClaude, checkClaude, claudeOn, claudeModel } from "./worker-ai.js";
+import { listCalls, callTurn, gradeCall } from "./worker-calls.js";   // 📞 AI client calls: Claude plays the caller, then grades the call   // 🤖 Claude grades the Written Responses when ANTHROPIC_API_KEY is set
 
 function kvOf(env) {
   const raw = env.LSH_KV;
@@ -416,6 +417,9 @@ export default {
 
       /* ---------- 🤖 Claude grades a Written Response (worker-ai.js); the AI check is for trainers ---------- */
       if (path === "/api/ai/grade") return gradeWithClaude(env, kv, tok, await request.json().catch(() => ({})));
+      if (path === "/api/ai/calls") return listCalls(env);
+      if (path === "/api/ai/call") return callTurn(env, kv, tok, await request.json().catch(() => ({})));
+      if (path === "/api/ai/call-grade") return gradeCall(env, kv, tok, await request.json().catch(() => ({})));
       if (path === "/api/ai/check") return tok.role === "a" ? checkClaude(env) : json({ error: "Trainers only" }, 403);
 
       /* ---------- storage ---------- */
