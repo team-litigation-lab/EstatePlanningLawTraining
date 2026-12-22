@@ -33,7 +33,7 @@ function piecesOf(d, rec, prog){
   d.modules.forEach((m) => {
     if(m.kind === "practice") out.push({ kind: "practice", label: "Practice", title: m.title, score: px[m.id] ? px[m.id].best : null, extra: px[m.id] ? `${px[m.id].runs} run${px[m.id].runs === 1 ? "" : "s"}, last ${px[m.id].last}` : "" });
     if(m.kind === "lab") out.push({ kind: "case", label: "Case work", title: m.title, score: typeof dp.deskScore === "number" ? dp.deskScore : null, extra: "Lien Desk, automated grader" });
-    if(m.kind === "questions") out.push({ kind: "questions", label: "Process questions", title: m.title, score: ag[m.id] ? ag[m.id].score : null, extra: ag[m.id] ? `${ag[m.id].covered} of ${ag[m.id].total} key concepts` : "" });
+    if(m.kind === "questions") out.push({ kind: "questions", label: "Process questions", title: m.title, score: ag[m.id] ? ag[m.id].score : null, extra: ag[m.id] ? (ag[m.id].ai ? "graded by Claude" : `${ag[m.id].covered} of ${ag[m.id].total} key concepts`) : "" });
   });
   return { pieces: out, done: !!dp.done, started: !!(dp.done || dp.step || Object.keys(dp.modules || {}).length) };
 }
@@ -128,6 +128,19 @@ function questionsRow(d, m, prog){
   const g = ((prog || {}).answerGrades || {})[m.id];
   if(!g || !isNum(g.score)) return { name: m.title, sub: "Process questions · not checked yet", score: null,
     why: ["Not checked yet, so it isn't in the day's score."], great: [], wrong: [], better: ["Answer every question, then press Check to have the answer grader score them."] };
+  // 🤖 graded by Claude (index.html checkAnswers): its score and feedback for each answer explain the grade
+  const ai = g.ai && Array.isArray(g.ai.per) && g.ai.per.length ? g.ai : null;
+  if(ai){
+    const great = [], wrong = [], better = [];
+    ai.per.forEach((x, j) => { const n = `Q${j + 1}`, sc = isNum(x.score) ? x.score : 0;
+      if(sc >= PASS && (x.covered || []).length) great.push(`${n} (${sc}): ${(x.covered || []).join("; ")}.`);
+      if((x.missing || []).length) wrong.push(`${n} (${sc}): missed ${(x.missing || []).join("; ")}.`);
+      if(sc < PASS && x.feedback) better.push(`${n}: ${x.feedback}`); });
+    if(better.length) better.push("Then press Check again.");
+    return { name: m.title, sub: `Process questions · graded by Claude · ${plural(ai.per.length, "question")}`, score: g.score,
+      why: [`Graded by Claude as the supervising attorney would: ${ai.per.map((x, j) => `Q${j + 1} ${isNum(x.score) ? x.score : 0}`).join(" · ")}, averaged.`].concat(ai.summary ? [ai.summary] : [], [passLine(g.score)]),
+      great, wrong, better };
+  }
   const s = g.score, per = Array.isArray(g.per) ? g.per : null, qs = m.questions || [];
   const answers = (((prog || {}).answers || {})[m.id]) || [];
   const missedOf = (j, x) => {   // the concepts an answer missed, only when re-checking it matches what the grader saved

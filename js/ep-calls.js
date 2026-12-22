@@ -5,6 +5,8 @@
    plays the caller. "End call & get feedback" has Claude grade the call as Atty. Hollister would. A trainee's grade saves to
    progress.aiCalls[<call id>] = {best, last, runs, at, done, missed, boundary, feedback}; trainers can try the calls, nothing saves.
    Opened from the Practice Lab (🧪 Every activity, and the 📞 Client call button on each day's lab): EPCalls.open(day or id).
+   Each caller line comes back signed by the Worker ({started, sig}); the page sends that back with the next line and with the
+   grading, so only the call that really happened goes on and gets graded.
    ============================================================ */
 (function(){
   const E = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -85,9 +87,9 @@
     cur.lines.push({ who: "me", text }); cur.busy = true; cur.err = ""; draw();
     const me = cur;
     try{
-      const r = await window.api("/api/ai/call", { id: me.c.id, lines: me.lines });
+      const r = await window.api("/api/ai/call", { id: me.c.id, lines: me.lines, started: me.started, sig: me.sig });
       if(cur !== me) return;
-      me.lines.push({ who: "caller", text: r.text }); if(r.ended) me.ended = me.hungUp = true;
+      me.lines.push({ who: "caller", text: r.text }); me.started = r.started; me.sig = r.sig; if(r.ended) me.ended = me.hungUp = true;
     }catch(e){ if(cur !== me) return; me.lines.pop(); me.err = e.message + " Your line wasn't sent; try again."; setTimeout(() => { const i = document.getElementById("ec-in"); if(i) i.value = text; }, 0); }
     me.busy = false; draw();
   }
@@ -96,7 +98,7 @@
     if(!cur || cur.busy) return;
     const me = cur; me.busy = true; me.grading = true; me.ended = true; me.err = ""; draw();
     try{
-      const g = await window.api("/api/ai/call-grade", { id: me.c.id, lines: me.lines });
+      const g = await window.api("/api/ai/call-grade", { id: me.c.id, lines: me.lines, started: me.started, sig: me.sig });
       if(cur !== me) return;
       me.grade = g;
       if(!(window.state && window.state.isAdmin)){
@@ -132,7 +134,8 @@
 .ec h5{margin:10px 0 4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#B45309;}
 .ec-lead{font-size:15.5px;font-weight:600;margin:0 0 10px;}
 .ec-off{background:#FEF3C7;border:1px solid #FCD34D;border-radius:8px;padding:8px 12px;font-weight:600;}
-.ec-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+.ec-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.ec-pick{padding:8px 12px !important;}
 .ec-pick{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:1px solid #CBD5E1;border-left:5px solid #F59E0B;border-radius:10px;padding:10px 14px;cursor:pointer;font:inherit;color:inherit;}
 .ec-pick:hover{background:#FFFBEB;}
 .ec-pick > span:nth-child(2){flex:1;display:flex;flex-direction:column;}
@@ -176,7 +179,7 @@
 .ec-bound{background:#FEF2F2;border:1px solid #FECACA;border-radius:8px;padding:8px 12px;color:#991B1B;margin:0 0 8px;}
 .ec-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;} .ec-cols ul{margin:0;padding-left:18px;color:#B91C1C;} .ec-cols ul.ok{color:#047857;} .ec-cols li span{color:#1E293B;}
 .ec-tr{margin-top:8px;font-size:14px;} .ec-tr summary{cursor:pointer;font-weight:700;} .ec-tr p{margin:4px 0;}
-@media (max-width:820px){ .ec-wrap{grid-template-columns:1fr;height:auto;} .ec-brief{max-height:30vh;} .ec-phone{height:60vh;} .ec-res,.ec-cols{grid-template-columns:1fr;} }
+@media (max-width:820px){ .ec-list{grid-template-columns:1fr;} .ec-wrap{grid-template-columns:1fr;height:auto;} .ec-brief{max-height:30vh;} .ec-phone{height:60vh;} .ec-res,.ec-cols{grid-template-columns:1fr;} }
 `;
   document.head.appendChild(st);
 })();

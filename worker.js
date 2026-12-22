@@ -201,6 +201,18 @@ function candidateIds(name, batch) {
 const PUBLIC_READ = [/^settings:course$/, /^settings:openvideos$/];
 const OWN = (id) => [`trainee:${id}`, `progress:${id}`];
 const PROTECTED_TRAINEE_FIELDS = ["approved", "rejected", "archived", "registeredAt"];
+// Who a trainee is comes from the Portal: once their record has a name and batch, they can't change them from here.
+const IDENTITY_FIELDS = ["name", "firstName", "lastName", "batch"];
+// The scores a trainee's page saves in progress:<id> must be plain numbers (Admin and the Scorecard show them).
+const NUM = (v) => v === undefined || v === null || (typeof v === "number" && Number.isFinite(v));
+function progressProblem(p) {
+  const each = (o, f) => Object.values(o && typeof o === "object" ? o : {}).every((x) => !x || typeof x !== "object" || f(x));
+  if (!each(p.practice, (x) => NUM(x.best) && NUM(x.last) && NUM(x.runs))) return "practice scores must be numbers";
+  if (!each(p.answerGrades, (x) => NUM(x.score) && NUM(x.covered) && NUM(x.total)
+      && (!x.ai || !Array.isArray(x.ai.per) || x.ai.per.every((q) => !q || NUM(q.score))))) return "written response scores must be numbers";
+  if (!each(p.aiCalls, (x) => NUM(x.best) && NUM(x.last) && NUM(x.runs))) return "call scores must be numbers";
+  return "";
+}
 function canRead(tok, key) {
   if (tok.role === "a") return true;
   // assign:<id> (the Lien Desk case a trainer assigned) and release:<id> (a fully executed release a trainer uploaded):
@@ -219,12 +231,15 @@ async function traineeWrite(env, tok, key, value) {
     let existing = null; try { existing = existingRaw ? JSON.parse(existingRaw) : null; } catch (e) { /* a damaged record is replaced */ }
     const merged = Object.assign({}, incoming);
     PROTECTED_TRAINEE_FIELDS.forEach((f) => { if (existing && f in existing) merged[f] = existing[f]; else delete merged[f]; });
+    IDENTITY_FIELDS.forEach((f) => { if (existing && existing[f]) merged[f] = existing[f]; });
+    if (merged.lastActive !== undefined && !(typeof merged.lastActive === "string" && !isNaN(Date.parse(merged.lastActive)))) delete merged.lastActive;
     if (!existing) { merged.approved = false; merged.registeredAt = new Date().toISOString(); }
     merged.id = id;
     await kv.put(key, JSON.stringify(merged)); return null;
   }
   if (key === `progress:${id}`) {
     if (String(value).length > 1000000) return "Too large";   // the answers and a whole Lien Desk case, emails included
+    const bad = progressProblem(incoming); if (bad) return "Invalid progress: " + bad;
     await kv.put(key, value); return null;
   }
   return "Not allowed";
@@ -255,6 +270,14 @@ async function blockedIds(env, fresh) {
     BLOCKED = { at: Date.now(), ids: (v && v.ids && typeof v.ids === "object") ? v.ids : {} };
   }
   return BLOCKED.ids;
+}
+// {rec} when a trainee's access is removed: their record is archived or rejected, or the Portal has offboarded them; else null
+async function accessRemoved(env, kv, id) {
+  const raw = await kv.get(`trainee:${id}`);
+  let rec = null; try { rec = raw ? JSON.parse(raw) : null; } catch (e) { rec = null; }
+  if (rec && (rec.archived || rec.rejected)) return { rec };
+  if ((await blockedIds(env))[id]) return { rec };
+  return null;
 }
 const keyTrainee = (k) => String(k).slice(String(k).lastIndexOf(":") + 1);
 async function withoutBlocked(env, keys) {
@@ -399,6 +422,22 @@ export default {
       const tok = secure ? await readToken(env, request) : { role: "a", id: "open-mode" };
       if (!tok) return json({ error: "Sign-in required" }, 401);
 
+      /* ---------- a trainee whose access was removed ends there, signed-in session or not ----------
+         Remove access / Archive here (trainee:<id> archived or rejected) or offboarding on the Portal (access:blocked). A token is
+         only checked for its signature and expiry, so without this an open page would keep working, renewing itself and reaching
+         the AI. The page may still read its own record, to show "Access paused"; every other request is refused (403, so a
+         renewal fails and the session runs out). */
+      if (secure && tok.role === "t") {
+        const off = await accessRemoved(env, kv, tok.id);
+        if (off) {
+          if (path === "/api/storage/get") {
+            const b = await request.json().catch(() => ({}));
+            if (String(b.key || "") === `trainee:${tok.id}`) return json({ value: off.rec ? JSON.stringify(Object.assign({}, off.rec, { archived: true })) : null });
+          }
+          return json({ error: BLOCK_MSG, code: "revoked" }, 403);
+        }
+      }
+
       /* ---------- a session that is still in use is renewed before it runs out ----------
          An open page asks for a fresh token every few minutes (each lasts SESSION_IDLE_HOURS, 8 hours), so a session
          ends only after 8 hours with no page open. An expired token is never renewed: that still takes a sign-in. */
@@ -418,8 +457,8 @@ export default {
       /* ---------- 🤖 Claude grades a Written Response (worker-ai.js); the AI check is for trainers ---------- */
       if (path === "/api/ai/grade") return gradeWithClaude(env, kv, tok, await request.json().catch(() => ({})));
       if (path === "/api/ai/calls") return listCalls(env);
-      if (path === "/api/ai/call") return callTurn(env, kv, tok, await request.json().catch(() => ({})));
-      if (path === "/api/ai/call-grade") return gradeCall(env, kv, tok, await request.json().catch(() => ({})));
+      if (path === "/api/ai/call") return callTurn(env, kv, tok, await request.json().catch(() => ({})), secretOf(env));
+      if (path === "/api/ai/call-grade") return gradeCall(env, kv, tok, await request.json().catch(() => ({})), secretOf(env));
       if (path === "/api/ai/check") return tok.role === "a" ? checkClaude(env) : json({ error: "Trainers only" }, 403);
 
       /* ---------- storage ---------- */
