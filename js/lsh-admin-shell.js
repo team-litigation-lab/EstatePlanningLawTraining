@@ -76,7 +76,7 @@ function peopleHtml(k){
   const days = COURSE().days, desk = (typeof HAS_DESK === "function" && HAS_DESK());
   const rows = list.map((r) => { const s = statsOf(r), id = Q(r.id);
     const dayCells = s.c.days.map((d) => `<span class="eash-dc eash-dc-${d.result === "Passed" ? "ok" : d.result === "Needs work" ? "bad" : d.result === "In progress" ? "mid" : "none"}" title="Day ${d.day}: ${E(d.result)}${fin(d.score) ? " · " + d.score : ""}">${d.day}</span>`).join("");
-    return `<tr${isArch(r) ? ` class="eash-arch"` : ""}><th scope="row">${E(nameOf(r))}<small>${E(r.id)}${r.lastActive ? ` · ${E(new Date(r.lastActive).toLocaleDateString())}` : ""}</small>${isArch(r) ? `<small class="eash-tagx">access removed</small>` : ""}</th>
+    return `<tr${isArch(r) ? ` class="eash-arch"` : ""}><th scope="row">${E(nameOf(r))}<small>${E(r.id)}${r.lastActive && !isNaN(Date.parse(r.lastActive)) ? ` · ${E(new Date(r.lastActive).toLocaleDateString())}` : ""}</small>${isArch(r) ? `<small class="eash-tagx">access removed</small>` : ""}</th>
       <td>${E(s.now)}</td>
       <td class="eash-n">${s.stepsDone}/${s.steps}</td>
       <td><div class="eash-cells">${dayCells}</div></td>
@@ -148,7 +148,7 @@ function recordsCsv(k){
   const head = ["Trainee", "ID", "Batch", "Access", "Now", "Lessons"].concat(D.map((d) => `Day ${d.day}`), ["Knowledge Checks", "Practice Labs", "Case Work", "Overall", "Result", "Last active"]);
   const lines = [head.map(q).join(",")].concat(list.map((r) => { const s = statsOf(r);
     return [nameOf(r), r.id, batchOf(r), isArch(r) ? "removed" : "active", s.now, `${s.stepsDone}/${s.steps}`].concat(s.c.days.map((d) => fin(d.score) ? d.score : ""),
-      [s.kc, s.pr, s.cw, s.c.average, s.c.result, r.lastActive ? new Date(r.lastActive).toISOString() : ""]).map(q).join(","); }));
+      [s.kc, s.pr, s.cw, s.c.average, s.c.result, r.lastActive && !isNaN(Date.parse(r.lastActive)) ? new Date(r.lastActive).toISOString() : ""]).map(q).join(","); }));
   save(`records-${safe(k)}.csv`, "text/csv", "﻿" + lines.join("\r\n"));
 }
 function backupJson(k){

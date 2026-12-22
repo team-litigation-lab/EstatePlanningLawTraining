@@ -1,0 +1,64 @@
+# Three crawlers walk the whole course in a browser, each on its own server, in parallel:
+#   trainee  - every Day, step, pager page, tab, menu and pop-up a trainee can reach; nothing breaks or overflows
+#   practice - every Practice Lab, Knowledge Check, Written Response and AI client call (Claude stubbed), graded and saved
+#   admin    - every Admin screen, access controls, exports, and the Worker's security rules
+# On a schedule, the admin crawler also checks the live site (read-only: no records are written there).
+name: Crawlers
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 11 * * *"   # daily live check
+
+permissions:
+  contents: read
+
+concurrency:
+  group: crawlers-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  crawl:
+    if: github.event_name != 'schedule'
+    name: Crawl (${{ matrix.crawler }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        crawler: [trainee, practice, admin]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Install the Worker's dependencies and a browser
+        run: |
+          npm ci --no-audit --no-fund
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Crawl
+        run: |
+          MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
+          node .github/scripts/crawl-${{ matrix.crawler }}.cjs http://localhost:8787/
+
+  live:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    name: Live site check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Install a browser
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Crawl the live site
+        run: node .github/scripts/crawl-admin.cjs --live https://estateplanninglawtraining.legalsupporthelp.workers.dev/

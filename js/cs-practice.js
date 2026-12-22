@@ -436,7 +436,11 @@ window.CS_PRACTICE = {
   function fileHtml(F){
     const people = (F.people || []).map((p) => `<tr><td><b>${E(p.name)}</b></td><td>${E(p.role)}</td><td>${E(p.detail || "")}</td></tr>`).join("");
     const assets = F.assets || [], total = assets.reduce((s, a) => s + (Number(a.value) || 0), 0);
-    return `<h4>🗂 ${E(F.client)}</h4><p class="dk-matter"><b>Matter:</b> ${E(F.matter)}</p><p>${E(F.summary)}</p>
+    // the summary in short paragraphs (two or three sentences each), so the one-screen pager can spread a long one over pages
+    const paras = (t) => { const ss = String(t || "").match(/[^.!?]+(?:[.!?]+["')\]]*|$)\s*/g) || [String(t || "")], out = [];
+      for (let i = ss.length - 2; i >= 0; i--) if(/\b(Atty|Mr|Mrs|Ms|Dr|St|Jr|Sr|No|Inc|Co|Ave|U\.S|e\.g|i\.e|[A-Z])\.\s*$/.test(ss[i])) ss.splice(i, 2, ss[i] + ss[i + 1]);
+      for (let i = 0; i < ss.length; i += 3) out.push(ss.slice(i, i + 3).join("").trim()); return out.filter(Boolean).map((x) => `<p>${E(x)}</p>`).join(""); };
+    return `<h4>🗂 ${E(F.client)}</h4><p class="dk-matter"><b>Matter:</b> ${E(F.matter)}</p>${paras(F.summary)}
       ${people ? `<h5>👥 People</h5><table class="dk-t"><thead><tr><th>Name</th><th>Role</th><th>Details</th></tr></thead><tbody>${people}</tbody></table>` : ""}
       ${assets.length ? `<h5>🏠 Assets</h5><table class="dk-t"><thead><tr><th>Asset</th><th>Titled / owner</th><th class="num">Value</th><th>Passes by</th></tr></thead><tbody>${assets.map((a) => `<tr><td>${E(a.asset)}</td><td>${E(a.title || "")}</td><td class="num">${usd(a.value)}</td><td>${E(a.passes || "")}</td></tr>`).join("")}<tr class="dk-tot"><td colspan="2">Total</td><td class="num">${usd(total)}</td><td></td></tr></tbody></table>` : ""}
       ${(F.keyDates || []).length ? `<h5>📅 Key dates</h5><ul class="dk-dates">${F.keyDates.map((k) => `<li><b>${E(k.date)}</b> ${E(k.item)}</li>`).join("")}</ul>` : ""}`;

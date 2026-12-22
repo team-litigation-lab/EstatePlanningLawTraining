@@ -660,18 +660,18 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.22b">   <!-- 🎨 LSH Nexus design standard (visual layer only), loaded last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
-<script src="/js/cs-practice.js?v=2026.12.22b"></script>
+<script src="/js/cs-practice.js?v=2026.12.22c"></script>
 <script src="/js/ep-practice.js?v=2026.12.04a"></script>
-<script src="/js/ep-calls.js?v=2026.12.22b"></script>   <!-- 📞 AI client calls: Claude plays the caller (worker-calls.js) -->
+<script src="/js/ep-calls.js?v=2026.12.22c"></script>   <!-- 📞 AI client calls: Claude plays the caller (worker-calls.js) -->
 <script src="/js/ep-profiles.js?v=2026.12.04a"></script>
 <script src="/js/ep-case-profile.js?v=2026.12.04a"></script>
 <script src="/js/lsh-fit.js?v=2026.12.22a"></script>   <!-- 📄 one screen, no scrolling: long pages are paged, interactive panes shrink to fit -->
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
-<script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
+<script src="/js/cs-scorecard.js?v=2026.12.22c"></script>
 <script src="/js/cs-course.js?v=2026.12.03a"></script>
 <script src="/js/lsh-scorecard.js?v=2026.12.03-blue"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
-<script src="/js/lsh-admin-shell.js?v=2026.12.22a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
+<script src="/js/lsh-admin-shell.js?v=2026.12.22c"></script>   <!-- 🛡 Admin in the EA / PA sections -->
 <script src="/js/cs-scorecard-setup.js?v=2026.12.03-cmfeat"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
@@ -1528,11 +1528,16 @@ async function loadAdmin(){
 const QUESTION_MODULES = ALL_MODULES.filter((m) => m.kind === "questions");
 // 🎯 A trainee's practice sessions (progress:<id> practice), best score per day: "🎯 D1 90 · D3 100".
 const PRACTICE_MODULES = ALL_MODULES.filter((m) => m.kind === "practice");
-function practiceLine(p){ const px = (p || {}).practice || {}; const got = PRACTICE_MODULES.filter((m) => px[m.id]); return got.length ? "🎯 " + got.map((m) => `D${m.day} ${px[m.id].best}`).join(" · ") : ""; }
+function practiceLine(p){ const px = (p || {}).practice || {}; const got = PRACTICE_MODULES.filter((m) => px[m.id]); return got.length ? "🎯 " + got.map((m) => `D${m.day} ${esc(px[m.id].best)}`).join(" · ") : ""; }
 function answersHtml(id){
   const r = (state.admin.rows || []).find((x) => x.id === id), p = (state.admin.progress || {})[id], px = (p || {}).practice || {};
-  const prac = PRACTICE_MODULES.filter((m) => px[m.id]).map((m) => `<li><b>Day ${m.day} · ${esc(m.title)}</b>: best ${px[m.id].best}/100, last ${px[m.id].last}/100 · ${px[m.id].runs} run${px[m.id].runs === 1 ? "" : "s"}</li>`).join("");
-  return (prac ? `<h3 style="margin:4px 0 8px;color:var(--navy)">🎯 Practice sessions & simulations</h3><ul class="topic-list">${prac}</ul>` : "") + QUESTION_MODULES.map((m) => `<h3 style="margin:4px 0 8px;color:var(--navy)">Day ${m.day} · ${esc(m.title)}${p && p.answerGrades && p.answerGrades[m.id] ? ` · 🏅 ${p.answerGrades[m.id].score}/100` : ""}</h3><ol class="topic-list">${m.questions.map((q, j) => `<li><b>${q.core ? "★ " : ""}${esc(q.q)}</b><div class="ans">${esc((answersOf(m.id, p)[j] || "").trim() || "(no answer)")}</div></li>`).join("")}</ol>`).join("");
+  const prac = PRACTICE_MODULES.filter((m) => px[m.id]).map((m) => `<li><b>Day ${m.day} · ${esc(m.title)}</b>: best ${esc(px[m.id].best)}/100, last ${esc(px[m.id].last)}/100 · ${esc(px[m.id].runs)} run${px[m.id].runs === 1 ? "" : "s"}</li>`).join("");
+  // 📞 the AI client calls (js/ep-calls.js): best and last score, and Claude's review of the last call
+  const ac = (p || {}).aiCalls || {}, CALL_TITLE = { 1: "The new inquiry", 2: "The partner who isn't the client", 3: "Before the surgery", 4: "The signing is in trouble", 5: "The worried daughter" };
+  const calls = [1, 2, 3, 4, 5].filter((n) => ac["call-d" + n]).map((n) => { const c = ac["call-d" + n];
+    return `<li><b>Day ${n} · ${esc(CALL_TITLE[n])}</b>: best ${esc(c.best)}/100, last ${esc(c.last)}/100 · ${esc(c.runs)} call${c.runs === 1 ? "" : "s"}${c.boundary ? `<div class="ans">⚖️ ${esc(c.boundary)}</div>` : ""}${c.feedback ? `<div class="ans">${esc(c.feedback)}</div>` : ""}</li>`; }).join("");
+  return (prac ? `<h3 style="margin:4px 0 8px;color:var(--navy)">🎯 Practice sessions & simulations</h3><ul class="topic-list">${prac}</ul>` : "")
+    + (calls ? `<h3 style="margin:4px 0 8px;color:var(--navy)">📞 AI client calls</h3><ul class="topic-list">${calls}</ul>` : "") + QUESTION_MODULES.map((m) => `<h3 style="margin:4px 0 8px;color:var(--navy)">Day ${m.day} · ${esc(m.title)}${p && p.answerGrades && p.answerGrades[m.id] ? ` · 🏅 ${esc(p.answerGrades[m.id].score)}/100` : ""}</h3><ol class="topic-list">${m.questions.map((q, j) => `<li><b>${q.core ? "★ " : ""}${esc(q.q)}</b><div class="ans">${esc((answersOf(m.id, p)[j] || "").trim() || "(no answer)")}</div></li>`).join("")}</ol>`).join("");
 }
 function showAnswers(id){ openTrainee(id, "answers"); }
 async function assignCase(id, caseId){
@@ -1615,7 +1620,7 @@ function openTrainee(id, tab){
   const access = `<p>Trainees are approved on the LSH Training Portal; removing access here stops them opening this course only.</p>
       ${r.archived || r.rejected ? `<button class="btn btn-ghost" onclick="setTraineeFlag('${esc(id)}','restore')">Restore access</button>` : `<button class="btn btn-ghost" onclick="setTraineeFlag('${esc(id)}','archive')">Remove access</button>`}`;
   const bodyOf = { score: `<div class="sc-card">${CSScore.cardHtml(r, P)}</div>`, desk, answers: answersHtml(id), access };
-  overlay(`<div class="mh-day">${esc(r.batch || "")}${r.lastActive ? ` · last active ${esc(new Date(r.lastActive).toLocaleString())}` : ""}</div><div class="mh-title">${esc(r.name || id)}</div>
+  overlay(`<div class="mh-day">${esc(r.batch || "")}${r.lastActive && !isNaN(Date.parse(r.lastActive)) ? ` · last active ${esc(new Date(r.lastActive).toLocaleString())}` : ""}</div><div class="mh-title">${esc(r.name || id)}</div>
     <div class="ad-tabs">${tb("score", "🏅 Scorecard")}${HAS_DESK() ? tb("desk", "🗂 Lien Desk") : ""}${tb("answers", "✍️ Answers")}${tb("access", "🔑 Access")}</div>`, bodyOf[t]);
   const o = document.querySelector("#overlay .overlay-card"); if(o) o.classList.add("ad-panel");
 }
