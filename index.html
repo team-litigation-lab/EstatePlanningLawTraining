@@ -567,7 +567,25 @@ html:root body:not(#a):not(#b) .topbar .brand-text b{font-family:'League Spartan
 .di-strip span{font-size:24px;line-height:1;}
 .di-strip b{font-size:clamp(16px,1.3vw,19px);font-weight:900;color:var(--navy,#1E2340);}
 .di-strip em{font-style:normal;font-size:14.5px;font-weight:600;color:#4A5070;}
-@media(max-width:900px){.di-grid{grid-template-columns:1fr;}.di-strip{grid-template-columns:1fr 1fr;}}
+/* full width, big bold type: the card spans the stage, the objectives sit in two columns, so it fits with little or no zoom */
+.obj-wrap.di-center{padding:clamp(8px,1.4vh,18px) clamp(16px,2.2vw,40px);}
+.di-card{width:100%;max-width:1840px;}
+.di-kicker{font-size:clamp(15px,1.05vw,19px);}
+.di-title{font-size:clamp(32px,3.1vw,54px) !important;margin:4px 0 clamp(10px,1.8vh,22px);}
+.di-grid{grid-template-columns:1.7fr 1fr;}
+/* the card carries the day's title in big type, so the small page headline above it is left out here (kept for screen readers) */
+.day-headline.di-head{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0;padding:0;border:0;}
+.di-box > b{font-size:clamp(21px,1.75vw,30px);margin:0 0 clamp(6px,1.2vh,14px);}
+.di-box:not(.di-navy) .obj-list{columns:2;column-gap:clamp(18px,2vw,36px);}
+.di-box .obj-list li{break-inside:avoid;font-size:clamp(17px,1.4vw,25px) !important;font-weight:800;line-height:1.32;padding:3px 0 3px 26px;}
+.di-box .obj-list li::before{top:calc(.66em - 2px);}
+.di-box.di-navy .obj-list li{font-size:clamp(16px,1.25vw,22px) !important;font-weight:800;padding:2px 0 2px 24px;}
+.di-box.di-navy .obj-list li::before{top:calc(.66em - 3px);}
+.di-strip b{font-size:clamp(17px,1.35vw,23px);}
+.di-strip em{font-size:clamp(14.5px,1vw,17px);}
+.di-strip > div{display:grid !important;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;text-align:left !important;padding:8px 16px !important;}
+.di-strip > div > span{grid-row:span 2;font-size:clamp(24px,2vw,32px) !important;}
+@media(max-width:900px){.di-grid{grid-template-columns:1fr;}.di-strip{grid-template-columns:1fr 1fr;}.di-box:not(.di-navy) .obj-list{columns:1;}}
 /* ---------- phones ----------
    The safety net that keeps every view usable on a phone, as in the Training Portal. The rules
    above already lay each view out for a narrow screen; these only catch what they miss, so the
@@ -1145,7 +1163,7 @@ function viewDay(){
   const deck = d.modules.find((m) => m.kind === "slides"), sims = d.modules.filter((m) => m.kind === "practice");
   const lab = sims.find((m) => !/knowledge check/i.test(m.title)), kc = sims.find((m) => /knowledge check/i.test(m.title));
   const kcN = kc && window.CS_PRACTICE && CS_PRACTICE[kc.sim] ? CSPractice.steps(CS_PRACTICE[kc.sim]).length : 0;
-  return `<div class="day-headline"><span class="mono">Day ${d.day} of ${COURSE.days.length}</span><h1>Day ${d.day} · ${esc(d.title)}</h1></div>
+  return `<div class="day-headline di-head"><span class="mono">Day ${d.day} of ${COURSE.days.length}</span><h1>Day ${d.day} · ${esc(d.title)}</h1></div>
     <section class="stage-shell">
       <div class="obj-wrap di-center">
         <div class="di-card">
@@ -1653,13 +1671,16 @@ function render(){
 }
 
 // The day's Objectives card is drawn as large as the room allows: if it is taller than the stage, it is zoomed down
-// (to 60% at the least) until it fits, so the whole card shows centered with no scrolling, as the EA / PA "Before you start" page.
+// (to 60% at the least, and widened to keep the full width) until it fits, so the whole card shows centered with no scrolling, as the EA / PA "Before you start" page.
 function fitDayIntro(){
   const card = document.querySelector(".di-card"), wrap = card && card.parentElement; if(!card) return;
-  card.style.zoom = 1;
+  card.style.zoom = 1; card.style.width = ""; card.style.maxWidth = "";
   if(window.matchMedia("(max-width: 900px)").matches) return;
-  const room = wrap.clientHeight - 16;
-  for(let z = 1; z > 0.6 && card.getBoundingClientRect().height > room; z -= 0.03) card.style.zoom = z.toFixed(2);
+  // zoomed down, the card is also widened by the same factor, so it still spans the stage (full width) and its lines get longer
+  const cs = getComputedStyle(wrap), room = wrap.clientHeight - 16, across = wrap.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  for(let z = 1; z > 0.6 && card.getBoundingClientRect().height > room; z -= 0.02){
+    const zz = +(z - 0.02).toFixed(2); card.style.zoom = zz; card.style.width = Math.floor(Math.min(across, 1840) / zz) + "px"; card.style.maxWidth = "none";
+  }
 }
 window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
 
