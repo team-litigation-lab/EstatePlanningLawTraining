@@ -8,8 +8,8 @@
 
    The key stays on the Worker: the page never sees it, and nothing here returns or logs it.
 
-   Model: ANTHROPIC_MODEL, or claude-opus-5-6 (it needs the organization's 30-day data retention; set ANTHROPIC_MODEL to
-   claude-opus-5-5 under zero data retention). Thinking is always on for it, so no `thinking` setting is sent; depth is
+   Model: ANTHROPIC_MODEL, or CLAUDE_DEFAULT_MODEL below (it needs the organization's 30-day data retention; under zero data
+   retention, set ANTHROPIC_MODEL on the Worker to a model the organization may use). Thinking is always on for it, so no `thinking` setting is sent; depth is
    output_config.effort "medium". The grade comes back as JSON matching GRADE_SCHEMA (structured outputs). Server-side
    fallbacks ("default", beta server-side-fallback-2026-07-01) re-run a safety decline on Anthropic's recommended model.
    One request per grading: the SDK's own retries are off, so a busy Claude costs one call and the page's grader takes over.
