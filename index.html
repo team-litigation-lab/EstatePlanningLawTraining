@@ -675,7 +675,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/ep-bold.css?v=2026.12.03a">   <!-- 🔠 big and bold: the LSH type standard -->
 <link rel="stylesheet" href="/css/ep-desk.css?v=2026.12.04a">   <!-- 🗂 the Practice Lab desk: the role simulated at its workstation -->
 <link rel="preload" href="/fonts/league-spartan-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.22d">   <!-- 🎨 LSH Nexus design standard (visual layer only), loaded last -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.23a">   <!-- 🎨 LSH Nexus design standard (visual layer only), loaded last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.12.22c"></script>
@@ -1062,8 +1062,8 @@ function statsBand(sc){
   </div></aside>`;
 }
 /* 🏛 LSH ACADEMY COURSE WORKSHOP DASHBOARD: the locked 4-tier hub.
-   Tier 1 the navy hero (logo, ✨ workshop title ✨, one-line subtitle) · Tier 2 the utility cards (Training Expectations,
-   Know Your Tools) beside the 5 KPI tiles · Tier 3 the 4 × 2 module grid (the five Days, the Case Profile, the Scorecard,
+   Tier 1 the navy hero (logo, ✨ workshop title ✨, one-line subtitle) · Tier 2 the utility card (Know Your Tools; Training
+   Expectations lives in the Foundational course only) beside the 5 KPI tiles · Tier 3 the 4 × 2 module grid (the five Days, the Case Profile, the Scorecard,
    then LSH Atlas). Every button opens what it opened before: the Day cards keep their ids and Start buttons. */
 const ATLAS_URL = PORTAL_HOME.replace(/\/$/, "") + "/api/launch?tool=kb";
 function viewDashboard(){
@@ -1086,7 +1086,7 @@ function viewDashboard(){
       + tile(`${tDone}/${tp.length}`, `Tests today · ${esc(dateTxt)}`, tDone === tp.length && tp.length ? `All ${tp.length} done ✓` : `Day ${today.day}: lab, check, written`);
   const card = (o) => `<div class="nx-card ${o.cls || ""}"${o.id ? ` id="${o.id}"` : ""}>
       <div class="nx-card-head"><span class="nx-card-k${o.kcls ? " " + o.kcls : ""}">${o.kicker}</span><b class="nx-card-t">${o.title}</b></div>
-      <div class="nx-card-ic" aria-hidden="true">${o.icon}</div>${o.status ? `<div class="nx-card-st">${o.status}</div>` : ""}
+      <div class="nx-card-ic" aria-hidden="true"><span>${o.icon}</span></div>${o.status ? `<div class="nx-card-st">${o.status}</div>` : ""}
       <div class="nx-card-bar">${o.bar}</div><div class="nx-card-foot">${o.foot}</div></div>`;
   const days = COURSE.days.map((d) => {
     const st = state.isAdmin ? "new" : dayStatus(d), line = dayStatusLine(d, st, sc);
@@ -1111,35 +1111,13 @@ function viewDashboard(){
       ${r ? `<button type="button" class="dash-resume-btn nx-resume" onclick="resumeDay()" title="Back to ${esc(r.label)}">▶ Continue where you left off<span>${esc(r.label)}</span></button>` : ""}
     </section>
     <section class="nx-tier2">
-      <div class="nx-util">
-        <div class="nx-ucard"><span class="nx-upill">Setting of Training Expectations and Company Policies</span><button class="nx-start" onclick="nxExpectations()">Start →</button></div>
+      <div class="nx-util nx-util-1">
         <div class="nx-ucard"><span class="nx-upill">Know Your Tools</span><button class="nx-start" ${toolMod ? `onclick="openModule(${toolDay.day},'${toolMod.id}')"` : "disabled"}>Start →</button></div>
       </div>
       <div class="nx-kpis" aria-label="${state.isAdmin ? "Course at a glance" : "Your progress"}">${kpis}</div>
     </section>
     <section class="nx-grid">${days.join("")}${extra.join("")}</section>
   </div>`;
-}
-// Setting of Training Expectations and Company Policies: how the course runs and the firm's standing rules, from the course itself.
-function nxExpectations(){
-  const pass = CSScore.PASS;
-  overlay(`<div class="mh-day">Before Day 1 · Orientation</div><div class="mh-title">Training Expectations &amp; Company Policies</div>`,
-    `<div class="nx-exp">
-      <section><h4>🎯 How the training runs</h4><ul>
-        <li>Five days. Each day goes in order: the lesson, the <b>Practice Lab</b>, the <b>Knowledge Check</b>, the <b>Written Response</b>, then the handouts.</li>
-        <li>A module counts as done when you move on from it with <b>Next</b>. A day is complete when every module is done.</li>
-        <li>Every graded piece scores itself. A day is <b>Passed</b> when each piece is at <b>${pass}</b> or above.</li>
-        <li>Your progress saves to your account as you work. Your trainer sees it on the Batch Sheet.</li></ul></section>
-      <section><h4>⚖️ The role's standing rules</h4><ul>
-        <li><b>No legal advice.</b> Every legal question goes to the supervising attorney. Take the exact question and the caller's details, then log it.</li>
-        <li><b>Confidentiality.</b> Discuss a matter only with the clients and the firm, unless the clients have authorized someone in writing.</li>
-        <li><b>Escalate at once</b> any capacity or undue-influence red flag, and any pressure to skip a witness or change a document.</li></ul></section>
-      <section><h4>🗂 House rules for your work product</h4><ul class="nx-mono-list">
-        <li>Documents: <code>LASTNAME - Document Title - MM.DD.YYYY</code></li>
-        <li>Email subjects: <code>Client Full Name - Topic</code></li>
-        <li>File notes: <code>MM/DD/YYYY - what you did. (initials)</code></li>
-        <li>Calendar: <code>MM/DD/YYYY - CLIENT SURNAME - event</code></li></ul></section>
-    </div>`);
 }
 function closeOverlay(){ const o = document.getElementById("overlay"); if(o) o.remove(); }
 function overlay(head, body){
