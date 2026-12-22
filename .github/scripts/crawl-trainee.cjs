@@ -1,6 +1,6 @@
 // 🕷 The Trainee crawler: signs in as a trainee through the Portal's single sign-on and visits everything a trainee can
-// reach, failing on anything broken. It covers the dashboard (every card, tile, Topics pop-up and the Training Expectations
-// pop-up), every Day page, every step of every day through the player (Next, Previous, the Slide Map, the agenda rows, the
+// reach, failing on anything broken. It covers the dashboard (every card, tile and Topics pop-up; Training Expectations
+// lives in the Foundational course only), every Day page, every step of every day through the player (Next, Previous, the Slide Map, the agenda rows, the
 // one-screen pager on each paged step, every Practice Lab and Knowledge Check task, every desk tab, Tips, Every activity and
 // the 📞 Client call pop-up, the Written Response grader, the handouts), every top-nav button and every item of the Tools ▾,
 // Guides ▾ and Open Lessons ▾ menus, Switch View (both ways), the LSH Academy Index link (its href only), the Case Profile
@@ -181,8 +181,8 @@ const sameOriginOk = new Set();
   await settle(true); await check();
   const dayIds = await page.$$eval('.day-card', (els) => els.map((e) => e.id));
   if(dayIds.join() !== course.map((d) => 'day-' + d.day).join()) fail(`the Day cards are ${dayIds.join()} (expected one per day)`);
-  where = 'Dashboard · Training Expectations';
-  await overlayCycle(() => click('.nx-ucard:nth-child(1) .nx-start', 'Training Expectations Start →'), 'Training Expectations');
+  // Training Expectations lives in the Foundational course only: this course's dashboard must not carry it
+  if(/Training Expectations/i.test(await page.textContent('.nx-dash'))) fail('the dashboard still shows Training Expectations (it belongs to the Foundational course only)');
   for(const d of course) {
     where = `Dashboard · Day ${d.day} ☰ Topics`;
     await overlayCycle(() => click(`#day-${d.day} .module-topics-btn`, 'Topics'), 'Topics', d.day % 2 ? 'backdrop' : 'close');
@@ -193,7 +193,7 @@ const sameOriginOk = new Set();
     }
   }
   where = 'Dashboard · Know Your Tools Start →';
-  if(await click('.nx-ucard:nth-child(2) .nx-start', 'Know Your Tools Start →')) { await page.waitForSelector('.tool-card', { timeout: 5000 }).catch(() => fail('it doesn\'t open Know Your Tools')); await settle(true); await check(); }
+  if(await click('.nx-ucard:has-text("Know Your Tools") .nx-start', 'Know Your Tools Start →')) { await page.waitForSelector('.tool-card', { timeout: 5000 }).catch(() => fail('it doesn\'t open Know Your Tools')); await settle(true); await check(); }
   await atDashboard();
   // the KPI tiles that are links, and the utility cards' Open buttons
   const tiles = await page.$$eval('.nx-kpi-link', (t) => t.length);

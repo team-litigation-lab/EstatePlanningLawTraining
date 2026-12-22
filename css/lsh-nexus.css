@@ -242,6 +242,7 @@ html:root body:not(#nx1):not(#nx2) .nx-resume{flex:0 0 auto;display:flex;flex-di
 .nx-resume span{font:600 12.5px var(--nx-ui);max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .nx-tier2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .nx-util{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.nx-util.nx-util-1{grid-template-columns:1fr;}
 .nx-ucard{background:#1E293B;border-radius:12px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;box-shadow:inset 0 3px 0 #F59E0B;}
 .nx-upill{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;border:1.5px solid rgba(255,255,255,.55);border-radius:9999px;padding:6px 14px;color:#FFFFFF;font:800 clamp(14px,.35vw + 10px,17px)/1.25 var(--nx-ui);}
 .nx-start,.nx-card-bar > *,.nx-open{cursor:pointer;}
@@ -522,3 +523,8 @@ html:root body:not(#nx1):not(#nx2) .nx-hub-b{padding:6px 10px;}
   html:root body:not(#nx1):not(#nx2) .topbar .topbar-inner{padding-left:12px !important;padding-right:12px !important;gap:10px !important;}
   html:root body:not(#nx1):not(#nx2) .topbar .nav > button,html:root body:not(#nx1):not(#nx2) .topbar .nav > a,html:root body:not(#nx1):not(#nx2) .topbar .nx-dd-btn{padding:7px 6px !important;font-size:12px !important;}
 }
+/* the dashboard cards' icon shows only when there is room for it: on a short screen it is left out, never drawn over the status line */
+.nx-card-ic{container-type:size;overflow:hidden;}
+.nx-card-ic{font-size:clamp(30px,2.2vw,46px);}
+.nx-card-ic > span{display:block;line-height:1.1;}
+@container (max-height:36px){ .nx-card-ic > span{display:none;} }
