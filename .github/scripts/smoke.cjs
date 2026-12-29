@@ -176,7 +176,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   const before = await pv.textContent('#pv-count'); await pv.click('#pv-next'); await pv.waitForTimeout(300);
   assert.notEqual(await pv.textContent('#pv-count'), before, 'Next in Presenter view moves the lesson');
 
-  // 🔓 A sign-in lasts until 8 hours with no activity: closing the tab doesn't sign the admin out (a new tab in the same browser
+  // 🔓 An admin's sign-in lasts until 8 hours with no activity: closing the tab doesn't sign the admin out (a new tab in the same browser
   // opens signed in), and a token that has run out (8 hours with no page open) brings back the sign-in screen.
   const actx = a.context();
   await pv.close(); await a.close();
