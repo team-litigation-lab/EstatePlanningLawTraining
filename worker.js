@@ -105,11 +105,14 @@ function adminPassStatus(env) {
   return "MASTER_ADMIN_PASSWORD" + (ignored.length ? ` (had ${ignored.join(", ")}: ignored)` : "") + odd;
 }
 function secretOf(env) { return env.SESSION_SECRET || adminPass(env); }
-/* 🔓 A sign-in lasts until 8 hours with no activity. Every token (an admin's and a trainee's) is good for SESSION_IDLE_HOURS,
-   and an open page renews it every few minutes (/api/auth/refresh, from index.html's renewSession), so closing the tab or the
-   browser signs nobody out and nobody types the password again while they use the course. 8 hours with no page open lets the
-   token run out: that ends the session, as do Sign out and a revoked access (the checks on every request stay). */
+/* 🔓 A trainee is never signed out for being idle. Their token is good for TRAINEE_SESSION_HOURS (30 days) and an open page renews
+   it every few minutes (/api/auth/refresh, from the page's renewSession), so a trainee who uses the course stays signed in.
+   An admin's or a trainer's sign-in lasts until 8 hours with no activity (SESSION_IDLE_HOURS, renewed the same way): it opens
+   every trainee's record. Closing the tab or the browser signs nobody out; Sign out and a revoked access end the session at
+   once (the checks on every request stay). */
 const SESSION_IDLE_HOURS = 8;
+const TRAINEE_SESSION_HOURS = 30 * 24;
+const sessionHours = (role) => (role === "t" ? TRAINEE_SESSION_HOURS : SESSION_IDLE_HOURS);
 async function makeToken(env, role, subject, hours) {
   const exp = Date.now() + hours * 3600 * 1000;
   const body = `${role}.${encodeURIComponent(subject)}.${exp}`;
@@ -386,7 +389,7 @@ export default {
         if (id && id !== chosen && id !== newId && id !== rawId && id !== legacyId) return json({ error: "Name/batch don't match this session" }, 403);
         if (id && id !== chosen && (id === newId || id === rawId || id === legacyId)) { chosen = id; existing = await kv.get(`trainee:${id}`); }
         if ((await blockedIds(env, true))[chosen]) return json({ error: BLOCK_MSG, code: "access-offboarded" }, 403);
-        return json({ id: chosen, token: await makeToken(env, "t", chosen, SESSION_IDLE_HOURS), existing: existing ? JSON.parse(existing) : null, batch: canonicalBatch(batch) || String(batch || "").trim() });
+        return json({ id: chosen, token: await makeToken(env, "t", chosen, sessionHours("t")), existing: existing ? JSON.parse(existing) : null, batch: canonicalBatch(batch) || String(batch || "").trim() });
       };
       if (path === "/api/auth/trainee") {
         if (!secure) return json({ error: "not-configured" }, 501);
@@ -469,11 +472,11 @@ export default {
       }
 
       /* ---------- a session that is still in use is renewed before it runs out ----------
-         An open page asks for a fresh token every few minutes (each lasts SESSION_IDLE_HOURS, 8 hours), so a session
-         ends only after 8 hours with no page open. An expired token is never renewed: that still takes a sign-in. */
+         An open page asks for a fresh token every few minutes: a trainee's lasts 30 days (never signed out for being idle),
+         an admin's 8 hours with no page open (sessionHours). An expired token is never renewed: that still takes a sign-in. */
       if (path === "/api/auth/refresh") {
         if (!secure) return json({ token: "" });
-        return json({ token: await makeToken(env, tok.role, tok.id, SESSION_IDLE_HOURS) });
+        return json({ token: await makeToken(env, tok.role, tok.id, sessionHours(tok.role)) });
       }
 
       /* ---------- 🕘 automatic Time In: a trainee's first visit today (see checkIn) ---------- */
