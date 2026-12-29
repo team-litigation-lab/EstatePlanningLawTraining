@@ -93,8 +93,8 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   r = await call(base, '/api/storage/get', { key: 'release:jane-doe--b100926' }, tTok); assert.equal(r.status, 200);
   r = await call(base, '/api/checkin', { training: 'Estate Planning Law Training' }, tTok);
   assert.equal(r.j.ok, true);
-  // 🔓 A sign-in lasts until 8 hours with no activity: closing the tab keeps it (the token is in localStorage), a token
-  // 7 hours old still works and is renewed by /api/auth/refresh (an open page asks every few minutes), 9 hours idle is signed out.
+  // 🔓 A trainee is never signed out for being idle (a 30-day token, renewed while they use the course); an admin's sign-in lasts
+  // until 8 hours with no activity: 7 hours old still works and is renewed by /api/auth/refresh, 9 hours idle is signed out.
   {
     const realNow = Date.now, t0 = realNow(), at = (h) => { Date.now = () => t0 + h * 3600 * 1000; };
     try {
@@ -104,13 +104,34 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
       r = await call(base, '/api/auth/refresh', {}, tTok); assert.equal(r.status, 200); const tTok2 = r.j.token;
       r = await call(base, '/api/auth/refresh', {}, aTok); assert.equal(r.status, 200); const aTok2 = r.j.token;
       at(9);
-      assert.equal((await own(tTok)).status, 401, 'a trainee 9 hours idle is signed out');
+      assert.equal((await own(tTok)).status, 200, 'a trainee 9 hours idle is still signed in');
       r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok); assert.equal(r.status, 401, 'an admin 9 hours idle is signed out');
       r = await call(base, '/api/auth/refresh', {}, aTok); assert.equal(r.status, 401, 'a token idle 9 hours cannot be renewed');
       assert.equal((await own(tTok2)).status, 200, 'a trainee active at hour 7 is still signed in at hour 9');
       r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok2); assert.equal(r.status, 200, 'an admin active at hour 7 is still signed in at hour 9');
-      at(7 + 9); assert.equal((await own(tTok2)).status, 401, '9 hours after the last renewal: signed out');
+      at(7 + 9); r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok2); assert.equal(r.status, 401, 'an admin is signed out 9 hours after the last renewal');
+      at(29 * 24); assert.equal((await own(tTok)).status, 200, 'a trainee 29 days idle is still signed in');
+      at(7 + 30 * 24 - 1); assert.equal((await own(tTok2)).status, 200, "a trainee's renewed sign-in lasts 30 days from the renewal");
+      at(7 + 30 * 24 + 1); assert.equal((await own(tTok2)).status, 401, 'a token over 30 days old is refused');
     } finally { Date.now = realNow; }
+  }
+  // 🔓 the page's side (index.html renewSession): each sign-in is renewed when its last renewal is over 5 minutes old, against its own
+  // length (a trainee's 30 days, an admin's 8 hours), so a fresh one isn't renewed again every minute; an admin's that ran out signs out.
+  {
+    const vm = require('node:vm'), html = require('node:fs').readFileSync(require('node:path').join(__dirname, '../../index.html'), 'utf8');
+    const from = html.indexOf('const SESSION_IDLE_MS'), to = html.indexOf('setInterval(renewSession');
+    assert.ok(from > 0 && to > from, 'renewSession is in index.html');
+    const H = 3600e3, tok = (role, left) => `${role}.x.${Date.now() + left}.sig`, asked = []; let out = 0;
+    const sb = { state: { secure: true }, window: {}, Date, Number, String, logout: async () => { out++; }, setAdminToken: (t) => { sb.state.adminToken = t; }, setTraineeToken: (t) => { sb.state.authToken = t; },
+      fetch: async (u, o) => { const role = o.headers.Authorization[7]; asked.push(role); return { status: 200, json: async () => ({ token: tok(role, role === 't' ? 720 * H : 8 * H) }) }; } };
+    vm.createContext(sb); vm.runInContext(html.slice(from, to) + ';this.renewSession = renewSession;', sb);
+    const run = async (a, t) => { asked.length = 0; sb.state.adminToken = a; sb.state.authToken = t; await sb.renewSession(); return asked.join(''); };
+    assert.equal(await run('', tok('t', 720 * H - 60e3)), '', "a trainee's sign-in renewed a minute ago isn't renewed again");
+    assert.equal(await run('', tok('t', 720 * H - 6 * 60e3)), 't', "a trainee's sign-in renewed 6 minutes ago is renewed");
+    assert.equal(await run('', tok('t', 7 * H)), 't', "a trainee's 8-hour sign-in from before is swapped for a 30-day one");
+    assert.equal(await run(tok('a', 8 * H - 60e3), ''), '', "an admin's sign-in renewed a minute ago isn't renewed again");
+    assert.equal(await run(tok('a', 7 * H), ''), 'a', "an admin's sign-in an hour old is renewed");
+    assert.equal(out, 0); await run(tok('a', -H), ''); assert.equal(out, 1, "an admin's sign-in that ran out signs out");
   }
   console.log('OK: single sign-on and storage rules hold.');
 })().catch((e) => { console.error(e); process.exit(1); });
