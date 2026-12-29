@@ -29,6 +29,8 @@ jobs:
         run: node .github/scripts/check-site.mjs
       - name: Single sign-on and storage rules (the Portal is the only way a trainee gets in; a trainee touches only their own records)
         run: node .github/scripts/sso.cjs
+      - name: The staff edition keeps its own records, sessions and access (worker.js, editionEnv)
+        run: node .github/scripts/staff-records.mjs
       - name: The Worker builds with its dependencies (the Anthropic SDK; nothing is deployed)
         run: npm ci --no-audit --no-fund && npx --yes wrangler@4 deploy --dry-run --outdir=/tmp/wrangler-out
       - name: Smoke test in a browser, every step fits on one screen, and colour contrast clears WCAG AA
@@ -38,6 +40,7 @@ jobs:
           MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
           for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
           node .github/scripts/smoke.cjs http://localhost:8787/
+          node .github/scripts/staff-walk.cjs http://localhost:8787/
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/desk.cjs http://localhost:8787/
           node .github/scripts/load-fail.cjs http://localhost:8787/
