@@ -528,3 +528,16 @@ html:root body:not(#nx1):not(#nx2) .nx-hub-b{padding:6px 10px;}
 .nx-card-ic{font-size:clamp(30px,2.2vw,46px);}
 .nx-card-ic > span{display:block;line-height:1.1;}
 @container (max-height:36px){ .nx-card-ic > span{display:none;} }
+/* full width in every day: Know Your Tools in wide two (or three) column cards, so several show on a page instead of one
+   narrow card in a corner; the Knowledge Check's start card spans the stage */
+@media (min-width:1001px){
+  html:root body:not(#nx1):not(#nx2) .stage-body > .tools-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px 16px !important;align-content:start;}
+  html:root body:not(#nx1):not(#nx2) .tools-grid .tool-card{padding:12px 18px !important;}
+  html:root body:not(#nx1):not(#nx2) .tools-grid .tool-card b{font-size:clamp(18px,1.4vw,24px) !important;margin-bottom:2px;}
+  html:root body:not(#nx1):not(#nx2) .tools-grid .tool-card p{font-size:clamp(15px,1.1vw,19px) !important;line-height:1.4 !important;margin:0 0 4px !important;}
+  html:root body:not(#nx1):not(#nx2) .tools-grid .tool-card small{font-size:clamp(13.5px,.95vw,16px) !important;margin-bottom:4px !important;}
+  html:root body:not(#nx1):not(#nx2) .px-card.px-intro:not(.dk-intro){width:100% !important;max-width:1600px;}
+  html:root body:not(#nx1):not(#nx2) .px-card.px-intro:not(.dk-intro) p{max-width:none !important;}
+  html:root body:not(#nx1):not(#nx2) .px-card.px-intro:not(.dk-intro) h3{font-size:clamp(28px,2.8vw,44px) !important;}
+}
+@media (min-width:1700px){ html:root body:not(#nx1):not(#nx2) .stage-body > .tools-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;} }
