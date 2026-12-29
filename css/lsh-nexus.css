@@ -541,3 +541,18 @@ html:root body:not(#nx1):not(#nx2) .nx-hub-b{padding:6px 10px;}
   html:root body:not(#nx1):not(#nx2) .px-card.px-intro:not(.dk-intro) h3{font-size:clamp(28px,2.8vw,44px) !important;}
 }
 @media (min-width:1700px){ html:root body:not(#nx1):not(#nx2) .stage-body > .tools-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;} }
+/* the Practice Lab's start card: the case summary in big type, in short paragraphs the one-screen pager spreads over pages */
+@media (min-width:1001px){
+  html:root body:not(#nx1):not(#nx2) .px-box:has(> .dk-intro){justify-content:stretch !important;}
+  html:root body:not(#nx1):not(#nx2) .px-card.px-intro.dk-intro{width:100% !important;max-width:none;flex:1 1 auto;min-height:0;margin:0 !important;box-sizing:border-box;
+    grid-template-rows:auto auto auto auto auto minmax(0,1fr);grid-template-areas:"h h" "r r" "t p" "t m" "t b" "t .";align-content:stretch;}
+  .dk-intro > .dk-sumwrap{grid-area:t;align-self:stretch;justify-self:stretch;min-height:0;display:flex;flex-direction:column;gap:8px;}
+  .dk-intro .dk-sum{flex:1 1 0;min-height:0;overflow:hidden;}
+  html:root body:not(#nx1):not(#nx2) .dk-intro .dk-sum p{font-size:clamp(17px,.85vw + 7px,23px) !important;line-height:1.5 !important;font-weight:600;margin:0 0 .6em !important;max-width:none !important;text-align:left;}
+  html:root body:not(#nx1):not(#nx2) .dk-intro > .dk-plan li{font-size:clamp(15px,.7vw + 6px,19px);}
+  html:root body:not(#nx1):not(#nx2) .dk-intro > .px-meta{font-size:clamp(14px,.5vw + 7px,16px) !important;}
+}
+/* on the white start card the pager is drawn dark, so "PAGE 1 OF 3" and ‹ Prev show */
+html:root body:not(#nx1):not(#nx2) .stage .dk-intro .nx-pager .nx-pg{background:#FFFFFF;color:var(--nx-navy);border-color:var(--nx-navy);}
+html:root body:not(#nx1):not(#nx2) .stage .dk-intro .nx-pager button.nx-prev{background:var(--nx-navy);color:#FFFFFF;}
+.dk-intro .nx-pager{justify-content:flex-start;}

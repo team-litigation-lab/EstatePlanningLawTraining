@@ -11,7 +11,7 @@
 (function(){
 "use strict";
 // Containers to page, in the order they are fitted. Lists, tables and the desk's paper are paged item by item.
-const PAGED = [".np-body", ".dk-doc", ".qa-list", ".stage-body > .tools-grid", ".stage-body > .vcards", ".stage-agenda .stage-body", ".stage-done .done-box"];
+const PAGED = [".np-body", ".dk-doc", ".dk-intro .dk-sum", ".qa-list", ".stage-body > .tools-grid", ".stage-body > .vcards", ".stage-agenda .stage-body", ".stage-done .done-box"];
 // Interactive panes: their content is shrunk to fit rather than paged.
 const SHRINK = [".dk-work-body", ".ag-focus", ".nx-acts", ".stage-module .stage-body:has(.px-box):not(:has(.dk-desk))", ".stage-module .stage-body:has(.lab-box)"];
 const MIN_ZOOM = 0.72, pageOf = new Map();
