@@ -25,9 +25,37 @@ const KV_PREFIX = "ep:";
 import { gradeWithClaude, checkClaude, claudeOn, claudeModel } from "./worker-ai.js";
 import { listCalls, callTurn, gradeCall } from "./worker-calls.js";   // 📞 AI client calls: Claude plays the caller, then grades the call   // 🤖 Claude grades the Written Responses when ANTHROPIC_API_KEY is set
 
+/* ---------- 🧑‍💼 the staff edition: the same course, self-paced, for LSH staff ----------
+   Staff open it from the course's Staff card on the LSH Training Portal, whose ticket names STAFF_TOPIC. Their records are kept
+   apart from the trainees' under STAFF_PREFIX, and so are the admin's lists when an admin opens that card. A staff session's token is
+   signed with its own key and its signature starts "staff-", so a trainee's token never opens a staff record nor the other way
+   round. The page takes out what a trainer runs (js/lsh-staff.js). A request that is neither goes through exactly as before. */
+const STAFF_PREFIX = "epstaff:", STAFF_TOPIC = "STAFF ESTATE PLANNING", STAFF_SIG = "staff-";
+const SHARED_KEYS = ["settings:course"];   // the course's own links (Admin → Course links): one set for both
+async function editionEnv(request, env) {
+  const asStaff = () => Object.assign({}, env, { LSH_STAFF: true });
+  const parts = (request.headers.get("Authorization") || "").replace(/^Bearer /, "").split(".");
+  if (parts.length === 4) return parts[3].startsWith(STAFF_SIG) ? asStaff() : env;
+  if (request.method === "POST" && new URL(request.url).pathname === "/api/auth/portal") {
+    // only which edition the ticket asks for: readPortalTicket checks its signature
+    try { const { ticket } = await request.clone().json();
+      const t = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(String(ticket).split(".")[0].replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0))));
+      if (t && t.p === STAFF_TOPIC) return asStaff(); } catch (e) {}
+  }
+  return env;
+}
+async function staffBlocked(env, id) {
+  if (!env.LSH_STAFF) return false;
+  try { return !!((JSON.parse((await kvOf(env).get("access:blocked")) || "null") || {}).ids || {})[id]; } catch (e) { return false; }
+}
+const STAFF_CLOSED = { error: "Your access to this program has been closed. Contact a training administrator if you believe this is a mistake.", code: "access-offboarded" };
+async function signToken(env, body) { return env.LSH_STAFF ? STAFF_SIG + await hmac("staff:" + secretOf(env), body) : hmac(secretOf(env), body); }
 function kvOf(env) {
-  const raw = env.LSH_KV;
-  if (!raw) return null;
+  const raw0 = env.LSH_KV;
+  if (!raw0) return null;
+  const at = (k) => (env.LSH_STAFF && !SHARED_KEYS.includes(k.slice(KV_PREFIX.length)) ? STAFF_PREFIX + k.slice(KV_PREFIX.length) : k);
+  const raw = !env.LSH_STAFF ? raw0 : { get: (k) => raw0.get(at(k)), put: (k, v, o) => raw0.put(at(k), v, o), delete: (k) => raw0.delete(at(k)),
+    list: async (o) => { const l = await raw0.list(Object.assign({}, o, { prefix: at(o.prefix) })); return Object.assign({}, l, { keys: l.keys.map((x) => Object.assign({}, x, { name: KV_PREFIX + x.name.slice(STAFF_PREFIX.length) })) }); } };
   return {
     get: (k) => raw.get(KV_PREFIX + k),
     put: (k, v, o) => raw.put(KV_PREFIX + k, v, o),
@@ -85,7 +113,7 @@ const SESSION_IDLE_HOURS = 8;
 async function makeToken(env, role, subject, hours) {
   const exp = Date.now() + hours * 3600 * 1000;
   const body = `${role}.${encodeURIComponent(subject)}.${exp}`;
-  return `${body}.${await hmac(secretOf(env), body)}`;
+  return `${body}.${await signToken(env, body)}`;
 }
 async function readToken(env, request) {
   const h = request.headers.get("Authorization") || "";
@@ -94,7 +122,7 @@ async function readToken(env, request) {
   if (parts.length !== 4) return null;
   const [role, subj, exp, sig] = parts;
   if (Date.now() > Number(exp)) return null;
-  const good = await hmac(secretOf(env), `${role}.${subj}.${exp}`);
+  const good = await signToken(env, `${role}.${subj}.${exp}`);
   if (!safeEqual(good, sig)) return null;
   return { role, id: decodeURIComponent(subj) };
 }
@@ -144,7 +172,7 @@ async function readPortalTicket(env, ticket, why = {}) {
   const exp = Number(t && t.exp);
   if (!exp || Date.now() > exp || exp - Date.now() > PORTAL_TICKET_MAX_MS) { why.r = "expired"; return null; }
   // the ticket's audience (COURSE-PROGRAMS.md 5): one made for another program is refused here
-  if (t.p ? String(t.p) !== PROGRAM_TOPIC : String(env.SSO_REQUIRE_AUDIENCE || "") === "1") { why.r = "audience"; return null; }
+  if (t.p ? String(t.p) !== (env.LSH_STAFF ? STAFF_TOPIC : PROGRAM_TOPIC) : String(env.SSO_REQUIRE_AUDIENCE || "") === "1") { why.r = "audience"; return null; }
   if (t.r === "s") return { system: true };   // the Portal's own server-side tools (sign-in check, registration import): never given to a person
   if (t.r === "a") return { admin: true, name: String(t.n || "").trim().slice(0, 60) };   // an administrator signed in on the Portal (their own admin account)
   const first = String(t.first || "").trim(), last = String(t.last || "").trim(), batch = String(t.b || "").trim();
@@ -160,7 +188,7 @@ async function readTraineeTokenGrace(env, request) {
   if (parts.length !== 4 || parts[0] !== "t") return null;
   const [role, subj, exp, sig] = parts;
   if (Date.now() > Number(exp) + TOKEN_GRACE_MS) return null;
-  if (!safeEqual(await hmac(secretOf(env), `${role}.${subj}.${exp}`), sig)) return null;
+  if (!safeEqual(await signToken(env, `${role}.${subj}.${exp}`), sig)) return null;
   return { role, id: decodeURIComponent(subj) };
 }
 
@@ -261,15 +289,15 @@ async function listAll(env, prefix) {
    theirs) and isn't signed in from a Portal ticket. */
 const BLOCK_KEY = "access:blocked";
 const BLOCK_MSG = "Your access to this program has been revoked. Contact your trainer if you believe this is a mistake.";
-let BLOCKED = { at: 0, ids: {} };
+const BLOCKED_IN = { course: { at: 0, ids: {} }, staff: { at: 0, ids: {} } };
 async function blockedIds(env, fresh) {
-  const kv = kvOf(env);
+  const kv = kvOf(env), of = env.LSH_STAFF ? "staff" : "course";
   if (!kv) return {};
-  if (fresh || Date.now() - BLOCKED.at > 60000) {
+  if (fresh || Date.now() - BLOCKED_IN[of].at > 60000) {
     let v = null; try { v = JSON.parse((await kv.get(BLOCK_KEY)) || "null"); } catch (e) { v = null; }
-    BLOCKED = { at: Date.now(), ids: (v && v.ids && typeof v.ids === "object") ? v.ids : {} };
+    BLOCKED_IN[of] = { at: Date.now(), ids: (v && v.ids && typeof v.ids === "object") ? v.ids : {} };
   }
-  return BLOCKED.ids;
+  return BLOCKED_IN[of].ids;
 }
 // {rec} when a trainee's access is removed: their record is archived or rejected, or the Portal has offboarded them; else null
 async function accessRemoved(env, kv, id) {
@@ -304,7 +332,8 @@ async function checkIn(kv, id, training) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env0) {
+    const env = await editionEnv(request, env0);
     const kv = kvOf(env);
     try {
       const url = new URL(request.url);
@@ -421,6 +450,7 @@ export default {
 
       const tok = secure ? await readToken(env, request) : { role: "a", id: "open-mode" };
       if (!tok) return json({ error: "Sign-in required" }, 401);
+      if (tok.role === "t" && await staffBlocked(env, tok.id)) return json(STAFF_CLOSED, 401);
 
       /* ---------- a trainee whose access was removed ends there, signed-in session or not ----------
          Remove access / Archive here (trainee:<id> archived or rejected) or offboarding on the Portal (access:blocked). A token is
@@ -448,6 +478,7 @@ export default {
 
       /* ---------- 🕘 automatic Time In: a trainee's first visit today (see checkIn) ---------- */
       if (path === "/api/checkin") {
+        if (env.LSH_STAFF) return json({ ok: false, error: "No attendance on the staff edition" });
         const b = await request.json().catch(() => ({}));
         const id = tok.role === "t" ? tok.id : (!secure && typeof b.id === "string" ? b.id.slice(0, 100) : "");
         if (!id) return json({ ok: false, error: "Trainees only" }, 403);
