@@ -743,6 +743,139 @@ window.LN_COURSE = {
      "slides": 100
     },
     {
+     "id": "d4-rules",
+     "kind": "guide",
+     "title": "California Rules for Today's File",
+     "label": "California Rules",
+     "sections": [
+      {
+       "h": "Read this before the Practice Lab",
+       "p": "Some of today's slides use general rules or rules from other states, such as Florida. The Hollister file and the Knowledge Check use California law. Where a slide and this page differ, use this page. The attorney applies the rule to the client."
+      },
+      {
+       "h": "Guardianship or conservatorship?",
+       "rows": [
+        [
+         "Minor",
+         "Guardianship (Prob. Code 1500 and following)"
+        ],
+        [
+         "Adult who can't manage personal or financial affairs",
+         "Conservatorship (Prob. Code 1800 and following). Slides 65-66 call this an adult guardianship"
+        ],
+        [
+         "Inventory",
+         "Due within 90 days after appointment, unless the court allows more time (Prob. Code 2610)"
+        ],
+        [
+         "Accounting",
+         "The first at one year, then at least every two years, unless the court orders it more often (Prob. Code 2620)"
+        ]
+       ],
+       "links": [
+        {
+         "t": "Prob. Code 1500",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-1500.html"
+        },
+        {
+         "t": "Prob. Code 1800.3",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-1800-3.html"
+        },
+        {
+         "t": "Prob. Code 2610",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-2610.html"
+        },
+        {
+         "t": "Prob. Code 2620",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-2620.html"
+        }
+       ]
+      },
+      {
+       "h": "Signing a will",
+       "rows": [
+        [
+         "Witnesses",
+         "At least two (Prob. Code 6110). The will itself does not need a notary"
+        ],
+        [
+         "A witness who also receives a gift",
+         "The will is not void. Unless two other disinterested witnesses signed, the law presumes the gift was obtained by duress, menace, fraud or undue influence, and the witness must rebut that (Prob. Code 6112). Tell the attorney before the signing"
+        ]
+       ],
+       "links": [
+        {
+         "t": "Prob. Code 6110",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-6110.html"
+        },
+        {
+         "t": "Prob. Code 6112",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-6112.html"
+        }
+       ]
+      },
+      {
+       "h": "Powers of attorney and health care directives",
+       "rows": [
+        [
+         "Power of attorney",
+         "A notary or two qualified witnesses, along with a date and the principal's signature (Prob. Code 4121)"
+        ],
+        [
+         "Advance health care directive",
+         "A notary or two qualified witnesses, along with a date and the patient's signature (Prob. Code 4673)"
+        ]
+       ],
+       "links": [
+        {
+         "t": "Prob. Code 4121",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-4121.html"
+        },
+        {
+         "t": "Prob. Code 4673",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-4673.html"
+        }
+       ]
+      },
+      {
+       "h": "Statutory probate fee",
+       "p": "The personal representative (Prob. Code 10800) and the attorney (Prob. Code 10810) are each paid on the same scale, worked out on the gross estate.",
+       "rows": [
+        [
+         "First $100,000",
+         "4%"
+        ],
+        [
+         "Next $100,000",
+         "3%"
+        ],
+        [
+         "Next $800,000",
+         "2%"
+        ],
+        [
+         "Next $9,000,000",
+         "1%"
+        ],
+        [
+         "Example: $1,300,000",
+         "$4,000 + $3,000 + $16,000 + 1% of $300,000 ($3,000) = $26,000"
+        ]
+       ],
+       "links": [
+        {
+         "t": "Prob. Code 10800",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-10800.html"
+        },
+        {
+         "t": "Prob. Code 10810",
+         "u": "https://codes.findlaw.com/ca/probate-code/prob-sect-10810.html"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "d4-sim",
      "kind": "practice",
      "sim": "ep4-sim",

@@ -4735,7 +4735,7 @@ Object.assign(window.CS_PRACTICE, {
      },
      {
       "t": "number",
-      "q": "Atty. Hollister writes: 'Ruth asked what probate could cost if they never fund the trust. For my letter, compute the California statutory executor's fee (Prob. Code 10810) on a gross California probate estate of $1,760,000 (Rosemont plus the brokerage account). Leave out the Arizona cabin; it would need a separate ancillary probate in Arizona.' What is the fee? (to the dollar)",
+      "q": "Atty. Hollister writes: 'Ruth asked what probate could cost if they never fund the trust. For my letter, compute the California statutory executor's fee (Prob. Code 10800; the attorney's fee under 10810 uses the same rates) on a gross California probate estate of $1,760,000 (Rosemont plus the brokerage account). Leave out the Arizona cabin; it would need a separate ancillary probate in Arizona.' Rates: 4% of the first $100,000, 3% of the next $100,000, 2% of the next $800,000, 1% of the next $9,000,000. What is the fee? (to the dollar)",
       "answer": 30600,
       "tol": 1,
       "unit": "$",
