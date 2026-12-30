@@ -745,11 +745,11 @@ async function api(path, body){
   if(!r.ok) throw new Error(j.error || ("Request failed (" + r.status + ")"));
   return j;
 }
-/* ---------- 🔓 the sign-in lasts until 8 hours with no activity ----------
-   A token is good for 8 hours (SESSION_IDLE_HOURS in worker.js). While this page is open it is renewed every few
+/* ---------- 🔓 a trainee is never signed out for being idle; an admin's sign-in lasts until 8 hours with no activity ----------
+   A trainee's token is good for 30 days, an admin's for 8 hours (worker.js sessionHours). While this page is open it is renewed every few
    minutes, so closing the tab or the browser signs nobody out, and nobody types the password again while they use
-   the course. Once 8 hours pass with no page open the token has run out: the page signs out (the Worker refuses it). */
-const SESSION_IDLE_MS = 8 * 3600 * 1000, SESSION_RENEW_MS = 5 * 60 * 1000;
+   the course. Once an admin's 8 hours pass with no page open the token has run out: the page signs out (the Worker refuses it). */
+const SESSION_IDLE_MS = 8 * 3600 * 1000, TRAINEE_SESSION_MS = 30 * 24 * 3600 * 1000, SESSION_RENEW_MS = 5 * 60 * 1000;
 function tokenExp(tok){ const p = String(tok || "").split("."); return p.length === 4 ? Number(p[2]) || 0 : 0; }
 let renewing = false;
 async function renewSession(){
@@ -759,8 +759,9 @@ async function renewSession(){
     for(const [tok, set] of [[state.adminToken, setAdminToken], [state.authToken, setTraineeToken]]){
       if(!tok) continue;
       const left = tokenExp(tok) - Date.now();
-      if(left <= 0){ await logout(); return; }                                       // 8 hours with no activity: signed out
-      if(left < SESSION_IDLE_MS - SESSION_RENEW_MS || left > SESSION_IDLE_MS){          // not renewed in the last few minutes
+      const life = tok[0] === "t" ? TRAINEE_SESSION_MS : SESSION_IDLE_MS;              // how long a fresh one lasts
+      if(left <= 0){ await logout(); return; }                                       // run out (an admin's: 8 hours with no activity): signed out
+      if(left < life - SESSION_RENEW_MS || left > life){                                // not renewed in the last few minutes
         const r = await fetch("/api/auth/refresh", {method:"POST", headers:{"Content-Type":"application/json", Authorization:"Bearer " + tok}, body:"{}"});
         if(r.status === 401){ await logout(); return; }                              // run out, or the secret changed: sign in again
         const j = await r.json().catch(() => ({}));
@@ -1619,7 +1620,7 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
   const t = stored(TOKEN_KEYS.trainee); if(t) setTraineeToken(t);
   state.resumePending = true;
   await window.portalGate.init();   // asks /api/auth/status, then signs in whoever arrived from the Portal with a ticket
-  await renewSession();   // a token that ran out (8 hours with no activity) signs out here, before the dashboard is drawn
+  await renewSession();   // a token that ran out (an admin's: 8 hours with no activity) signs out here, before the dashboard is drawn
   // Open mode (no MASTER_ADMIN_PASSWORD on the Worker yet): the Worker treats every request as an admin's.
   if(!state.secure && !state.traineeId){ state.isAdmin = true; }
   // Signed out, there is nothing to read yet (setAdminToken reads the links once a trainer signs in). Reading anyway was refused
