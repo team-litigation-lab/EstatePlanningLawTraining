@@ -692,7 +692,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <script src="/js/lsh-admin-shell.js?v=2026.12.22c"></script>   <!-- 🛡 Admin in the EA / PA sections -->
 <script src="/js/cs-scorecard-setup.js?v=2026.12.03-cmfeat"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
-<script src="/js/lsh-staff.js?v=2026.12.29a"></script>   <!-- 🧑‍💼 the self-paced staff edition: does nothing for a trainee or a trainer -->
+<script src="/js/lsh-staff.js?v=2026.12.30k"></script>   <!-- 🧑‍💼 the self-paced staff edition: does nothing for a trainee or a trainer -->
 <style>html.lsh-booting #app{visibility:hidden;}</style>
 <script>document.documentElement.classList.add("lsh-booting");setTimeout(function(){document.documentElement.classList.remove("lsh-booting");},4000);</script>
 </head>
@@ -1305,7 +1305,7 @@ function moduleBody(m){
   if(m.kind === "questions"){
     const a = answersOf(m.id);
     const n = m.questions.filter((q, j) => (a[j] || "").trim()).length;
-    return `<div class="qa-head"><span>Answer each question in your own words. ${state.isAdmin ? "" : "Your answers save to your account as you type."} Name your document <b class="mono">${esc(m.naming)}</b>.</span>
+    return `<div class="qa-head"><span>Answer each question in your own words. ${state.isAdmin ? "" : "Your answers save to your account as you type."}${window.lshStaff && lshStaff.on() ? "" : ` Name your document <b class="mono">${esc(m.naming)}</b>.`}</span>
         ${state.isAdmin ? "" : `<span class="qa-count">${n}/${m.questions.length} answered</span><button class="btn btn-sm btn-primary qa-ai-btn" onclick="checkAnswers('${m.id}')">🏅 Check my answers</button><button class="btn btn-sm btn-orange" onclick="copyAnswers('${m.id}')">⧉ Copy all answers</button>`}</div>
       ${!state.isAdmin && ((state.progress || {}).answerGrades || {})[m.id] ? (() => { const g = state.progress.answerGrades[m.id]; return g.ai ? `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · 🤖 graded by Claude · ${esc(new Date(g.at).toLocaleString())}${g.ai.summary ? `<span class="qa-ai-sum">${esc(g.ai.summary)}</span>` : ""}</div>` : `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · ${g.covered} of ${g.total} key concepts covered · checked ${esc(new Date(g.at).toLocaleString())}</div>`; })() : ""}
       <ol class="qa-list">${m.questions.map((q, j) => `<li><p>${q.core ? '<span class="core-tag">★ Core</span> ' : ""}${esc(q.q)}</p>${qaFeedback(m, j)}${state.isAdmin ? "" : `<textarea rows="3" placeholder="Your answer, in complete sentences." aria-label="Your answer to question ${j + 1}" oninput="saveAnswer('${m.id}',${j},this.value)">${esc(a[j] || "")}</textarea>`}</li>`).join("")}</ol>`;
