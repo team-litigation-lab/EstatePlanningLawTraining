@@ -529,37 +529,37 @@
   {
    "n": 51,
    "title": "Sample of a Website Inquiry",
-   "text": "Sample of a website inquiry (add as new client contact): screenshot of an email, 'New submission from Guide Book - Long Term Care & Medicaid Planning', from a WordPress site form. Fields: Full name - Verna Raynor; phone number; email address; How did you hear about this guide? - Online; What services are you interested in? - Estate Planning."
+   "text": "Sample of a website inquiry (add as new client contact): screenshot of an email, 'New submission from Guide Book - Long Term Care & Medicaid Planning', from a WordPress site form. Fields: Full name - Sample Client A; phone number; email address; How did you hear about this guide? - Online; What services are you interested in? - Estate Planning."
   },
   {
    "n": 52,
    "title": "Creating a New Contact via Clio Grow",
-   "text": "Creating a new contact via Clio Grow: screenshots of the Clio Grow 'Create new contact' form (new person: prefix, first, middle and last name, date of birth, contact type 'Lead', lead source 'Google Online Search', referred by, tags such as the Long Term Planning guide and 'Contact Us', email, phone, street address), with a 'Possible duplicate' warning offering 'Ignore duplicates' or 'Select contact', and the saved contact record for Verna Raynor showing contact details, tasks, timeline and associated matters."
+   "text": "Creating a new contact via Clio Grow: screenshots of the Clio Grow 'Create new contact' form (new person: prefix, first, middle and last name, date of birth, contact type 'Lead', lead source 'Google Online Search', referred by, tags such as the Long Term Planning guide and 'Contact Us', email, phone, street address), with a 'Possible duplicate' warning offering 'Ignore duplicates' or 'Select contact', and the saved contact record for Sample Client A showing contact details, tasks, timeline and associated matters."
   },
   {
    "n": 53,
    "title": "Sample of a Website Inquiry (for Intake)",
-   "text": "Sample of a website inquiry (for intake): screenshot of a website form email. Name: Morgan Brown; email; phone; which services are you interested in? Estate Planning; how did you hear about us? Family member; how can we help you? 'My fiance and I are expecting our first child in late April. We are looking to get married in January 2025 and wanted to set up wills and a prenuptial agreement.'"
+   "text": "Sample of a website inquiry (for intake): screenshot of a website form email. Name: Sample Client B; email; phone; which services are you interested in? Estate Planning; how did you hear about us? Family member; how can we help you? 'We are newly engaged and would like to set up wills and a prenuptial agreement.'"
   },
   {
    "n": 54,
    "title": "Creating a New Matter via Clio Grow",
-   "text": "Creating a new matter via Clio Grow: screenshots of the 'Quick Intake' window (new person; person details: first name Morgan, last name Brown, contact type Lead, lead source 'Referral - Other (use sparingly)', tag 'Contact Us', email, phone, with a 'Possible duplicate' warning) and the 'Matter details' section (matter type 'Estate Planning - Wills & POAs', matter status 'Newly Added', description 'EP couple - PreNup Agreement', estimated value, assigned staff member, location, and a matter note into which the website inquiry email has been pasted)."
+   "text": "Creating a new matter via Clio Grow: screenshots of the 'Quick Intake' window (new person; person details: first name Sample, last name Client B, contact type Lead, lead source 'Referral - Other (use sparingly)', tag 'Contact Us', email, phone, with a 'Possible duplicate' warning) and the 'Matter details' section (matter type 'Estate Planning - Wills & POAs', matter status 'Newly Added', description 'EP couple - PreNup Agreement', estimated value, assigned staff member, location, and a matter note into which the website inquiry email has been pasted)."
   },
   {
    "n": 55,
    "title": "Creating a New Matter via Clio Grow",
-   "text": "Creating a new matter via Clio Grow: screenshots of the matter form's custom fields (Non-PNC caller name and contact info; opposing party(s) (conflict); originating attorney (intake); PNC #2 name and contact info; PNC location; repeat client?) with Back and 'Create matter' buttons, and the created matter page 'Estate Planning - Wills & POAs (Morgan Brown)' with matter details (status Newly Added, created on February 2, 2024, description 'EP couple - PreNup Agreement') and the intake process panel. The matter name and Matter Details are highlighted."
+   "text": "Creating a new matter via Clio Grow: screenshots of the matter form's custom fields (Non-PNC caller name and contact info; opposing party(s) (conflict); originating attorney (intake); PNC #2 name and contact info; PNC location; repeat client?) with Back and 'Create matter' buttons, and the created matter page 'Estate Planning - Wills & POAs (Sample B)' with matter details (status Newly Added, created on February 2, 2024, description 'EP couple - PreNup Agreement') and the intake process panel. The matter name and Matter Details are highlighted."
   },
   {
    "n": 56,
    "title": "Creating a New Matter via Clio Grow",
-   "text": "Creating a new matter via Clio Grow: enlarged screenshot of the matter page 'Estate Planning - Wills & POAs (Morgan Brown)' showing matter details (status Newly Added, assigned to, created on February 2, 2024, description 'EP couple - PreNup Agreement', location N/A, value N/A, non-PNC caller, opposing party(s) (conflict), originating attorney (intake), PNC #2), with the Matters icon in the left navigation highlighted, and the intake process, notes, communications and files tabs."
+   "text": "Creating a new matter via Clio Grow: enlarged screenshot of the matter page 'Estate Planning - Wills & POAs (Sample B)' showing matter details (status Newly Added, assigned to, created on February 2, 2024, description 'EP couple - PreNup Agreement', location N/A, value N/A, non-PNC caller, opposing party(s) (conflict), originating attorney (intake), PNC #2), with the Matters icon in the left navigation highlighted, and the intake process, notes, communications and files tabs."
   },
   {
    "n": 57,
    "title": "Creating a New Matter via Clio Grow",
-   "text": "Creating a new matter via Clio Grow: screenshot of the matter page's lower half: custom fields (PNC #2 name and contact info, PNC location, repeat client), the Contacts panel showing Morgan Brown (primary) as a Lead with source 'Referral - Other' and tag 'Contact Us', and the timeline showing the pasted website inquiry email saved as a note."
+   "text": "Creating a new matter via Clio Grow: screenshot of the matter page's lower half: custom fields (PNC #2 name and contact info, PNC location, repeat client), the Contacts panel showing Sample Client B (primary) as a Lead with source 'Referral - Other' and tag 'Contact Us', and the timeline showing the pasted website inquiry email saved as a note."
   },
   {
    "n": 58,
@@ -579,7 +579,7 @@
   {
    "n": 61,
    "title": "Matter Conversion - Responsible Attorney",
-   "text": "Matter Conversion - Client Retains the Firm: screenshot of the 'Convert to Clio Manage' window with the Responsible Attorney dropdown enlarged, listing the firm's attorneys (Tara Frame, Erica Redmond, Veronica Zoberbier, Katie DiFerdinando, Sharon Ritter Beall)."
+   "text": "Matter Conversion - Client Retains the Firm: screenshot of the 'Convert to Clio Manage' window with the Responsible Attorney dropdown enlarged, listing the firm's attorneys (shown as Attorney A to Attorney E)."
   },
   {
    "n": 62,
@@ -624,7 +624,7 @@
   {
    "n": 70,
    "title": "Calls: Document Drop-Off Calendar Example",
-   "text": "Types of Calls & SOP - Dropping or Picking Up Documents: screenshot of the firm's shared day-view calendar in Clio with columns for each staff member, and a highlighted event 'Drop off Check payment O'Brien' on Thursday, January 25, 2024, 2:30-3:00 p.m., at the Pasadena location, attendees listed, a link to the matter, with Edit event, Add time and Delete buttons."
+   "text": "Types of Calls & SOP - Dropping or Picking Up Documents: screenshot of the firm's shared day-view calendar in Clio with columns for each staff member, and a highlighted event 'Drop off Check payment - Sample' on Thursday, January 25, 2024, 2:30-3:00 p.m., at the Pasadena location, attendees listed, a link to the matter, with Edit event, Add time and Delete buttons."
   },
   {
    "n": 71,
@@ -734,7 +734,7 @@
   {
    "n": 92,
    "title": "Calendaring Steps: Rescheduling via Manage (Screenshot)",
-   "text": "Calendar Management - Calendaring Steps (labeled 'Rescheduling via Calendly'): screenshot of the Clio Manage day calendar for Tuesday, February 6, 2024, with an event circled and its pop-up enlarged: 'Review Attorney Consult Form - Christopher Sim', 4:30-5:00 p.m., a link to the probate matter, the staff member, and the 'Edit event' button highlighted."
+   "text": "Calendar Management - Calendaring Steps (labeled 'Rescheduling via Calendly'): screenshot of the Clio Manage day calendar for Tuesday, February 6, 2024, with an event circled and its pop-up enlarged: 'Review Attorney Consult Form - Sample Client', 4:30-5:00 p.m., a link to the probate matter, the staff member, and the 'Edit event' button highlighted."
   },
   {
    "n": 93,
