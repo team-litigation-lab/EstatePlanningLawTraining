@@ -268,6 +268,9 @@ def course_day(d, deck):
     mods += [
         {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(d["slides"])},
     ]
+    if d.get("stateRules"):   # the California rules the day grades, where the slides use general or other states' rules
+        g = d["stateRules"]
+        mods.append({"id": f"d{n}-rules", "kind": "guide", "title": g["title"], "label": g["label"], "sections": g["sections"]})
     mods += [
         {"id": f"d{n}-sim", "kind": "practice", "sim": f"ep{n}-sim", "title": d["practiceLab"]["title"], "label": "Practice Lab",
          "note": f"Your shift at the desk at {FIRM}: five activities on one client file, about 10 minutes each, scored out of 100."},
